@@ -70,7 +70,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <p>Electron channelling contrast imaging (ECCI) to look at defects in materials.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
+<img src="{{ '/assets/images/techniques/dic-slip-bands-card.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
 <p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
 </article>

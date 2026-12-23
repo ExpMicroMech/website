@@ -74,7 +74,7 @@ Start from what you want to know, or browse the techniques.
 <p>Characterizing dislocations and domains in bulk samples.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
+<img src="{{ '/assets/images/techniques/dic-slip-bands-card.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
 <p>Understanding strain patterning and the role of advanced hierarchical microstructures.</p>
 </article>
