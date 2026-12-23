@@ -321,3 +321,5 @@
 - Added degree details for Mitra Ashrafi Golshan and Callum Abraham.
 
 - Linked the UBC description of the Theodore E. Arnold Fellowship (award no. 4871).
+
+- News moved to "News and media": /news/ (preamble and three latest Bluesky posts), /news/all/ (ten posts and past news). Past news rewritten in a consistent voice; old archive address redirects.
