@@ -36,7 +36,7 @@ permalink: /research/
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
 <h3><a href="{{ '/software-tools/' | relative_url }}">Modelling and software</a></h3>
-<p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/benjaminbritton/AstroEBSD">AstroEBSD</a> toolkit.</p>
+<p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a> toolkit.</p>
 </article>
 </div>
 

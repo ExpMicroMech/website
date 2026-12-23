@@ -47,7 +47,7 @@ We routinely measure properties such as elastic performance, yield, strain rate 
 We have also been taking our experimental testing rigs to high energy X-ray facilities to perform in situ Laue microdiffraction to probe the internal microstructure of materials during mechanical loading.
 ## EBSD/AstroEBSD
 
-We have created the AstroEBSD tool kit. This can be found on GitHub (<https://github.com/benjaminbritton/AstroEBSD>) and some extra EBSD resources from the EBSD 2018 meeting can be found [here]({{ "/techniques/ebsd2019/" | relative_url }}).
+We have created the AstroEBSD tool kit. This can be found on GitHub (<https://github.com/ExpMicroMech/AstroEBSD>) and some extra EBSD resources from the EBSD 2018 meeting can be found [here]({{ "/techniques/ebsd2019/" | relative_url }}).
 ## Tutorial Lectures
 
 These lectures form part of the postgraduate EM lecture course at Imperial College London.
