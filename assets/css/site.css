@@ -274,3 +274,20 @@ footer .sitemap li a:hover{text-decoration:underline}
 .pi .mugshot{width:180px;height:180px;float:right;margin:0 0 1rem 1.25rem}
 @media (max-width:600px){.pi .mugshot{float:none;margin:0 0 .75rem}}
 .pi h3{clear:none}
+/* People page: top index, compact phone cards, larger tap targets */
+.page-index{display:flex;flex-wrap:wrap;gap:0 1.1rem;margin:0 0 1rem;padding:.15rem 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.page-index a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+@media (max-width:600px){
+.cards.team-cards article{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:.9rem;align-content:start}
+.cards.team-cards article>*{grid-column:1/-1}
+.cards.team-cards article>.mugshot{grid-column:1;grid-row:1/span 2;width:88px;height:88px;margin:0}
+.cards.team-cards article>h3{grid-column:2;grid-row:1;align-self:end}
+.cards.team-cards article>.role{grid-column:2;grid-row:2;align-self:start}
+.cards.team-cards article:not(:has(.role))>h3{grid-row:1/span 2;align-self:center}
+.page-index{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;column-gap:.5rem}
+.collab li{margin-bottom:.4rem}
+.collab a{display:flex;align-items:flex-end;min-height:44px}
+button.contact{min-height:44px}
+.team-cards .support a{padding:.8rem 0}
+}
+@media (max-width:360px){.page-index{grid-template-columns:repeat(3,auto)}}
