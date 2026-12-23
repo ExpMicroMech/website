@@ -304,3 +304,4 @@
 - News feed moved to /news/; home page summarises the newest Bluesky post.
 - Teaching page: improved online lecture summary and weekly view-count workflow.
 - Opportunities page rewritten (postdoctoral fellowships, graduate and undergraduate routes).
+- Alumni cards link to PhD theses.
