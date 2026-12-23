@@ -29,14 +29,12 @@ Awards, scholarships and fellowships received by current and former members of t
 - **Tianbi Zhang**: [Gérard T. Simon Award](https://www.linkedin.com/in/tianbi-zhang-803395b4), Microscopy Society of Canada (tied for best materials science poster)
 - **Graeme Francolini**: [Keyes Fellowship](https://mtrl.ubc.ca/2024/11/congratulations-to-the-2024-mtrl-graduate-awards-winners/)
 - **Shuheng Li**: [John S. Nadeau Memorial Scholarship](https://mtrl.ubc.ca/2024/11/congratulations-to-the-2024-mtrl-graduate-awards-winners/)
-- **Siyang Wang**: [Imperial College Research Fellowship](https://profiles.imperial.ac.uk/siyang.wang15) (held 2024 to 2028)
 
 ## 2023
 
 - **Haroon Qaiser**: [PEEF International Scholarship](https://zenodo.org/records/15778499), Pakistan
-- **Siyang Wang**: Acta Materialia outstanding reviewer award
 - **Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
-- **Dr Ben Britton**: Mary Fortune Global Diversity Medal, Acta Materialia
+- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://www.sciencedirect.com/journal/acta-materialia/about/awards/benjamin-britton-2023-acta-materialia-mary-fortunate-global-diversity-metal), Acta Materialia
 
 ## 2022
 
@@ -50,7 +48,7 @@ Awards, scholarships and fellowships received by current and former members of t
 
 ## 2020
 
-- **Dr Ben Britton**: Harvey Flower Titanium Award, IOM3
+- **Dr Ben Britton**: [Harvey Flower Titanium Award](https://www.iom3.org/award/flower-titanium-prize-retrospective.html), IOM3
 
 ## 2018
 
@@ -66,7 +64,7 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2016
 
 - **Tea-Sung (Terry) Jun**: [First poster prize, International Workshop on Mechanistic Behaviour of HCP Alloys](https://www.imperial.ac.uk/news/172176/international-workshop-mechanistic-behaviour-hcp-alloys), Oxford
-- **Dr Ben Britton**: Royal Academy of Engineering, Engineers Trust Young Engineer of the Year
+- **Dr Ben Britton**: [Royal Academy of Engineering, Engineers Trust Young Engineer of the Year](https://www.imperial.ac.uk/news/173195/early-career-materials-researcher-honoured/)
 
 ## 2015
 
