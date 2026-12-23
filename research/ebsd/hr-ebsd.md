@@ -61,6 +61,12 @@ Angus Wilkinson, Graham Meaden and David Dingley developed HR-EBSD, setting out 
 - studies of precision, accuracy and detectors, by Britton et al. [14, 15]
 - analysis of pattern overlap and its effect on accuracy, by Tong et al. [16]
 
+## Where things stand today
+
+*Commentary, December 2026.* Work to improve HR-EBSD continues, and we still use the technique from time to time, although funding limits mean it is not a current research project for us.
+
+The literature suggests that HR-EBSD is now used more widely, but major challenges remain. Extremely subtle effects related to channelling-in and channelling-out phenomena, together with the limits of detector precision, make it very challenging to determine absolute strain. To date, very few general approaches completely address the concerns raised by Britton et al. [11].
+
 ## Learn more
 
 - [EBSD tutorial paper](http://dx.doi.org/10.1016/j.matchar.2016.04.008) on crystal orientations (open access), with [MATLAB and Python code](https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc)
