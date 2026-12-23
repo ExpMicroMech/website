@@ -273,3 +273,7 @@
 ## Teaching and alumni confirmations (December 2026)
 
 - Added end years for MSE 307 and MSE 414, Oxford tutorial subjects, moved MECH 222 guest lectures to current teaching, and updated Shuheng Li's record.
+
+## More awards (December 2026)
+
+- Added departmental and conference poster prizes for former group members to people/awards.md.

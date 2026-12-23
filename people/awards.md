@@ -46,6 +46,23 @@ Awards, scholarships and fellowships received by current and former members of t
 ### Maximilian Schleupen
 - [Otto Junker Award](https://www.rwth-aachen.de/cms/root/wir/aktuell/pressemitteilungen/november-2017/~owkx/rwth-verleiht-otto-junker-preise/?lidx=1), RWTH Aachen (2017). His thesis, on crystal plasticity using spectral methods, was co-supervised with Imperial College London.
 
+### Ning Fang
+- [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/), Department of Materials Postgraduate Research Day, Imperial College London (2021)
+
+### Max Emmanuel
+- [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London (2023)
+
+### Thibaut Dessolier
+- [Poster Prize, RMS EBSD meeting](https://www.rms.org.uk/rms-event-calendar/2021-events/ebsd-2021.html) (2021)
+
+### Tea-Sung (Terry) Jun
+- [First poster prize, International Workshop on Mechanistic Behaviour of HCP Alloys](https://www.imperial.ac.uk/news/172176/international-workshop-mechanistic-behaviour-hcp-alloys), Oxford (2016)
+- [Second poster prize, RMS EBSD conference](https://sites.google.com/view/ammclab/people/p-i), Glasgow (2015)
+
+### Giorgio Sernicola
+- [First prize, best scientific content](https://www.linkedin.com/in/giorgio-sernicola), Department of Materials, Imperial College London (2014)
+- [First prize, best industrial relevance](https://www.linkedin.com/in/giorgio-sernicola), Department of Materials, Imperial College London (2014)
+
 ### Vivian Tong
 - Prize for the best PhD in Materials Characterisation, Department of Materials, Imperial College London (2017)
 
