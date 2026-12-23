@@ -1,0 +1,2920 @@
+# Publications shown on /publications/. Newest first within each section.
+# Numbers are worked out automatically: add a new paper at the top of its section.
+# authors: "Firstname I. Lastname"; list group trainees again under trainees to show them in bold.
+# Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
+- id: under-review
+  title: Pre-prints (under review)
+  items:
+  - authors:
+    - Bita Ebrahimpourghandi
+    - Paul Rometsch
+    - Warren J. Poole
+    - Ben Britton
+    title: Variations in the precipitate free zone width along grain boundaries in an Al-Si-Mg-Cu extrusion alloy
+    doi: 10.2139/ssrn.7434920
+    journal: SSRN
+    preprint: https://ssrn.com/abstract=7434920
+    year: 2026
+    trainees:
+    - Bita Ebrahimpourghandi
+  - authors:
+    - Rahil Haria
+    - Noah Schnitzer
+    - Ben Britton
+    - Yaqi Li
+    - Tom J. P. Irons
+    - Sophia Linssen Pitsaros
+    - Ella Banyas
+    - Geri Topore
+    - Annabel Hoyes
+    - Mariana Palos
+    - Sinead M. Griffin
+    - Katherine Inzani
+    - Michele Shelly Conroy
+    title: Polar Topologies in a Ferroelastic Metal Membrane
+    journal: arXiv
+    preprint: https://arxiv.org/abs/2604.28120
+    year: 2026
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    - Warren J. Poole
+    title: The role of austenite twins on variant selection during decomposition in low carbon steels
+    journal: arXiv
+    preprint: https://arxiv.org/abs/2603.07378
+    year: 2026
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Mikhail Ignatyev
+    - Stephanie Monagan
+    - Harry Zhou
+    - Brady Kreil
+    - Angus Hawley
+    - Andrey Chirikov
+    - Graeme J. Francolini
+    - Ben Britton
+    title: Open-Source Automated Optical Microscope with Motorized Stage and Integrated Image Stitching for Metallurgical Samples
+    doi: 10.2139/ssrn.5403130
+    journal: SSRN
+    year: 2025
+    trainees:
+    - Graeme J. Francolini
+  - authors:
+    - Eric V. Woods
+    - Christoph Wigge
+    - Yujun Zhao
+    - Rene de Kloe
+    - Tim M. Schwarz
+    - Ben Britton
+    - Stefan Zaefferer
+    - Baptiste Gault
+    title: Exploring the potential for scanning electron microscopy/focused ion beam - based diffraction for screening cryo-transmission electron microscopy samples
+    journal: bioRxiv
+    preprint: https://doi.org/10.1101/2025.09.25.678486
+    doi: 10.1101/2025.09.25.678486
+    year: 2025
+- id: in-press
+  title: In press
+  numbering: journal
+  items:
+  - authors:
+    - Graeme J. Francolini
+    - Brendan V. Dyck
+    - Paul Mack
+    - Ben Britton
+    title: Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment
+    journal: Journal of Microscopy
+    preprint: https://arxiv.org/abs/2604.14187
+    doi: 10.1111/jmi.70197
+    year: 2027
+    trainees:
+    - Graeme J. Francolini
+  - authors:
+    - P. Alexandre
+    - Ben Britton
+    title: The significance of an unknown Pd-Ni-Bi telluride mineral from the Gochager Lake Ni-Cu deposit (Saskatchewan, Canada)
+    journal: Mineralogical Magazine
+    doi: 10.1180/mgm.2026.10238
+    year: 2026
+- id: y2027
+  title: '2027'
+  numbering: journal
+  items:
+  - authors:
+    - Lukas Berners
+    - Nisa Ulumuddin
+    - Annika Baum
+    - Silvia Richter
+    - Khalil Rejiba
+    - Joshua Spille
+    - Siyuan Zhang
+    - Christina Scheu
+    - Joachim Mayer
+    - Benjamin Berkels
+    - Ben Britton
+    - Sandra Korte-Kerzel
+    title: EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ Phases
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/2608.01210
+    doi: 10.1016/j.ultramic.2026.114463
+    year: 2027
+    trainees:
+    - Lukas Berners
+- id: y2026
+  title: '2026'
+  numbering: journal
+  items:
+  - authors:
+    - Brendan V. Dyck
+    - Xavier Chang
+    - Ben Britton
+    title: 'Supersaturation dynamics govern crystallographic orientation inheritance during mineral nucleation: insights from aqueous salt systems'
+    journal: Contributions to Mineralogy and Petrology
+    doi: 10.1007/s00410-026-02363-4
+    year: 2026
+  - authors:
+    - M. Haroon Qaiser
+    - Jessica White
+    - David Wallis
+    - Ben Britton
+    title: Characterizing Dislocation Substructures in Creep-Deformed Olivine Using Electron Channeling Contrast Imaging
+    journal: 'Journal of Geophysical Research: Solid Earth'
+    preprint: https://arxiv.org/abs/2605.09398
+    doi: 10.1029/2026JB034771
+    year: 2026
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Hai Xin
+    - Tianhong Gu
+    - Finn Giuliani
+    - Ben Britton
+    - Mei Zhan
+    - Yilun Xu
+    - Zebang Zheng
+    title: 'Discontinuous plasticity in Sn single crystals: a combined experiment and modelling study'
+    journal: Journal of the Mechanics and Physics of Solids
+    doi: 10.1016/j.jmps.2026.106714
+    year: 2026
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Meet Upadhyay
+    - Trevor McDonald
+    - Tim Horn
+    - Ben Britton
+    - Chad Sinclair
+    - Daan Maijer
+    title: Enhancing Backscatter Electron based Surface Height Reconstructions in Electron Beam Powder Bed Fusion and Exploring Correlations to Porosity
+    journal: Journal of Manufacturing Processes
+    preprint: https://www.techrxiv.org/doi/full/10.36227/techrxiv.177205042.28773512
+    doi: 10.1016/j.jmapro.2026.05.034
+    year: 2026
+  - authors:
+    - Tianbi Zhang
+    - Raynald Gauvin
+    - Aimo Winkelmann
+    - Ben Britton
+    title: Dynamical Simulation of On-axis Transmission Kikuchi and Spot Diffraction Patterns, Based on Accurate Diffraction Geometry Calibration
+    journal: Journal of Microscopy
+    preprint: https://arxiv.org/abs/2603.22628
+    doi: 10.1111/jmi.70119
+    year: 2026
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ben Britton
+    - M. Haroon Qaiser
+    - Ruth M. Birch
+    title: 'Channeling-in channeling-out revisited: selected area electron channeling and electron backscatter diffraction'
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/2603.27082
+    doi: 10.1016/j.ultramic.2026.114384
+    year: 2026
+    trainees:
+    - M. Haroon Qaiser
+    - Ruth M. Birch
+  - authors:
+    - M. Haroon Qaiser
+    - Lukas Berners
+    - Robin J. Scales
+    - Tianbi Zhang
+    - Martin Heller
+    - Jiří Dluhoš
+    - Sandra Korte-Kerzel
+    - Ben Britton
+    title: 'AstroECP: towards more practical Electron Channeling Contrast Imaging'
+    journal: Journal of Applied Crystallography
+    preprint: https://arxiv.org/abs/2507.00354
+    doi: 10.1107/S1600576726000567
+    year: 2026
+    trainees:
+    - M. Haroon Qaiser
+    - Lukas Berners
+    - Tianbi Zhang
+    - Martin Heller
+  - authors:
+    - Wei Peng
+    - Aditya Singh
+    - M. Haroon Qaiser
+    - Philipp Fahler-Muenzer
+    - Freya Watson
+    - Liang Si
+    - Yining Xie
+    - Katarzyna E. Sopińska
+    - Daniel A. Chaney
+    - Ana M. Sanchez
+    - Ben Britton
+    - Richard Beanland
+    - Marios Hadjimichael
+    - Marin Alexe
+    title: Electron channeling contrast imaging of ferroelastic domains
+    journal: Advanced Materials
+    doi: 10.1002/adma.202515762
+    year: 2026
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Ruth M. Birch
+    - Shuheng Li
+    - Sharang Sharang
+    - Warren J. Poole
+    - Ben Britton
+    title: Large volume 'chunk' lift out for 3D tomographic analysis using analytical plasma focussed ion beam -- scanning electron microscopy
+    journal: Micron
+    preprint: https://arxiv.org/abs/2506.17534
+    doi: 10.1016/j.micron.2025.103986
+    year: 2026
+    trainees:
+    - Ruth M. Birch
+    - Shuheng Li
+  - authors:
+    - Ben Britton
+    - Tianbi Zhang
+    title: Angular Resolution Enhancement of Electron Backscatter Diffraction Patterns
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/2509.23039
+    doi: 10.1016/j.ultramic.2025.114304
+    year: 2026
+    trainees:
+    - Tianbi Zhang
+- id: y2025
+  title: '2025'
+  numbering: journal
+  items:
+  - authors:
+    - Tianbi Zhang
+    - Jakub Holzer
+    - Tomáš Vystavěl
+    - Miroslav Kolíbal
+    - Estácio Paiva de Araújo
+    - Chris Stephens
+    - Ben Britton
+    title: Characterization of WSe\_2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses
+    journal: ACS Nano
+    preprint: https://arxiv.org/abs/2506.22575
+    doi: 10.1021/acsnano.5c10753
+    year: 2025
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Tianbi Zhang
+    - Ruth M. Birch
+    - Graeme J. Francolini
+    - Ebru Karakurt Uluscu
+    - Ben Britton
+    title: Practical considerations for crystallographic and microstructure mapping with direct electron detector-based electron backscatter diffraction
+    journal: Microscopy and Microanalysis
+    preprint: https://arxiv.org/abs/2504.11624
+    doi: 10.1093/mam/ozaf076
+    year: 2025
+    trainees:
+    - Tianbi Zhang
+    - Ruth M. Birch
+    - Graeme J. Francolini
+    - Ebru Karakurt Uluscu
+  - authors:
+    - Daniel Long
+    - Thibaut Dessolier
+    - Ben Britton
+    - Stella Pedrazzini
+    - Fionn P. E. Dunne
+    title: 'Zirconium Δ-Hydrides: Strain Localisation, Ratcheting, and Fatigue Crack Propagation'
+    journal: International Journal of Plasticity
+    preprint: http://dx.doi.org/10.2139/ssrn.4948870
+    doi: 10.1016/j.ijplas.2025.104344
+    year: 2025
+    trainees:
+    - Thibaut Dessolier
+  - authors:
+    - Tianbi Zhang
+    - Lukas Berners
+    - Jakub Holzer
+    - Ben Britton
+    title: Comparison of Kikuchi Diffraction Geometries in Scanning Electron Microscope
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/2411.13018
+    doi: 10.1016/j.matchar.2025.114853
+    year: 2025
+    trainees:
+    - Tianbi Zhang
+    - Lukas Berners
+  - authors:
+    - Graeme J. Francolini
+    - Ben Britton
+    title: Microstructural characterization to reveal evidence of shock deformation in a Campo del Cielo meteorite fragment
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/2408.16901
+    doi: 10.1016/j.matchar.2025.114838
+    year: 2025
+    trainees:
+    - Graeme J. Francolini
+  - authors:
+    - Max Emmanuel
+    - Zhuoqi Lucas Li
+    - Harry Heptinstall
+    - Oriol Gavalda-Diaz
+    - Rachid M'saoubi
+    - Tomas Persson
+    - Susanne Norgren
+    - Ben Britton
+    - Finn Giuliani
+    - Katharina Marquardt
+    title: Effect of chromium doping on the grain boundary character of WC-Co
+    journal: International Journal of Refractory Metals and Hard Materials
+    doi: 10.1016/j.ijrmhm.2024.106954
+    year: 2025
+    trainees:
+    - Max Emmanuel
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    - Warren J. Poole
+    title: Improving parent-austenite twinned grain reconstruction using electron backscatter diffraction in low carbon austenite
+    journal: Scripta Materialia
+    preprint: https://arxiv.org/abs/2408.16788
+    doi: 10.1016/j.scriptamat.2024.116459
+    year: 2025
+    trainees:
+    - Ruth M. Birch
+- id: y2024
+  title: '2024'
+  numbering: journal
+  items:
+  - authors:
+    - Tianhong Gu
+    - Yilun Xu
+    - Christopher M. Gourlay
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2024.147429
+    year: 2024
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Ning Fang
+    - Yang Liu
+    - Finn Giuliani
+    - Ben Britton
+    title: Characterisation of the strain rate sensitivity of basal, prismatic and pyramidal slip in Zircaloy-4 using micropillar compression
+    journal: 'Materials Science and Engineering: A'
+    preprint: https://arxiv.org/abs/2303.09600
+    doi: 10.1016/j.msea.2024.146802
+    year: 2024
+    trainees:
+    - Ning Fang
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: Improved understanding of the growth of blocky alpha in welded Zircaloy-4
+    journal: Acta Materialia
+    preprint: https://arxiv.org/abs/2402.17093
+    doi: 10.1016/j.actamat.2024.120151
+    year: 2024
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Ning Fang
+    - Ziyao Zhou
+    - Ben Britton
+    title: The performance of different etchants on the microstructure and carbides of Ni600 & Ni625
+    journal: Metals
+    doi: 10.3390/met14010091
+    year: 2024
+    trainees:
+    - Ning Fang
+  - authors:
+    - Tianbi Zhang
+    - Ben Britton
+    title: A simple, static and stage mounted direct electron detector based electron backscatter diffraction system
+    journal: Micron
+    preprint: https://arxiv.org/abs/2311.14888
+    doi: 10.1016/j.micron.2023.103582
+    year: 2024
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Tianbi Zhang
+    - Ben Britton
+    title: Multi-exposure diffraction pattern fusion applied to enable wider-angle transmission Kikuchi diffraction with direct electron detectors
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/2306.14167
+    doi: 10.1016/j.ultramic.2023.113902
+    year: 2024
+    trainees:
+    - Tianbi Zhang
+- id: y2023
+  title: '2023'
+  numbering: journal
+  items:
+  - authors:
+    - Sarah Hiew Sze Kei
+    - Willem Maarten van Haaften
+    - Ben Britton
+    - Stella Pedrazzini
+    title: A Review of the Factors That Can Increase the Risk of Sulfide Stress Cracking in Thermomechanical Controlled Processed Pipeline Steels
+    journal: Advanced Engineering Materials
+    doi: 10.1002/adem.202300406
+    note: Invited review
+    year: 2023
+    trainees:
+    - Sarah Hiew Sze Kei
+  - authors:
+    - Stella Pedrazzini
+    - M. E. Pek
+    - A. K. Ackerman
+    - Q. Cheng
+    - H. Ali
+    - H. Ghadbeigi
+    - K. Mumtaz
+    - Thibaut Dessolier
+    - Ben Britton
+    - P. Bajaj
+    - E. Jägle
+    - Baptiste Gault
+    - A. J. London
+    - E. Galindo-Nava
+    title: Effect of Substrate Bed Temperature on Solute Segregation and Mechanical Properties in Ti-6Al-4V Produced by Laser Powder Bed Fusion
+    journal: Metallurgical and Materials Transactions A
+    preprint: https://arxiv.org/abs/2006.08288
+    doi: 10.1007/s11661-023-07070-4
+    year: 2023
+    trainees:
+    - Thibaut Dessolier
+  - authors:
+    - Ruth M. Birch
+    - James O. Douglas
+    - Ben Britton
+    title: Characterization of local deformation around hydrides in Zircaloy-4 using conventional and high angular resolution electron backscatter diffraction
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/2303.08311
+    doi: 10.1016/j.matchar.2023.112988
+    year: 2023
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Baptiste Gault
+    - Heena Khanchandani
+    - Thoudden Sukumar Prithiv
+    - Stoichko Antonov
+    - Ben Britton
+    title: Transmission Kikuchi diffraction mapping induces structural damage in atom probe specimens
+    journal: Microscopy and Microanalysis
+    preprint: https://arxiv.org/abs/2212.06362
+    doi: 10.1093/micmic/ozad029
+    year: 2023
+- id: y2022
+  title: '2022'
+  numbering: journal
+  items:
+  - authors:
+    - Yilun Xu
+    - Tianhong Gu
+    - Jingwei Xian
+    - Finn Giuliani
+    - Ben Britton
+    - Christopher M. Gourlay
+    - Fionn P. E. Dunne
+    title: 'Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics'
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2022.143876
+    year: 2022
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Ning Fang
+    - Ruth M. Birch
+    - Ben Britton
+    title: Optimizing broad ion beam polishing of zircaloy-4 for electron backscatter diffraction analysis
+    journal: Micron
+    preprint: https://arxiv.org/abs/2201.02501
+    doi: 10.1016/j.micron.2022.103268
+    year: 2022
+    trainees:
+    - Ning Fang
+    - Ruth M. Birch
+  - authors:
+    - Cheng Huang
+    - Pinelopi Kyvelou
+    - Ruizhi Zhang
+    - Ben Britton
+    - Leroy Gardner
+    title: Mechanical Testing and Microstructural Analysis of Wire Arc Additively Manufactured Steels
+    journal: Materials & Design
+    preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4004790
+    doi: 10.1016/j.matdes.2022.110544
+    year: 2022
+  - authors:
+    - Tea-Sung Jun
+    - Ayan Bhowmik
+    - Xavier Maeder
+    - Giorgio Sernicola
+    - Tommaso Giovannini
+    - Igor P. Dolbnya
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: In-situ diffraction based observations of slip near phase boundaries in titanium through micropillar compression
+    journal: Materials Characterization
+    doi: 10.1016/j.matchar.2021.111695
+    year: 2022
+    trainees:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: Effective structural unit analysis in hexagonal close packed alloys - reconstruction of prior beta microstructures & crystal orientation post processing analysis
+    journal: Journal of Applied Crystallography
+    preprint: https://arxiv.org/abs/2104.10648
+    doi: 10.1107/S1600576721011584
+    year: 2022
+    trainees:
+    - Ruth M. Birch
+- id: y2021
+  title: '2021'
+  numbering: journal
+  items:
+  - authors:
+    - Tianhong Gu
+    - Christopher M. Gourlay
+    - Ben Britton
+    title: The role of lengthscale in the creep of Sn-3Ag-0.5 Cu solder microstructures
+    journal: Journal of Electronic Materials
+    preprint: https://arxiv.org/abs/2007.08266
+    doi: 10.1007/s11664-020-08697-4
+    year: 2021
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Yang Liu
+    - Suki Adande
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Cold dwell fatigue analyses integrating crystal-level strain rate sensitivity and microstructural heterogeneity
+    journal: International Journal of Fatigue
+    doi: 10.1016/j.ijfatigue.2021.106398
+    year: 2021
+    trainees:
+    - Suki Adande
+  - authors: []
+    title: Material Goals Towards Equity Along the STEM and LGBTQIA+ Spectra
+    journal: JOM
+    doi: 10.1007/s11837-021-04829-1
+    year: 2021
+  - authors:
+    - Ruizhi Zhang
+    - Craig Buchanan
+    - Ville-Pekka Matilainen
+    - Dafni Daskalaki Mountanou
+    - Ben Britton
+    - Heidi Piili
+    - Antti Salminen
+    - Leroy Gardner
+    title: Mechanical properties and microstructure of additively manufactured stainless steel with laser welded joints
+    journal: Materials & Design
+    doi: 10.1016/j.matdes.2021.109921
+    year: 2021
+    trainees:
+    - Dafni Daskalaki Mountanou
+  - authors:
+    - Thibaut Dessolier
+    - Thomas P. McAuliffe
+    - Wouter J. Hamer
+    - Chrétien G. M. Hermse
+    - Ben Britton
+    title: Effect of high temperature service on the complex through-wall microstructure of centrifugally cast HP40 reformer tube
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/2008.07429
+    doi: 10.1016/j.matchar.2021.111070
+    links:
+    - label: Data
+      url: https://zenodo.org/record/4001600#.X0d7P8hKiMo
+    year: 2021
+    trainees:
+    - Thibaut Dessolier
+    - Thomas P. McAuliffe
+  - authors:
+    - Max Emmanuel
+    - Oriol Gavalda-Diaz
+    - Giorgio Sernicola
+    - Rachid M'saoubi
+    - Tomas Persson
+    - Susanne Norgren
+    - Katharina Marquardt
+    - Ben Britton
+    - Finn Giuliani
+    title: Fracture Energy Measurement of Prismatic Plane and Σ2 Boundary in Cemented Carbide
+    journal: JOM
+    doi: 10.1007/s11837-021-04638-6
+    year: 2021
+    trainees:
+    - Max Emmanuel
+    - Giorgio Sernicola
+  - authors:
+    - Zhuocheng Xu
+    - Ben Britton
+    - Yi Guo
+    title: Casting voids in nickel superalloy and the mechanical behaviour under room temperature tensile deformation
+    journal: 'Materials Science and Engineering: A'
+    preprint: https://arxiv.org/abs/2101.04042
+    doi: 10.1016/j.msea.2021.140800
+    year: 2021
+    trainees:
+    - Zhuocheng Xu
+    - Yi Guo
+  - authors:
+    - Chris Bilsland
+    - Andrew Barrow
+    - Ben Britton
+    title: Correlative statistical microstructural assessment of precipitates and their distribution, with simultaneous electron backscatter diffraction and energy dispersive X-ray spectroscopy
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/2102.03279
+    doi: 10.1016/j.matchar.2021.111071
+    year: 2021
+    trainees:
+    - Chris Bilsland
+  - authors:
+    - Yi Guo
+    - Cui Zong
+    - Ben Britton
+    title: The development of local plasticity around void during tensile deformation
+    journal: 'Materials Science and Engineering: A'
+    preprint: https://arxiv.org/abs/2007.11890
+    doi: 10.1016/j.msea.2021.141227
+    year: 2021
+    trainees:
+    - Yi Guo
+  - authors:
+    - Philip Ball
+    - Ben Britton
+    - Erin Hengel
+    - Philip Moriarty
+    - Rachel A. Oliver
+    - Gina Rippon
+    - Angela Saini
+    - Jessica Wade
+    title: 'Gender issues in fundamental physics: Strumia''s bibliometric analysis fails to account for key confounders and confuses correlation with causation'
+    journal: Quantitative Science Studies
+    preprint: https://psyarxiv.com/2hfny/
+    doi: 10.1162/qss_a_00117
+    year: 2021
+  - authors:
+    - Isabelle Mouton
+    - Yanhong Chang
+    - Poulami Chakraborty
+    - Siyang Wang
+    - Leigh T. Stephenson
+    - Ben Britton
+    - Baptiste Gault
+    title: 'Hydride growth mechanism in Zircaloy-4: investigation of the partitioning of alloying elements'
+    journal: Materialia
+    preprint: https://arxiv.org/abs/2009.08073
+    doi: 10.1016/j.mtla.2021.101006
+    year: 2021
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Thomas P. McAuliffe
+    - I. Bantounas
+    - L. R. Reynolds
+    - Alex Foden
+    - M. C. Hardy
+    - Ben Britton
+    - David Dye
+    title: Quantitative precipitate classification and grain boundary property control in Co/Ni-base superalloys
+    journal: Metallurgical and Materials Transactions A
+    preprint: https://arxiv.org/abs/2009.00948
+    doi: 10.1007/s11661-021-06156-1
+    year: 2021
+    trainees:
+    - Thomas P. McAuliffe
+    - Alex Foden
+  - authors:
+    - Vivian Tong
+    - Ben Britton
+    title: 'TrueEBSD: correcting spatial distortions in electron backscatter diffraction maps'
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/1909.00347
+    doi: 10.1016/j.ultramic.2020.113130
+    year: 2021
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Yilun Xu
+    - Tianhong Gu
+    - Jingwei Xian
+    - Finn Giuliani
+    - Ben Britton
+    - Christopher M. Gourlay
+    - Fionn P. E. Dunne
+    title: Intermetallic size and morphology effects on creep rate of Sn-3Ag-0.5Cu solder
+    journal: International Journal of Plasticity
+    doi: 10.1016/j.ijplas.2020.102904
+    year: 2021
+    trainees:
+    - Tianhong Gu
+- id: y2020
+  title: '2020'
+  numbering: journal
+  items:
+  - authors:
+    - Thomas P. McAuliffe
+    - David Dye
+    - Ben Britton
+    title: Spherical-angular dark field imaging and sensitive microstructural phase clustering with unsupervised machine learning
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/2005.10581
+    doi: 10.1016/j.ultramic.2020.113132
+    year: 2020
+    trainees:
+    - Thomas P. McAuliffe
+  - authors:
+    - Siyang Wang
+    - Finn Giuliani
+    - Ben Britton
+    title: 'Slip-hydride interactions in Zircaloy-4: Multiscale mechanical testing and characterisation'
+    journal: Acta Materialia
+    preprint: https://arxiv.org/abs/2003.13610
+    doi: 10.1016/j.actamat.2020.09.038
+    year: 2020
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Tianhong Gu
+    - Vivian Tong
+    - Christopher M. Gourlay
+    - Ben Britton
+    title: In-situ study of creep in Sn-3Ag-0.5Cu solder
+    journal: Acta Materialia
+    preprint: http://arxiv.org/abs/2006.05904
+    doi: 10.1016/j.actamat.2020.06.013
+    year: 2020
+    trainees:
+    - Tianhong Gu
+    - Vivian Tong
+  - authors:
+    - Pinelopi Kyvelou
+    - Harry Slack
+    - Dafni Daskalaki Mountanou
+    - M. Ahmer Wadee
+    - Ben Britton
+    - Craig Buchanan
+    - Leroy Gardner
+    title: Mechanical and microstructural testing of wire and arc additively manufactured sheet material
+    journal: Materials & Design
+    doi: 10.1016/j.matdes.2020.108675
+    year: 2020
+    trainees:
+    - Dafni Daskalaki Mountanou
+  - authors:
+    - Catriona M. McGilvery
+    - Jun Jiang
+    - Nicholas J. Rounthwaite
+    - Rod Williams
+    - Finn Giuliani
+    - Ben Britton
+    title: Characterisation of Carbonaceous Deposits on Diesel Injector Nozzles
+    journal: Fuel
+    doi: 10.1016/j.fuel.2020.117629
+    year: 2020
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ayan Bhowmik
+    - Junyi Lee
+    - Suki Adande
+    - Ming Wang-Koh
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+    - Ben Britton
+    - Catherine M. F. Rae
+    - Daniel S. Balint
+    - Finn Giuliani
+    title: Investigating spatio-temporal deformation in single crystal Ni-based superalloys using in-situ diffraction experiments and modelling
+    journal: Materialia
+    doi: 10.1016/j.mtla.2020.100635
+    year: 2020
+    trainees:
+    - Suki Adande
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+  - authors:
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Chris Bilsland
+    - Dafni Daskalaki Mountanou
+    - David Dye
+    - Ben Britton
+    title: Advancing characterisation with statistics from correlative electron diffraction and X-ray spectroscopy, in the scanning electron microscope
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/1908.04084
+    doi: 10.1016/j.ultramic.2020.112944
+    year: 2020
+    trainees:
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Chris Bilsland
+    - Dafni Daskalaki Mountanou
+  - authors:
+    - Tianhong Gu
+    - Yilun Xu
+    - Christopher M. Gourlay
+    - Ben Britton
+    title: In-situ electron backscatter diffraction of thermal cycling in a single grain Cu/Sn-3Ag-0.5Cu/Cu solder joint
+    journal: Scripta Materialia
+    preprint: https://arxiv.org/abs/1908.00401
+    doi: 10.1016/j.scriptamat.2019.09.003
+    year: 2020
+    trainees:
+    - Tianhong Gu
+- id: y2019
+  title: '2019'
+  numbering: journal
+  items:
+  - authors:
+    - Yi Guo
+    - David M. Collins
+    - Edmund Tarleton
+    - Felix Hofmann
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: Dislocation density distribution at slip band-grain boundary intersections
+    journal: Acta Materialia
+    preprint: https://arxiv.org/abs/1909.00674
+    doi: 10.1016/j.actamat.2019.10.031
+    year: 2019
+    trainees:
+    - Yi Guo
+  - authors:
+    - Ralf Hielscher
+    - Felix Bartel
+    - Ben Britton
+    title: Gazing at crystal balls - Electron backscatter diffraction indexing and cross correlation on a sphere
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/1810.03211
+    doi: 10.1016/j.ultramic.2019.112836
+    year: 2019
+  - authors:
+    - Alex Foden
+    - David M. Collins
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: Indexing Electron Backscatter Diffraction Patterns with a Refined Template Matching Approach
+    journal: Ultramicroscopy
+    preprint: https://arxiv.org/abs/1807.11313
+    doi: 10.1016/j.ultramic.2019.112845
+    year: 2019
+    trainees:
+    - Alex Foden
+  - authors:
+    - Siyang Wang
+    - Szilvia Kalácska
+    - Xavier Maeder
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: The effect of δ-hydride on the micromechanical deformation of Zircaloy-4 studied by in situ high angular resolution electron backscatter diffraction
+    journal: Scripta Materialia
+    preprint: https://arxiv.org/abs/1903.11558
+    doi: 10.1016/j.scriptamat.2019.08.006
+    year: 2019
+    trainees:
+    - Siyang Wang
+  - authors:
+    - David Wallis
+    - Lars N. Hansen
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: High-angular resolution electron backscatter diffraction as a new tool for mapping lattice distortion in geological minerals
+    journal: 'Journal of Geophysical Research: Solid Earth'
+    preprint: https://eartharxiv.org/mbwf6/
+    doi: 10.1029/2019JB017867
+    year: 2019
+  - authors:
+    - Daniel S. Gianola
+    - Ben Britton
+    - Stefan Zaefferer
+    title: New techniques for imaging and identifying defects in electron microscopy
+    journal: MRS Bulletin
+    preprint: https://arxiv.org/abs/1902.06909
+    doi: 10.1557/mrs.2019.125
+    year: 2019
+  - authors:
+    - Isabelle Mouton
+    - Andrew J. Breen
+    - Siyang Wang
+    - Yanhong Chang
+    - Agnieszka Szczepaniak
+    - Paraskevas Kontis
+    - Leigh T. Stephenson
+    - Dierk Raabe
+    - M. Herbig
+    - Ben Britton
+    - Baptiste Gault
+    title: Quantification challenges for atom probe tomography of hydrogen and deuterium in Zircaloy-4
+    journal: Microscopy and Microanalysis
+    preprint: https://arxiv.org/abs/1809.03556
+    doi: 10.1017/S143192761801615X
+    year: 2019
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Siyang Wang
+    - Finn Giuliani
+    - Ben Britton
+    title: Microstructure and formation mechanisms of δ-hydrides in variable grain size Zircaloy-4 studied by electron backscatter diffraction
+    journal: Acta Materialia
+    preprint: https://arxiv.org/abs/1811.12442
+    doi: 10.1016/j.actamat.2019.02.042
+    year: 2019
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Aimo Winkelmann
+    - Ben Britton
+    - Gert Nolze
+    title: Constraints on the Effective Electron Energy Spectrum in Backscatter Kikuchi Diffraction
+    journal: Physical Review B
+    preprint: https://arxiv.org/abs/1810.09525
+    doi: 10.1103/physrevb.99.064115
+    year: 2019
+  - authors:
+    - Tea-Sung Jun
+    - Xavier Maeder
+    - Ayan Bhowmik
+    - Gaylord Guillonneau
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: The role of β-titanium ligaments in the deformation of dual phase titanium alloys
+    journal: 'Materials Science and Engineering: A'
+    preprint: https://arxiv.org/abs/1812.07250
+    doi: 10.1016/j.msea.2019.01.032
+    year: 2019
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Siyang Wang
+    - Finn Giuliani
+    - Ben Britton
+    title: Variable temperature micropillar compression to reveal ⟨a⟩ basal slip properties of Zircaloy-4
+    journal: Scripta Materialia
+    doi: 10.1016/j.scriptamat.2018.12.014
+    year: 2019
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Vivian Tong
+    - Alexander J. Knowles
+    - David Dye
+    - Ben Britton
+    title: 'Rapid Electron Backscatter Diffraction Mapping: Painting by Numbers'
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/1809.07283
+    doi: 10.1016/j.matchar.2018.11.014
+    year: 2019
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Ruth M. Birch
+    - Siyang Wang
+    - Vivian Tong
+    - Ben Britton
+    title: 'Short Communication: The effect of cooling rate and grain size on hydride formation in Zircaloy-4'
+    journal: Journal of Nuclear Materials
+    preprint: https://arxiv.org/abs/1807.11927
+    doi: 10.1016/j.jnucmat.2018.11.011
+    year: 2019
+    trainees:
+    - Ruth M. Birch
+    - Siyang Wang
+    - Vivian Tong
+  - authors:
+    - Tianhong Gu
+    - Christopher M. Gourlay
+    - Ben Britton
+    title: Evaluating Creep Deformation in Controlled Microstructures of Sn-3Ag-0.5Cu Solder
+    journal: Journal of Electronic Materials
+    doi: 10.1007/s11664-018-6744-1
+    year: 2019
+    trainees:
+    - Tianhong Gu
+- id: y2018
+  title: '2018'
+  numbering: journal
+  items:
+  - authors:
+    - Ben Britton
+    - Vivian Tong
+    - Jim L. R. Hickey
+    - Alex Foden
+    - Angus J. Wilkinson
+    title: 'AstroEBSD: exploring new space in pattern indexing with methods launched from an astronomical approach'
+    journal: Journal of Applied Crystallography
+    preprint: https://arxiv.org/abs/1804.02602
+    doi: 10.1107/S1600576718010373
+    year: 2018
+    trainees:
+    - Vivian Tong
+    - Jim L. R. Hickey
+    - Alex Foden
+  - authors:
+    - Bo Lan
+    - Ben Britton
+    - Tea-Sung Jun
+    - Weimin Gan
+    - Michael Hofmann
+    - Fionn P. E. Dunne
+    - Michael J. S. Lowe
+    title: Direct volumetric measurement of crystallographic texture using acoustic waves
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2018.08.037
+    year: 2018
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Qinmeng Luan
+    - Ben Britton
+    - Tea-Sung Jun
+    title: 'Strain rate sensitivity in commercial pure titanium: the competition between slip and deformation twinning'
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2018.08.010
+    year: 2018
+    trainees:
+    - Qinmeng Luan
+    - Tea-Sung Jun
+  - authors:
+    - Mathew Niania
+    - Renaud Podor
+    - Ben Britton
+    - Cheng Li
+    - Samuel J. Cooper
+    - Nikolai Svetkov
+    - Stephen Skinner
+    - John Kilner
+    title: In situ study of strontium segregation in La0.6Sr0.4Co0.2Fe0.8O3−δ in ambient atmospheres using high-temperature environmental scanning electron microscopy
+    journal: Journal of Materials Chemistry A
+    doi: 10.1039/C8TA01341A
+    year: 2018
+  - authors:
+    - Andrew J. Breen
+    - Isabelle Mouton
+    - W. Lu
+    - Siyang Wang
+    - Agnieszka Szczepaniak
+    - Paraskevas Kontis
+    - Leigh T. Stephenson
+    - Y. Chang
+    - A. K. da Silva
+    - C. H. Liebscher
+    - Dierk Raabe
+    - Ben Britton
+    - M. Herbig
+    - Baptiste Gault
+    title: Atomic scale analysis of grain boundary deuteride growth front in Zircaloy-4
+    journal: Scripta Materialia
+    preprint: https://arxiv.org/abs/1806.10286
+    doi: 10.1016/j.scriptamat.2018.06.044
+    year: 2018
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Ben Britton
+    - Daniel Goran
+    - Vivian Tong
+    title: Space rocks and optimising scanning electron channelling contrast
+    journal: Materials Characterization
+    preprint: https://arxiv.org/abs/1804.08754
+    doi: 10.1016/j.matchar.2018.06.001
+    year: 2018
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Ayan Bhowmik
+    - Junyi Lee
+    - Ben Britton
+    - Wenjun Liu
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+    - Morad Karimpour
+    - Daniel S. Balint
+    - Finn Giuliani
+    title: Deformation behaviour of [001] oriented MgO using combined in-situ nano-indentation and micro-Laue diffraction
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2017.12.002
+    year: 2018
+    trainees:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+- id: y2017
+  title: '2017'
+  numbering: journal
+  items:
+  - authors:
+    - David Wallis
+    - Lars N. Hansen
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Dislocation interactions in olivine revealed by HR-EBSD
+    journal: 'Journal of Geophysical Research: Solid Earth'
+    doi: 10.1002/2017JB014513
+    year: 2017
+  - authors:
+    - Yongjuan Jing
+    - Diyao Su
+    - Xishan Yue
+    - Ben Britton
+    - Jun Jiang
+    title: The development of high strength brazing technique for Ti-6Al-4V using TiZrCuNi amorphous filler
+    journal: Materials Characterization
+    doi: 10.1016/j.matchar.2017.07.039
+    year: 2017
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Giorgio Sernicola
+    - Tommaso Giovannini
+    - Punit Patel
+    - James R. Kermode
+    - Daniel S. Balint
+    - Ben Britton
+    - Finn Giuliani
+    title: In situ stable crack growth at the micron scale
+    journal: Nature Communications
+    doi: 10.1038/s41467-017-00139-w
+    year: 2017
+    trainees:
+    - Giorgio Sernicola
+  - authors:
+    - Alexander J. Knowles
+    - Tea-Sung Jun
+    - Ayan Bhowmik
+    - Nicholas G. Jones
+    - Ben Britton
+    - Finn Giuliani
+    - Howard J. Stone
+    - David Dye
+    title: A new beta titanium alloy system reinforced with superlattice intermetallic precipitates
+    journal: Scripta Materialia
+    doi: 10.1016/j.scriptamat.2017.06.038
+    year: 2017
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Ben Britton
+    title: Comment on ‘An Experimental Study on Evolution of Grain-Scale Stress/Strain and Geometrical Necessary Dislocations in Advanced TA15 Titanium Alloy during Uniaxial Tension Deformation’
+    journal: Advanced Engineering Materials
+    doi: 10.1002/adem.201700051
+    year: 2017
+  - authors:
+    - Vivian Tong
+    - S. Joseph
+    - A. K. Ackerman
+    - David Dye
+    - Ben Britton
+    title: Using transmission Kikuchi diffraction to characterise α variants in an α + β titanium alloy
+    journal: Journal of Microscopy
+    doi: 10.1111/jmi.12569
+    year: 2017
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Patrick J. Ashton
+    - Tea-Sung Jun
+    - Zhen Zhang
+    - Ben Britton
+    - Annette M. Harte
+    - Sean B. Leen
+    - Fionn P. E. Dunne
+    title: The effect of the beta phase on the micromechanical response of dual-phase titanium alloys
+    journal: International Journal of Fatigue
+    doi: 10.1016/j.ijfatigue.2017.03.020
+    year: 2017
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Vivian Tong
+    - Ben Britton
+    title: Formation of very large ‘blocky alpha’ grains in Zircaloy-4
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2017.03.002
+    year: 2017
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Jun Jiang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Toward predictive understanding of fatigue crack nucleation in Ni-based superalloys
+    journal: JOM
+    doi: 10.1007/s11837-017-2307-9
+    year: 2017
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Yi Guo
+    - H. Abdolvand
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: 'Growth of { 112¯2 } twins in titanium: A combined experimental and modelling investigation of the local state of deformation'
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2016.12.066
+    year: 2017
+    trainees:
+    - Yi Guo
+  - authors:
+    - Yongjun Guan
+    - Bo Chen
+    - Jinwen Zou
+    - Ben Britton
+    - Jun Jiang
+    - Fionn P. E. Dunne
+    title: Crystal plasticity modelling and HR-DIC measurement of slip activation and strain localization in single and oligo-crystal Ni alloys under fatigue
+    journal: International Journal of Plasticity
+    doi: 10.1016/j.ijplas.2016.10.001
+    year: 2017
+    trainees:
+    - Jun Jiang
+- id: y2016
+  title: '2016'
+  numbering: journal
+  items:
+  - authors:
+    - Zhen Zhang
+    - Tea-Sung Jun
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Intrinsic anisotropy of strain rate sensitivity in single crystal alpha titanium
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2016.07.044
+    year: 2016
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Jun Jiang
+    - J. Yang
+    - Tiantian Zhang
+    - J. Zou
+    - Y. Wang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Microstructurally sensitive crack nucleation around inclusions in powder metallurgy nickel-based superalloys
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2016.07.023
+    year: 2016
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Zhen Zhang
+    - Tea-Sung Jun
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Determination of Ti-6242 alpha and beta slip properties using micro-pillar test and computational crystal plasticity
+    journal: Journal of the Mechanics and Physics of Solids
+    doi: 10.1016/j.jmps.2016.06.007
+    year: 2016
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - David Wallis
+    - Lars N. Hansen
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Geometrically necessary dislocation densities in olivine obtained using high-angular resolution electron backscatter diffraction
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2016.06.002
+    year: 2016
+  - authors:
+    - Tiantian Zhang
+    - Jun Jiang
+    - Ben Britton
+    - Barbara A. Shollock
+    - Fionn P. E. Dunne
+    title: Crack nucleation using combined crystal plasticity modelling, high-resolution digital image correlation and high-resolution electron backscatter diffraction in a superalloy containing non-metallic inclusions under fatigue
+    journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
+    doi: 10.1098/rspa.2015.0792
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/32247
+    year: 2016
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ben Britton
+    - Jun Jiang
+    - Yi Guo
+    - Arantxa Vilalta-Clemente
+    - David Wallis
+    - Lars N. Hansen
+    - Aimo Winkelmann
+    - Angus J. Wilkinson
+    title: 'Tutorial: Crystal orientations and EBSD — Or which way is up?'
+    journal: Materials Characterization
+    doi: 10.1016/j.matchar.2016.04.008
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/31250
+    - label: Code
+      url: https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc
+    year: 2016
+    trainees:
+    - Jun Jiang
+    - Yi Guo
+  - authors:
+    - Ayan Bhowmik
+    - Igor P. Dolbnya
+    - Ben Britton
+    - Nicholas G. Jones
+    - Giorgio Sernicola
+    - Claudia Walter
+    - Peter Gille
+    - David Dye
+    - William J. Clegg
+    - Finn Giuliani
+    title: Using coupled micropillar compression and micro-Laue diffraction to investigate deformation mechanisms in a complex metallic alloy Al13Co4
+    journal: Applied Physics Letters
+    doi: 10.1063/1.4944486
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/29969
+    year: 2016
+    trainees:
+    - Giorgio Sernicola
+  - authors:
+    - Tea-Sung Jun
+    - David E. J. Armstrong
+    - Ben Britton
+    title: A nanoindentation investigation of local strain rate sensitivity in dual-phase Ti alloys
+    journal: Journal of Alloys and Compounds
+    doi: 10.1016/j.jallcom.2016.02.146
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/29534
+    year: 2016
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Tea-Sung Jun
+    - Zhen Zhang
+    - Giorgio Sernicola
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Local strain rate sensitivity of single α phase within a dual-phase Ti alloy
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2016.01.057
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/29031
+    year: 2016
+    trainees:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+  - authors:
+    - Jun Jiang
+    - Tiantian Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Deformation compatibility in a single crystalline Ni superalloy
+    journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
+    doi: 10.1098/rspa.2015.0690
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/28345
+    year: 2016
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Local deformation mechanisms of two-phase Ti alloy
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2015.09.016
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/26966
+    year: 2016
+    trainees:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+- id: y2015
+  title: '2015'
+  numbering: journal
+  items:
+  - authors:
+    - Steffen Antusch
+    - David E. J. Armstrong
+    - Ben Britton
+    - Lorelei Commin
+    - James S. K.-L. Gibson
+    - Henri Greuner
+    - Jan Hoffmann
+    - Wolfram Knabl
+    - Gerald Pintsuk
+    - Michael Rieth
+    - Steve G. Roberts
+    - Tobias Weingaertner
+    title: Mechanical and microstructural investigations of tungsten and doped tungsten materials produced via powder injection molding
+    journal: Nuclear Materials and Energy
+    doi: 10.1016/j.nme.2015.04.002
+    year: 2015
+  - authors:
+    - Jun Jiang
+    - Jie Yang
+    - Tiantian Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: On the mechanistic basis of fatigue crack nucleation in Ni superalloy containing inclusions using high resolution electron backscatter diffraction
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2015.06.035
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/26580
+    year: 2015
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Tiantian Zhang
+    - Jun Jiang
+    - Barbara A. Shollock
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Slip localization and fatigue crack nucleation near a non-metallic inclusion in polycrystalline nickel-based superalloy
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2015.06.070
+    year: 2015
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jicheng Gong
+    - Ben Britton
+    - Mitchell A. Cuddihy
+    - Fionn P. E. Dunne
+    - Angus J. Wilkinson
+    title: 〈a〉 Prismatic, 〈a〉 basal, and 〈c+a〉 slip strengths of commercially pure Zr by micro-cantilever tests
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2015.06.020
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/31552
+    year: 2015
+  - authors:
+    - Yi Guo
+    - David M. Collins
+    - Edmund Tarleton
+    - Felix Hofmann
+    - J. Tischler
+    - W. Liu
+    - R. Xu
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: 'Measurements of stress fields near a grain boundary: Exploring blocked arrays of dislocations in 3D'
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2015.05.041
+    year: 2015
+    trainees:
+    - Yi Guo
+  - authors:
+    - Ben Britton
+    - Fionn P. E. Dunne
+    - Angus J. Wilkinson
+    title: On the mechanistic basis of deformation at the microscale in hexagonal close-packed metals
+    journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
+    doi: 10.1098/rspa.2014.0881
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/23387
+    year: 2015
+  - authors:
+    - Vivian Tong
+    - Jun Jiang
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: The effect of pattern overlap on the accuracy of high resolution electron backscatter diffraction measurements
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2015.04.019
+    year: 2015
+    trainees:
+    - Vivian Tong
+    - Jun Jiang
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Evolution of intragranular stresses and dislocation densities during cyclic deformation of polycrystalline copper
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2015.04.031
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/23463
+    year: 2015
+    trainees:
+    - Jun Jiang
+  - authors:
+    - H. E. Weekes
+    - V. A. Vorontsov
+    - Igor P. Dolbnya
+    - J. D. Plummer
+    - Finn Giuliani
+    - Ben Britton
+    - David Dye
+    title: In situ micropillar deformation of hydrides in Zircaloy-4
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2015.03.037
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/24044
+    year: 2015
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: The orientation and strain dependence of dislocation structure evolution in monotonically deformed polycrystalline copper
+    journal: International Journal of Plasticity
+    doi: 10.1016/j.ijplas.2015.02.005
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/25966
+    year: 2015
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jingwei Xian
+    - S. A. Belyakov
+    - Ben Britton
+    - Christopher M. Gourlay
+    title: Heterogeneous nucleation of Cu6Sn5 in Sn–Cu–Al solders
+    journal: Journal of Alloys and Compounds
+    doi: 10.1016/j.jallcom.2014.08.251
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/19491
+    year: 2015
+- id: y2014
+  title: '2014'
+  numbering: journal
+  items:
+  - authors:
+    - Angus J. Wilkinson
+    - Edmund Tarleton
+    - Arantxa Vilalta-Clemente
+    - Jun Jiang
+    - Ben Britton
+    - David M. Collins
+    title: Measurement of probability distributions for internal stresses in dislocated crystals
+    journal: Applied Physics Letters
+    doi: 10.1063/1.4901219
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/19489
+    year: 2014
+    trainees:
+    - Jun Jiang
+  - authors:
+    - David E. J. Armstrong
+    - Ben Britton
+    title: Effect of dislocation density on improved radiation hardening resistance of nano-structured tungsten–rhenium
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2014.06.013
+    year: 2014
+  - authors:
+    - S. C. Speller
+    - P. Dudin
+    - S. Fitzgerald
+    - G. M. Hughes
+    - K. Kruska
+    - Ben Britton
+    - A. Krzton-Maziopa
+    - E. Pomjakushina
+    - K. Conder
+    - A. Barinov
+    - C. R. M. Grovenor
+    title: High-resolution characterization of microstructural evolution inRbxFe2−ySe2crystals on annealing
+    journal: Physical Review B
+    doi: 10.1103/PhysRevB.90.024520
+    year: 2014
+  - authors:
+    - Yi Guo
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Slip band–grain boundary interactions in commercial-purity titanium
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2014.05.015
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/25973
+    year: 2014
+    trainees:
+    - Yi Guo
+  - authors:
+    - D. Rugg
+    - Ben Britton
+    - Jicheng Gong
+    - Angus J. Wilkinson
+    - P. A. J. Bagot
+    title: In-service materials support for safety critical applications – A case study of a high strength Ti-alloy using advanced experimental and modelling techniques
+    journal: 'Materials Science and Engineering: A'
+    doi: 10.1016/j.msea.2014.01.031
+    year: 2014
+- id: y2013
+  title: '2013'
+  numbering: journal
+  items:
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Evolution of dislocation density distributions in copper during tensile deformation
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2013.08.027
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ben Britton
+    - Jun Jiang
+    - Robert Clough
+    - Edmund Tarleton
+    - Angus I. Kirkland
+    - Angus J. Wilkinson
+    title: 'Assessing the precision of strain measurements using electron backscatter diffraction – Part 2: Experimental demonstration'
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2013.08.006
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ben Britton
+    - Jun Jiang
+    - Robert Clough
+    - Edmund Tarleton
+    - Angus I. Kirkland
+    - Angus J. Wilkinson
+    title: 'Assessing the precision of strain measurements using electron backscatter diffraction – part 1: Detector assessment'
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2013.08.005
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Mapping type III intragranular residual stress distributions in deformed copper polycrystals
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2013.06.038
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ben Britton
+    - Jun Jiang
+    - Phani S. Karamched
+    - Angus J. Wilkinson
+    title: Probing Deformation and Revealing Microstructural Mechanisms with Cross-Correlation-Based, High-Resolution Electron Backscatter Diffraction
+    journal: JOM
+    doi: 10.1007/s11837-013-0680-6
+    note: Invited
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Angus J. Wilkinson
+    - Grigore Moldovan
+    - Ben Britton
+    - Angus Bewick
+    - Robert Clough
+    - Angus I. Kirkland
+    title: Direct Detection of Electron Backscatter Diffraction Patterns
+    journal: Physical Review Letters
+    doi: 10.1103/PhysRevLett.111.065506
+    links:
+    - label: Spiral copy
+      url: https://spiral.imperial.ac.uk/handle/10044/1/12047
+    year: 2013
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: 'Measurement of geometrically necessary dislocation density with high resolution electron backscatter diffraction: Effects of detector binning and step size'
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2012.11.003
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Adrian T. Murdock
+    - Antal Koos
+    - Ben Britton
+    - Lothar Houben
+    - Tim Batten
+    - Tong Zhang
+    - Angus J. Wilkinson
+    - Rafal E. Dunin-Borkowski
+    - Christina E. Lekka
+    - Nicole Grobert
+    title: Controlling the Orientation, Edge Geometry, and Thickness of Chemical Vapor Deposition Graphene
+    journal: ACS Nano
+    doi: 10.1021/nn3049297
+    year: 2013
+- id: y2012
+  title: '2012'
+  numbering: journal
+  items:
+  - authors:
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Stress fields and geometrically necessary dislocation density distributions near the head of a blocked slip band
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2012.07.004
+    year: 2012
+  - authors:
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: Strains, planes, and EBSD in materials science
+    journal: Materials Today
+    doi: 10.1016/S1369-7021(12)70163-3
+    note: Invited
+    year: 2012
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Accumulation of geometrically necessary dislocations near grain boundaries in deformed copper
+    journal: Philosophical Magazine Letters
+    doi: 10.1080/09500839.2012.700412
+    year: 2012
+    trainees:
+    - Jun Jiang
+  - authors:
+    - S. C. Speller
+    - Ben Britton
+    - G. M. Hughes
+    - A. Krzton-Maziopa
+    - E. Pomjakushina
+    - K. Conder
+    - A. T. Boothroyd
+    - C. R. M. Grovenor
+    title: Microstructural analysis of phase separation in iron chalcogenide superconductors
+    journal: Superconductor Science and Technology
+    doi: 10.1088/0953-2048/25/8/084023
+    year: 2012
+  - authors:
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: High resolution electron backscatter diffraction measurements of elastic strain variations in the presence of larger lattice rotations
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2012.01.004
+    year: 2012
+- id: y2011
+  title: '2011'
+  numbering: journal
+  items:
+  - authors:
+    - S. C. Speller
+    - Ben Britton
+    - G. M. Hughes
+    - S. Lozano-Perez
+    - A. T. Boothroyd
+    - E. Pomjakushina
+    - K. Conder
+    - C. R. M. Grovenor
+    title: Analysis of local chemical and structural inhomogeneities in FeySe1−xTex single crystals
+    journal: Applied Physics Letters
+    doi: 10.1063/1.3659302
+    note: Also selected for the Virtual Journal of Applications of Superconductivity
+    year: 2011
+  - authors:
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Measurement of residual elastic strain and lattice rotations with high resolution electron backscatter diffraction
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2011.05.007
+    year: 2011
+  - authors:
+    - P. D. Littlewood
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Geometrically necessary dislocation density distributions in Ti–6Al–4V deformed in tension
+    journal: Acta Materialia
+    doi: 10.1016/j.actamat.2011.07.016
+    year: 2011
+- id: y2010
+  title: '2010'
+  numbering: journal
+  items:
+  - authors:
+    - Ben Britton
+    - C. Maurice
+    - R. Fortunier
+    - J. H. Driver
+    - A. P. Day
+    - G. Meaden
+    - D. J. Dingley
+    - K. Mingard
+    - Angus J. Wilkinson
+    title: Factors affecting the accuracy of high resolution electron backscatter diffraction when using simulated patterns
+    journal: Ultramicroscopy
+    doi: 10.1016/j.ultramic.2010.08.001
+    year: 2010
+  - authors:
+    - Ben Britton
+    - Soran Birosca
+    - Michael Preuss
+    - Angus J. Wilkinson
+    title: Electron backscatter diffraction study of dislocation content of a macrozone in hot-rolled Ti–6Al–4V alloy
+    journal: Scripta Materialia
+    doi: 10.1016/j.scriptamat.2010.01.010
+    year: 2010
+  - authors:
+    - Angus J. Wilkinson
+    - E. E. Clarke
+    - Ben Britton
+    - P. D. Littlewood
+    - Phani S. Karamched
+    title: 'High-resolution electron backscatter diffraction: An emerging tool for studying local deformation'
+    journal: The Journal of Strain Analysis for Engineering Design
+    doi: 10.1243/03093247JSA587
+    note: Invited
+    year: 2010
+- id: y2009
+  title: '2009'
+  numbering: journal
+  items:
+  - authors:
+    - Ben Britton
+    - H. Liang
+    - Fionn P. E. Dunne
+    - Angus J. Wilkinson
+    title: 'The effect of crystal orientation on the indentation response of commercially pure titanium: experiments and simulations'
+    journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
+    doi: 10.1098/rspa.2009.0455
+    year: 2009
+  - authors:
+    - Ben Britton
+    - D. Randman
+    - Angus J. Wilkinson
+    title: Nanoindentation study of slip transfer phenomenon at grain boundaries
+    journal: Journal of Materials Research
+    doi: 10.1557/jmr.2009.0088
+    year: 2009
+- id: conference
+  title: Conference Publications
+  numbering: own
+  items:
+  - authors:
+    - Ben Britton
+    - M. Haroon Qaiser
+    - Jessica White
+    - David Wallis
+    - Jiří Dluhoš
+    - V. Ondračka
+    - G. Xia
+    - Z. Wan
+    - R. Dubosq
+    title: Enhancing context-sensitive large-area microstructural analysis with electron channeling pattern-informed electron channeling contrast imaging
+    journal: 'IOP Conference Series: Materials Science and Engineering'
+    year: 2026
+    doi: 10.1088/1757-899x/1350/1/012003
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: In situ EBSD Studies of Blocky Grain Growth in Welded Zircaloy-4
+    journal: Microscopy and Microanalysis
+    year: 2022
+    doi: 10.1017/s1431927622002872
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Alex Foden
+    - Alessandro Previero
+    - Ben Britton
+    title: Advances in electron backscatter diffraction
+    journal: 40th Risø International Symposium on Metal Microstructures in 2D, 3D and 4D
+    year: 2019
+    preprint: https://arxiv.org/abs/1908.04860
+    trainees:
+    - Alex Foden
+    - Alessandro Previero
+  - authors:
+    - Ben Britton
+    - Jim L. R. Hickey
+    title: Understanding deformation with high angular resolution electron backscatter diffraction (HR-EBSD)
+    journal: 'IOP Conference Series: Materials Science and Engineering'
+    year: 2018
+    preprint: http://arxiv.org/abs/1710.00728
+    doi: 10.1088/1757-899x/304/1/012003
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - Jun Jiang
+    - Tiantian Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: The Power of Correlative Microscopy–Understanding Deformation Compatibility with HR-EBSD and HR-DIC
+    journal: Microscopy and Microanalysis
+    year: 2016
+    doi: 10.1017/s1431927616010497
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Ben Britton
+    - Jim L. R. Hickey
+    title: Understanding deformation with high angular resolution electron backscatter diffraction (HR-EBSD)
+    journal: EMAS 2017 Workshop / IUMAS-7 Meeting, Book of Tutorials and Abstracts
+    year: 2017
+    preprint: https://arxiv.org/abs/1710.00728
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - Nicholas J. Rounthwaite
+    - Rod Williams
+    - Catriona M. McGilvery
+    - Jun Jiang
+    - Finn Giuliani
+    - Ben Britton
+    title: A Chemical and Morphological Study of Diesel Injector Nozzle Deposits - Insights into their Formation and Growth Mechanisms
+    journal: SAE International Journal of Fuels and Lubricants
+    year: 2017
+    doi: 10.4271/2017-01-0798
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jingwei Xian
+    - S. A. Belyakov
+    - Ben Britton
+    - Christopher M. Gourlay
+    title: Heterogeneous nucleation of bulk Cu6Sn5 in Sn-Ag-Cu-Al and Sn-Cu-Al solders
+    journal: 2015 IEEE 65th Electronic Components and Technology Conference (ECTC)
+    year: 2015
+    doi: 10.1109/ectc.2015.7159915
+  - authors:
+    - Yi Guo
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Stress Concentrations, Slip Bands and Grain Boundaries In Commercially Pure Titanium
+    journal: Proceedings of the 13th World Conference on Titanium
+    year: 2015
+    doi: 10.1002/9781119296126.ch173
+    trainees:
+    - Yi Guo
+  - authors:
+    - Tea-Sung Jun
+    - Zhen Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Evaluation of Local Rate Sensitivity in a Dwell‐Sensitive Ti6242 Using Micropillar Compression
+    journal: Proceedings of the 13th World Conference on Titanium
+    year: 2015
+    doi: 10.1002/9781119296126.ch78
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Angus J. Wilkinson
+    - Phani S. Karamched
+    - Ben Britton
+    title: High resolution EBSD – 3D strain tensors, and geometrically necessary dislocation densities
+    journal: 31st Risø International Symposium on Materials Science
+    year: 2010
+  - authors:
+    - Angus J. Wilkinson
+    - Ben Britton
+    - Jun Jiang
+    - Phani S. Karamched
+    title: A review of advances and challenges in EBSD strain mapping
+    journal: 'IOP Conference Series: Materials Science and Engineering'
+    year: 2014
+    doi: 10.1088/1757-899x/55/1/012020
+    trainees:
+    - Jun Jiang
+- id: limbo
+  title: Pre-prints (in Limbo)
+  note: These preprints are usually orphaned, either because we have moved on, something wasn't quite right, or the review process was too annoying to deal with.
+  items:
+  - authors:
+    - Wenjun Lu
+    - Paraskevas Kontis
+    - Siyang Wang
+    - Ruth M. Birch
+    - Mark Wenman
+    - Baptiste Gault
+    - Ben Britton
+    title: Nanoscale characterisation of hydrides and secondary phase particles in Zircaloy-4
+    journal: arXiv
+    preprint: https://arxiv.org/abs/2109.10955
+    year: 2021
+    trainees:
+    - Siyang Wang
+    - Ruth M. Birch
+  - authors:
+    - Vivian Tong
+    - Euan Wielewski
+    - Ben Britton
+    title: Characterisation of slip and twinning in high rate deformed zirconium with electron backscatter diffraction
+    journal: arXiv
+    preprint: https://arxiv.org/abs/1803.00236
+    year: 2018
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Vivian Tong
+    - Euan Wielewski
+    - Ben Britton
+    title: Understanding plasticity in zirconium using in-situ measurement of lattice rotations
+    journal: arXiv
+    preprint: https://arxiv.org/abs/1910.04187
+    year: 2019
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Jim L. R. Hickey
+    - S. Rouland
+    - Ben Britton
+    title: Heterogeneous local plastic deformation revealed using in-situ tensile testing and high angular resolution electron backscatter diffraction
+    journal: arXiv
+    preprint: https://arxiv.org/abs/1807.02017
+    year: 2018
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - Tianhong Gu
+    - Finn Giuliani
+    - Ben Britton
+    title: Accessing slip activity in high purity tin with electron backscatter diffraction and measurement of slip strength
+    journal: arXiv
+    preprint: https://arxiv.org/abs/2104.02681
+    year: 2021
+    trainees:
+    - Tianhong Gu
+- id: articles
+  title: Articles
+  items:
+  - authors:
+    - Ben Britton
+    - Ian Holton
+    - Graham Meaden
+    - David Dingley
+    n: 1
+    title: 'High angular resolution electron backscatter diffraction: measurement of strain in functional and structural materials'
+    journal: Microscopy and Analysis
+    url: http://www.microscopy-analysis.com/sites/default/files/2013_May_Britton.pdf
+    year: 2013
+  - authors:
+    - Ben Britton
+    n: 2
+    title: Energizing Our Future
+    journal: Jumpstart Magazine
+    url: https://jumpstartmag.com/energizing-our-future/
+    year: 2019
+    links:
+    - label: Magazine issue (page 17)
+      url: https://issuu.com/jumpstartmagazine/docs/july_covers
+  - authors:
+    - Ben Britton
+    - Jessica Wade
+    - Chris Jackson
+    n: 3
+    title: The reward and risk of social media for academics
+    journal: Nature Reviews Chemistry
+    url: https://www.nature.com/articles/s41570-019-0121-3
+    year: 2019
+    links:
+    - label: OSF copy
+      url: https://osf.io/5x6mr/
+  - authors:
+    - Ben Britton
+    n: 4
+    title: Get Talking - Pride in STEM
+    journal: IOM3 Materials World
+    url: https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem
+    year: 2019
+  - authors:
+    - Laurie Winkless
+    n: 5
+    title: 'Lab Profile: Dr Ben Britton'
+    journal: Materials Today
+    url: https://www.materialstoday.com/lab-profile-dr-ben-britton/
+  - authors:
+    - Rachel A. Oliver
+    - Tanvir Hussain
+    - Ben Britton
+    - Clara Barker
+    n: 6
+    title: Get Talking - Dealing with Sexual Harassment in Materials Science
+    journal: IOM3 Materials World
+    url: https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science
+    year: 2019
+  - authors:
+    - Jessica Wade
+    - Ben Britton
+    - Clara Nellist
+    - Rachel A. Oliver
+    - Brian Patton
+    n: 7
+    title: 'Equality, diversity and inclusion in 2019: the good, the bad and the bigoted'
+    journal: Royal Society, In Verba blog
+    url: https://blogs.royalsociety.org/in-verba/2019/10/29/equality-diversity-and-inclusion-in-2019-the-good-the-bad-and-the-bigoted/
+    year: 2019
+- id: reports
+  title: Reports
+  numbering: own
+  items:
+  - authors:
+    - M. Haroon Qaiser
+    - A. von der Handt
+    - Ruth M. Birch
+    - H. Eunike
+    - M. Button
+    - J. Yeap
+    - R. Dubosq
+    - Ben Britton
+    title: 'From deep space to deeper insights: multi-modal characterization of Gibeon meteorite'
+    journal: University of British Columbia
+    year: 2026
+    doi: 10.14288/1.0456616
+    trainees:
+    - M. Haroon Qaiser
+    - Ruth M. Birch
+  - authors:
+    - M. Haroon Qaiser
+    - C. Maws
+    - H. Eunike
+    - B. Patrick
+    - J. Yeap
+    - Ben Britton
+    title: 'Round robin study: X-ray diffraction of LaB6 standard reference material'
+    journal: University of British Columbia
+    year: 2026
+    doi: 10.14288/1.0455590
+    trainees:
+    - M. Haroon Qaiser
+- id: data
+  title: Data
+  items:
+  - authors:
+    - Eric V. Woods
+    - Christoph Wigge
+    - Yujun Zhao
+    - Rene de Kloe
+    - Tim M. Schwarz
+    - Ben Britton
+    - Stefan Zaefferer
+    - Baptiste Gault
+    title: Research data supporting "Exploring the potential for scanning electron microscopy/focused ion beam-based diffraction for screening cryo-transmission electron microscopy samples"
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.24964961
+  - authors:
+    - Graeme J. Francolini
+    - Brendan V. Dyck
+    - Paul Mack
+    - Ben Britton
+    title: Data for "Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment" by G. J. Francolini, B. V. Dyck, P. Mack, and T. B. Britton published in Journal of Microscopy (2026) & preprinted on the ArXiv (https://arxiv.org/abs/2604.14187)
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.23679026
+    trainees:
+    - Graeme J. Francolini
+  - authors:
+    - Lukas Berners
+    - Ben Britton
+    - Sandra Korte-Kerzel
+    title: EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ phases - Datasets - EBSD
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.21703145
+    trainees:
+    - Lukas Berners
+  - authors:
+    - M. Haroon Qaiser
+    - Jessica White
+    - David Wallis
+    - Ben Britton
+    title: 'Raw Dataset for: Characterizing Dislocation Substructures in Creep-Deformed Olivine Using Electron Channeling Contrast Imaging'
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.20128369
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Lukas Berners
+    - Nisa Ulumuddin
+    - Annika Baum
+    - Silvia Richter
+    - Khalil Rejiba
+    - Joshua Spille
+    - Siyuan Zhang
+    - Christina Scheu
+    - Joachim Mayer
+    - Ben Britton
+    - Sandra Korte-Kerzel
+    title: EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ phases - Datasets - Other Data
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.19349148
+    trainees:
+    - Lukas Berners
+  - authors:
+    - M. Haroon Qaiser
+    - Lukas Berners
+    - Robin J. Scales
+    - Tianbi Zhang
+    - Martin Heller
+    - Jiří Dluhoš
+    - Sandra Korte-Kerzel
+    - Ben Britton
+    title: 'Data bundle for: AstroECP - towards more practical electron channeling contrast imaging'
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.15778499
+    trainees:
+    - M. Haroon Qaiser
+    - Lukas Berners
+    - Tianbi Zhang
+    - Martin Heller
+  - authors:
+    - Tianbi Zhang
+    - Raynald Gauvin
+    - Aimo Winkelmann
+    - Ben Britton
+    title: Dynamical Simulation of On-axis Transmission Kikuchi Patterns Based on Accurate Diffraction Geometry Calibration
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.18157637
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ben Britton
+    - Tianbi Zhang
+    title: 'Data Bundle for: Angular Resolution Enhancement of Electron Backscatter Diffraction Patterns'
+    journal: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.17905368
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Tianbi Zhang
+    - Jakub Holzer
+    - Tomáš Vystavěl
+    - Miroslav Kolíbal
+    - Estácio Paiva de Araújo
+    - Chris Stephens
+    - Ben Britton
+    title: Characterization of WSe2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses
+    journal: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15741760
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ben Britton
+    - Tianbi Zhang
+    - Ruth M. Birch
+    - Graeme J. Francolini
+    - Ebru Karakurt Uluscu
+    title: Practical considerations for microstructure mapping with direct electron detector-based electron backscatter diffraction
+    journal: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.15192783
+    trainees:
+    - Tianbi Zhang
+    - Ruth M. Birch
+    - Graeme J. Francolini
+    - Ebru Karakurt Uluscu
+  - authors:
+    - Tianbi Zhang
+    - Lukas Berners
+    - Jakub Holzer
+    - Ben Britton
+    title: Comparison of Kikuchi Diffraction Geometries in Scanning Electron Microscope
+    journal: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.14111773
+    trainees:
+    - Tianbi Zhang
+    - Lukas Berners
+  - authors:
+    - Graeme J. Francolini
+    - Ben Britton
+    title: Data for "Microstructural characterization to reveal evidence of shock deformation in a Campo del Cielo meteorite fragment" by G. J. Francolini and T. B. Britton published in Materials Characterization (2025) & preprinted on the ArXiv (https://arxiv.org/abs/2408.16901)
+    journal: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.14854284
+    trainees:
+    - Graeme J. Francolini
+  - authors:
+    - Tianhong Gu
+    - Yilun Xu
+    - Ben Britton
+    - Christopher M. Gourlay
+    - Fionn P. E. Dunne
+    title: Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders
+    journal: Zenodo
+    year: 2024
+    doi: 10.5281/zenodo.13970718
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    - Warren J. Poole
+    title: 'Dataset for: Improving parent-austenite twinned grain reconstruction using electron backscatter diffraction in low carbon austenite'
+    journal: Zenodo
+    year: 2024
+    doi: 10.5281/zenodo.13380514
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: 'Dataset for: Improved understanding of the growth of blocky alpha in welded Zircaloy-4'
+    journal: Zenodo
+    year: 2024
+    doi: 10.5281/zenodo.10689658
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Tianbi Zhang
+    - Ben Britton
+    title: A simple, static and stage mounted direct electron detector based electron backscatter diffraction system
+    journal: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.10207835
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ben Britton
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Yi Guo
+    - Tianbi Zhang
+    title: 'benjaminbritton/AstroEBSD: Direction Electron Detection - Static Stage Set Up'
+    journal: Zenodo (software)
+    year: 2023
+    doi: 10.5281/zenodo.10204583
+    trainees:
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Yi Guo
+    - Tianbi Zhang
+  - authors:
+    - Tianbi Zhang
+    - Ben Britton
+    title: Exposure fusion applied to enable wider-angle transmission Kikuchi diffraction with direct electron detectors
+    journal: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.8030031
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ruth M. Birch
+    - James O. Douglas
+    - Ben Britton
+    title: 'Dataset for: Characterization of local deformation around hydrides in Zircaloy-4 using conventional and high angular resolution electron backscatter diffraction'
+    journal: Zenodo
+    year: 2023
+    doi: 10.5281/zenodo.7971363
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Yilun Xu
+    - Tianhong Gu
+    - Jingwei Xian
+    - Finn Giuliani
+    - Ben Britton
+    - Christopher M. Gourlay
+    - Fionn P. E. Dunne
+    title: 'Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics'
+    journal: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.7039031
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Ning Fang
+    - Ruth M. Birch
+    - Ben Britton
+    title: 'Data for: Optimizing broad ion beam polishing of zircaloy-4 for electron backscatter diffraction analysis'
+    journal: Zenodo
+    year: 2022
+    doi: 10.5281/zenodo.5828204
+    trainees:
+    - Ning Fang
+    - Ruth M. Birch
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: 'Dataset: Zr EBSD maps rotated at 0, 50 & 90 degrees'
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4925663
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Tea-Sung Jun
+    - Ayan Bhowmik
+    - Xavier Maeder
+    - Giorgio Sernicola
+    - Tommaso Giovannini
+    - Igor P. Dolbnya
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: Data for "In-situ diffraction based observations of slip near phase boundaries in titanium through micropillar compression"
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4891963
+    trainees:
+    - Tea-Sung Jun
+    - Giorgio Sernicola
+  - authors:
+    - Yi Guo
+    - Cui Zong
+    - Ben Britton
+    title: Development of local plasticity around voids during tensile deformation
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4672623
+    trainees:
+    - Yi Guo
+  - authors:
+    - Chris Bilsland
+    - Ben Britton
+    - Andrew Barrow
+    title: 'Data for: Correlative statistical microstructural assessment of precipitates and their distribution, with simultaneous electron backscatter diffraction and energy dispersive X-ray spectroscopy'
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4642312
+    trainees:
+    - Chris Bilsland
+  - authors:
+    - Ruth M. Birch
+    - Ben Britton
+    title: 'Dataset for: Effective structural unit analysis in hexagonal close packed alloys – reconstruction of prior beta microstructures & crystal orientation post processing analysis'
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4632039
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Zhuocheng Xu
+    - Ben Britton
+    - Yi Guo
+    title: Casting voids in nickel superalloy and the mechanical behaviour under room temperature tensile deformation
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4432446
+    trainees:
+    - Zhuocheng Xu
+    - Yi Guo
+  - authors:
+    - Tianhong Gu
+    - Ben Britton
+    - Christopher M. Gourlay
+    title: The Role of Lengthscale in the Creep of Sn-3Ag-0.5Cu Solder Microstructures
+    journal: Zenodo
+    year: 2021
+    doi: 10.5281/zenodo.4428305
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Vivian Tong
+    - Ben Britton
+    title: 'Data for "TrueEBSD: correcting spatial distortions in electron backscatter diffraction maps"'
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.4282885
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Siyang Wang
+    - Finn Giuliani
+    - Ben Britton
+    title: 'Data for ''Slip-hydride interactions in Zircaloy-4: Multiscale mechanical testing and characterisation'''
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.4032418
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Thibaut Dessolier
+    - Thomas P. McAuliffe
+    - Wouter J. Hamer
+    - Chrétien G. M. Hermse
+    - Ben Britton
+    title: Effect of high temperature service on the complex through-wall microstructure of centrifugally cast HP40 reformer tube
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.4001600
+    trainees:
+    - Thibaut Dessolier
+    - Thomas P. McAuliffe
+  - authors:
+    - Tianhong Gu
+    - Vivian Tong
+    - Christopher M. Gourlay
+    - Ben Britton
+    title: In-situ study of creep in Sn-3Ag-0.5Cu solder
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.3901664
+    trainees:
+    - Tianhong Gu
+    - Vivian Tong
+  - authors:
+    - Thomas P. McAuliffe
+    - David Dye
+    - Ben Britton
+    title: Data bundle for "Spherical-angular dark field imaging and sensitive microstructural phase clustering with unsupervised machine learning"
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.3837276
+    trainees:
+    - Thomas P. McAuliffe
+  - authors:
+    - Thomas P. McAuliffe
+    - Ben Britton
+    title: AstroEBSD Superalloy Example Data
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.3737987
+    trainees:
+    - Thomas P. McAuliffe
+  - authors:
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Chris Bilsland
+    - Dafni Daskalaki Mountanou
+    - David Dye
+    - Ben Britton
+    title: Data bundle for "Advancing characterisation with statistics from correlative electron diffraction and X-ray spectroscopy, in the scanning electron microscope"
+    journal: Zenodo
+    year: 2020
+    doi: 10.5281/zenodo.3617455
+    trainees:
+    - Thomas P. McAuliffe
+    - Alex Foden
+    - Chris Bilsland
+    - Dafni Daskalaki Mountanou
+  - authors:
+    - Yi Guo
+    - Ben Britton
+    title: Micro-Laue diffraction data used in the publication 'Dislocation density distribution at slip band-grain boundary intersections'
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.3521826
+    trainees:
+    - Yi Guo
+  - authors:
+    - Alex Foden
+    - Ben Britton
+    title: Undeformed silicon EBSD dataset
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.3459415
+    trainees:
+    - Alex Foden
+  - authors:
+    - Siyang Wang
+    - Szilvia Kalácska
+    - Xavier Maeder
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: Data for 'The effect of δ-hydride on the micromechanical deformation of a Zr alloy studied by in situ high angular resolution electron backscatter diffraction'
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.3363737
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Ben Britton
+    title: Deformed iron data set
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.2609221
+  - authors:
+    - Aimo Winkelmann
+    - Ben Britton
+    - Gert Nolze
+    title: EBSD Kikuchi Pattern Analysis, Silicon 15kV
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.2565061
+  - authors:
+    - Tea-Sung Jun
+    - Xavier Maeder
+    - Ayan Bhowmik
+    - Gaylord Guillonneau
+    - Johann Michler
+    - Finn Giuliani
+    - Ben Britton
+    title: Data bundle for "The role of beta-titanium ligaments in the deformation of dual phase titanium alloys"
+    journal: Zenodo
+    year: 2019
+    doi: 10.5281/zenodo.2536520
+    trainees:
+    - Tea-Sung Jun
+  - authors:
+    - Siyang Wang
+    - Finn Giuliani
+    - Ben Britton
+    title: Data for 'Variable temperature micropillar compression to reveal ⟨a⟩ basal slip properties of Zircaloy-4'
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.2419902
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Ben Britton
+    - Vivian Tong
+    - David Dye
+    - Alexander J. Knowles
+    title: 'Data Bundle for "Rapid electron backscatter diffraction mapping: Painting by numbers"'
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1488072
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Ruth M. Birch
+    - Siyang Wang
+    - Vivian Tong
+    - Ben Britton
+    title: 'Data bundle for "Short communication: The effect of cooling rate and grain size on hydride microstructure in Zircaloy-4"'
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1481824
+    trainees:
+    - Ruth M. Birch
+    - Siyang Wang
+    - Vivian Tong
+  - authors:
+    - Ben Britton
+    title: Silicon Single Crystal Diffraction Pattern
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1450892
+  - authors:
+    - Ben Britton
+    - Jim L. R. Hickey
+    title: Example MTEX EBSD data from Iron
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1434868
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - Ben Britton
+    - Vivian Tong
+    - Daniel Goran
+    title: Space rocks and optimising scanning electron channelling contrast Dataset
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1283450
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Ben Britton
+    - Jim L. R. Hickey
+    title: Deformed Iron EBSD data set
+    journal: Zenodo
+    year: 2018
+    doi: 10.5281/zenodo.1214829
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - Vivian Tong
+    - Sudha Joseph
+    - Abigail K. Ackerman
+    - David Dye
+    - Ben Britton
+    title: Data for "Using transmission Kikuchi diffraction to characterise alpha variants in an alpha+beta titanium alloy"
+    journal: Zenodo
+    year: 2017
+    doi: 10.5281/zenodo.439334
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Giorgio Sernicola
+    - Tommaso Giovannini
+    - Punit Patel
+    - James R. Kermode
+    - Daniel S. Balint
+    - Ben Britton
+    - Finn Giuliani
+    title: Data for "In situ stable crack growth at the micron scale"
+    journal: Zenodo
+    year: 2017
+    doi: 10.5281/zenodo.398831
+    trainees:
+    - Giorgio Sernicola
+  - authors:
+    - Ayan Bhowmik
+    - Igor P. Dolbnya
+    - Ben Britton
+    - Nicholas G. Jones
+    - Giorgio Sernicola
+    - Claudia Walter
+    - Peter Gille
+    - David Dye
+    - William J. Clegg
+    - Finn Giuliani
+    title: Using coupled micropillar compression and micro-Laue diffraction to investigate deformation mechanisms in a complex metallic alloy Al13Co4
+    journal: Zenodo
+    year: 2016
+    doi: 10.5281/zenodo.47061
+    trainees:
+    - Giorgio Sernicola
+  - authors:
+    - Tiantian Zhang
+    - Jun Jiang
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Crack nucleation using combined crystal plasticity modelling, HR-DIC and HR-EBSD in a superalloy containing non-metallic inclusions under fatigue
+    journal: Zenodo
+    year: 2015
+    doi: 10.5281/zenodo.33847
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jun Jiang
+    - Tiantian Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: Deformation Compatibility in a Single Crystalline Ni Superalloy
+    journal: Zenodo
+    year: 2015
+    doi: 10.5281/zenodo.31710
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Vivian Tong
+    - Jun Jiang
+    - Angus J. Wilkinson
+    - Ben Britton
+    title: Data for "The effect of pattern overlap on the accuracy of high resolution electron backscatter diffraction measurements"
+    journal: Zenodo
+    year: 2015
+    doi: 10.5281/zenodo.17144
+    trainees:
+    - Vivian Tong
+    - Jun Jiang
+- id: theses
+  title: Theses
+  items:
+  - authors:
+    - Tianbi Zhang
+    title: Kikuchi diffraction in the scanning electron microscope with direct electron detectors
+    journal: PhD thesis, University of British Columbia
+    year: 2026
+    doi: 10.14288/1.0451709
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Shuheng Li
+    title: Deformation of magnesium and its alloys across temperatures by spherical indentation and 3D-EBSD
+    journal: PhD thesis, University of British Columbia
+    year: 2026
+    doi: 10.14288/1.0454189
+    trainees:
+    - Shuheng Li
+  - authors:
+    - Ning Fang
+    title: Understanding high strain rate deformation in hexagonal close-packed alloys
+    journal: PhD thesis, Imperial College London
+    year: 2023
+    doi: 10.25560/126472
+    trainees:
+    - Ning Fang
+  - authors:
+    - Ruth M. Birch
+    title: Exploring grain growth & hydride precipitation behaviour in Zircaloy-4
+    journal: PhD thesis, Imperial College London
+    year: 2022
+    doi: 10.25560/115972
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Max Emmanuel
+    title: Study of grain boundary character in WC-Co
+    journal: PhD thesis, Imperial College London
+    year: 2022
+    doi: 10.25560/111206
+    trainees:
+    - Max Emmanuel
+  - authors:
+    - Chris Bilsland
+    title: Correlative statistical microstructural characterisation of precipitates
+    journal: PhD thesis, Imperial College London
+    year: 2022
+    doi: 10.25560/122747
+    trainees:
+    - Chris Bilsland
+  - authors:
+    - Thomas P. McAuliffe
+    title: Quantitative electron microscopy for microstructural characterisation
+    journal: PhD thesis, Imperial College London
+    year: 2020
+    doi: 10.25560/91384
+    trainees:
+    - Thomas P. McAuliffe
+  - authors:
+    - Alex Foden
+    title: Advancement and applications of the template matching approach to indexing electron backscatter patterns
+    journal: PhD thesis, Imperial College London
+    year: 2020
+    doi: 10.25560/104678
+    trainees:
+    - Alex Foden
+  - authors:
+    - Siyang Wang
+    title: Microstructural characterisation and mechanical testing of zirconium alloys and hydrides
+    journal: PhD thesis, Imperial College London
+    year: 2019
+    doi: 10.25560/95972
+    trainees:
+    - Siyang Wang
+  - authors:
+    - Jim L. R. Hickey
+    title: Microstructural degradation and failure of steels from mechanical loading and hydrogen charging
+    journal: PhD thesis, Imperial College London
+    year: 2019
+    doi: 10.25560/89909
+    trainees:
+    - Jim L. R. Hickey
+  - authors:
+    - William White
+    title: 'The influence of solute diffusion and anisotropic elasticity on the deformation of iron: a study using planar discrete dislocation plasticity'
+    journal: PhD thesis, Imperial College London
+    year: 2019
+    doi: 10.25560/94903
+    trainees:
+    - William White
+  - authors:
+    - Simon Wyatt
+    title: Texture evolution in Ti-6Al-4V
+    journal: PhD thesis, Imperial College London
+    year: 2019
+    doi: 10.25560/96474
+    trainees:
+    - Simon Wyatt
+  - authors:
+    - Tianhong Gu
+    title: Observations of microstructure evolution and damage of SAC305 solder alloys during thermal and mechanical loadings
+    journal: PhD thesis, Imperial College London
+    year: 2018
+    doi: 10.25560/87948
+    trainees:
+    - Tianhong Gu
+  - authors:
+    - Suki Adande
+    title: The micromechanical testing of Ni based superalloys
+    journal: PhD thesis, Imperial College London
+    year: 2018
+    doi: 10.25560/87757
+    trainees:
+    - Suki Adande
+  - authors:
+    - Giorgio Sernicola
+    title: Developing small scale fracture tests for polycrystalline diamond
+    journal: PhD thesis, Imperial College London
+    year: 2018
+    doi: 10.25560/60647
+    trainees:
+    - Giorgio Sernicola
+  - authors:
+    - Vivian Tong
+    title: EBSD characterisation of heterogeneous microstructures in zirconium alloys
+    journal: PhD thesis, Imperial College London
+    year: 2016
+    doi: 10.25560/55106
+    trainees:
+    - Vivian Tong

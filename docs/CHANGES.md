@@ -297,3 +297,7 @@
 ## Email protection (December 2026)
 
 - Email addresses are now revealed only on click (assets/js/contact.js, _includes/email.html). Do not add plain addresses to pages.
+
+## Publications layout (December 2026)
+
+- Publications moved to _data/pubs.yml and shown as cards; author names standardised from DOI records; datasets and theses added.
