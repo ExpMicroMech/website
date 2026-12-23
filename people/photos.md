@@ -18,7 +18,7 @@ permalink: /people/photos/
 <div><h3>Group bowling night</h3>
 <p class="meta"><time datetime="2026-12-10">10 December 2026</time> · Vancouver</p></div>
 <div><p><strong>From left:</strong> Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon</p>
-<p class="note">Not pictured: Bita, Matt and Allison.</p></div>
+<p class="note">Away: Bita, Matt and Allison.</p></div>
 </figcaption>
 </figure>
 
