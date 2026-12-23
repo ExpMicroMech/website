@@ -3,8 +3,16 @@ title: "Blog"
 permalink: /blog/
 ---
 
-Read writing from Dr Ben Britton on [Medium](https://medium.com/@BMatB).
+Recent writing from Dr Ben Britton on [Medium](https://bmatb.medium.com/) ([RSS feed](https://bmatb.medium.com/feed)).
 
-> Atomic wizard, practicing at Imperial College London. Plays with metals. Swooshes down ski slopes. Pegs it round parks.
+<div class="posts">
+{% for post in site.data.medium %}
+<article>
+<h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+<p class="caption"><time datetime="{{ post.date }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
+<p>{{ post.summary | escape }}</p>
+</article>
+{% endfor %}
+</div>
 
-[Dr Ben Britton on Medium](https://medium.com/@BMatB){: .button}
+[All posts on Medium](https://bmatb.medium.com/){: .button}

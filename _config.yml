@@ -9,4 +9,4 @@ plugins:
 defaults:
   - scope: { path: "" }
     values: { layout: default }
-exclude: [README.md, docs, Gemfile, Gemfile.lock, vendor]
+exclude: [README.md, docs, scripts, Gemfile, Gemfile.lock, vendor]

@@ -18,6 +18,13 @@ Live at https://expmicromech.github.io/website/
 - **Add a YouTube video:** `{% include youtube.html id="VIDEO_ID" title="Description" %}`
 - **Change the look:** `assets/css/site.css` and `_layouts/default.html`
 
+## Blog
+
+The Blog page lists the latest posts from https://bmatb.medium.com/.
+A daily GitHub Action (`.github/workflows/medium-feed.yml`) saves them to `_data/medium.json`; do not edit that file by hand.
+To update straight away, open Actions > "Update blog from Medium" > Run workflow.
+GitHub pauses scheduled workflows after 60 days without repository activity; re-enable it from the same page.
+
 ## Preview locally
 
     bundle install

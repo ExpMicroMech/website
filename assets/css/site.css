@@ -51,3 +51,4 @@ footer{clear:both;text-align:center;font-size:.95rem;color:var(--muted);padding:
   .split,.figures{grid-template-columns:1fr}
   img.float{float:none;display:block;max-width:100%;margin:1rem 0}
 }
+.posts h2{font-size:1.35rem;margin:2rem 0 .25rem}.posts p{margin:.25rem 0}.posts{margin-bottom:2rem}
