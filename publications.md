@@ -28,8 +28,10 @@ The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](http://www.arxiv.org) l
 {% if s.numbering == "own" %}{% assign own = s.items.size %}{% endif %}
 <ul class="pubs">
 {% for p in s.items %}<li class="pub">
-<p class="cite">{% if s.numbering == "journal" %}<span class="num">{{ number }}.</span> {% assign number = number | minus: 1 %}{% elsif s.numbering == "own" %}<span class="num">{{ own }}.</span> {% assign own = own | minus: 1 %}{% elsif p.n %}<span class="num">{{ p.n }}.</span> {% endif %}{% for a in p.authors %}{% if p.trainees contains a %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}, <em class="title">“{{ p.title }}”</em>, {{ p.journal }}{% if p.year %} ({{ p.year }}){% endif %}{% if p.note %}. {{ p.note }}{% endif %}</p>
+{% if s.id == "software" %}<p class="cite"><strong>{{ p.title }}</strong>: {{ p.about }}</p>
+<p class="refs"><a href="{{ p.url }}">{{ p.url }}</a></p>
+{% else %}<p class="cite">{% if s.numbering == "journal" %}<span class="num">{{ number }}.</span> {% assign number = number | minus: 1 %}{% elsif s.numbering == "own" %}<span class="num">{{ own }}.</span> {% assign own = own | minus: 1 %}{% elsif p.n %}<span class="num">{{ p.n }}.</span> {% endif %}{% for a in p.authors %}{% if p.trainees contains a %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}, <em class="title">“{{ p.title }}”</em>, {{ p.journal }}{% if p.year %} ({{ p.year }}){% endif %}{% if p.note %}. {{ p.note }}{% endif %}</p>
 {% if p.preprint or p.doi or p.url or p.links %}<p class="refs">{% if p.preprint %}<a href="{{ p.preprint }}">preprint</a> {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi | replace: '<', '%3C' | replace: '>', '%3E' }}">https://doi.org/{{ p.doi | escape }}</a> {% endif %}{% if p.url %}<a href="{{ p.url }}">{{ p.url }}</a> {% endif %}{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p>{% endif %}
-</li>
+{% endif %}</li>
 {% endfor %}</ul>
 {% endfor %}

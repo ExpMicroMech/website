@@ -2806,6 +2806,19 @@
     trainees:
     - Vivian Tong
     - Jun Jiang
+- id: software
+  title: Software
+  note: Open-source code and tutorials from the <a href="https://github.com/ExpMicroMech/">group's GitHub page</a>.
+  items:
+  - title: AstroEBSD
+    about: A software tool for EBSD and ECCI pattern analysis, including indexing and ECP-informed ECCI.
+    url: https://github.com/ExpMicroMech/AstroEBSD
+  - title: MTEX_Workshop
+    about: A tutorial set on getting started with MTEX, routinely offered at UBC.
+    url: https://github.com/ExpMicroMech/MTEX_Workshop
+  - title: ParentBOR
+    about: Reconstruction of parent grain orientations in HCP alloys.
+    url: https://github.com/ExpMicroMech/ParentBOR
 - id: theses
   title: Theses
   items:

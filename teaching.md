@@ -58,6 +58,12 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 | College Lecturer (tutorials in microplasticity and macroplasticity), St Catherine’s College | Undergraduate | 2010 to 2011 |
 {: .stack}
 
+## Workshops
+
+### Getting started with MTEX
+
+A tutorial set for analyzing EBSD data with MTEX, routinely offered at UBC. It includes example data, loading scripts and worked examples to run section by section in MATLAB. [Get the workshop materials on GitHub](https://github.com/ExpMicroMech/MTEX_Workshop).
+
 ## Online Lectures
 
 {% assign yt = site.data.youtube %}{% assign thousands = yt.total | divided_by: 1000 %}
