@@ -78,7 +78,7 @@ In thin oxide films, tiny domains and boundaries can decide what a material does
 
 Microscopy is about probing a material with light, X-rays, electrons or ions, and reading what comes back to learn about its structure and chemistry. Understanding materials often starts with this kind of characterization. Depending on the research question, we reach for the simplest and most easily understood method that will answer it, and we often combine methods (a correlative approach) to get the full picture.
 
-For many areas of research, our basic workflow is sample preparation, then optical microscopy, then a mix of optical, X-ray, scanning or transmission electron, and ion microscopy and diffraction. We know how these techniques work and how to make the most of them, for both quantitative and qualitative analysis.
+For many areas of research, our basic workflow starts with sample preparation and optical microscopy. We then add microscopy and diffraction methods as the question requires, using light, X-rays, ions or electrons (in the scanning or transmission electron microscope). We know how these techniques work and how to make the most of them, for both quantitative and qualitative analysis.
 
 We also develop and apply more advanced techniques, and target our research at unlocking new modes of characterization through new workflows, hardware, software and machine learning methods.
 
