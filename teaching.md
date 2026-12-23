@@ -16,6 +16,8 @@ permalink: /teaching/
 
 **MANU 480: Advanced Manufacturing Processes II**, University of British Columbia.
 
+**MECH 222**: guest lectures on equity, diversity and inclusion (2023 to present), University of British Columbia.
+
 ### Graduate
 
 Informal teaching through the **Characterization @ UBC** Fall and Summer Schools and Clinics. This includes co-organising a three-day fall school that trained 80 delegates in materials characterization.
@@ -29,7 +31,6 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 | MANU 458: Manufacturing for Clean Energy | Undergraduate | 2023 to 2025 |
 | MANU 400A: Special Topics, Manufacturing for Clean Energy | Undergraduate | 2022 |
 | MANU 481: Advanced Manufacturing Processes III | Undergraduate | 2021 |
-| MECH 222: guest lectures on equity, diversity and inclusion | Undergraduate | |
 {: .stack}
 
 ### Imperial College London
@@ -37,8 +38,8 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 | Course or role | Level | Years |
 |---|---|---|
 | MSE 104: Deformation and Strength (lectures and tutorials) | Undergraduate, first year | 2012 to 2017 |
-| MSE 307: Engineering Alloys (module leader) | Undergraduate, third year | From 2017 |
-| MSE 414: Zirconium | Fourth year, MSc and MRes | From 2014 |
+| MSE 307: Engineering Alloys (module leader) | Undergraduate, third year | 2017 to 2021 |
+| MSE 414: Zirconium | Fourth year, MSc and MRes | 2014 to 2021 |
 | MATE97049: Fusion and Advanced Reactors (module development and lectures) | | |
 | Electron microscopy: SEM, EBSD, FIB and EDS | PhD | From 2015 |
 | Introduction for PhD students: writing and conferences (two years) | PhD | |
@@ -54,7 +55,7 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 | Role | Level | Years |
 |---|---|---|
 | Senior Demonstrator, third-year Materials Characterisation module | Undergraduate | 2011 to 2012 |
-| College Lecturer (tutorials), St Catherine’s College | Undergraduate | 2010 to 2011 |
+| College Lecturer (tutorials in microplasticity and macroplasticity), St Catherine’s College | Undergraduate | 2010 to 2011 |
 {: .stack}
 
 ## Online Lectures
