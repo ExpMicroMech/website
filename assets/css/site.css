@@ -167,3 +167,24 @@ button.contact:hover{color:var(--accent-text)}
   .coc-body h2,.coc-body h3,#download,#contents{scroll-margin-top:.5rem}
   .to-top{display:block}
 }
+
+/* Research landing page */
+.jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+.jump a{padding:.4rem .8rem;background:var(--side);border:1px solid var(--line);border-radius:4px;text-decoration:none;font-size:.95rem}
+.jump a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:8rem}
+.cards.areas,.cards.work{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.cards.work{grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+@media (max-width:600px){.cards.work{grid-template-columns:1fr}}
+.cards.areas article>*,.cards.work article>*{margin-left:1rem;margin-right:1rem}
+.cards.areas h3,.cards.work h3{margin-top:1rem}
+.cards.areas ul{padding-left:1.1rem;font-size:.95rem;line-height:1.45}
+.cards.work article{display:flex;flex-direction:column}
+.cards.work .go{font-weight:600}
+.cards.work article>p:last-child{margin-top:auto}
+.callout{background:var(--side);border-left:4px solid var(--accent);padding:.1rem 1.25rem}
+.places.trio{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.places.trio p{font-size:1rem;line-height:1.5}
+.cards.linked article{position:relative}
+.cards.linked h3 a::after{content:"";position:absolute;inset:0}
+.cards.linked article:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}
