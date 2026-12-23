@@ -36,7 +36,7 @@ If you would like to work with us, please see our [current opportunities]({{ "/p
 <h2 id="{{ group.id }}">{{ group.title }}</h2>
 <div class="cards team-cards">
 {% for p in group.people %}<article>
-<h3>{{ p.name }}</h3>
+<h3><span class="num">{{ forloop.index }}.</span> {{ p.name }}</h3>
 {% if p.background %}<p class="role">{{ p.background }}</p>{% endif %}
 <p>{{ p.about }}</p>
 {% if p.support %}<p class="support">{{ p.support }}</p>{% endif %}
