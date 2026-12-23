@@ -41,17 +41,6 @@ For how the basic techniques work, and what equipment we have, see our [equipmen
 ### Choosing a technique
 {: .no_toc}
 
-Start from what you want to know, or browse the techniques.
-
-| If you want to know | Start with |
-|---|---|
-| Grain orientations, texture and phases | [EBSD]({{ '/research/ebsd/' | relative_url }}) |
-| Elastic strain and dislocation density | [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' | relative_url }}) |
-| The shape and connectivity of features in 3D | [3D microscopy]({{ '/research/3d-microscopy/' | relative_url }}) |
-| Nanoscale structure from diffraction | [4D-STEM]({{ '/research/4d-stem/' | relative_url }}) |
-| Individual defects and domains in bulk samples | [ECCI]({{ '/research/ecci/' | relative_url }}) |
-| Where strain localizes during deformation | [Digital image correlation]({{ '/research/dic/' | relative_url }}) |
-
 <div class="cards linked">
 <article>
 <img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
@@ -84,6 +73,17 @@ Start from what you want to know, or browse the techniques.
 <p>Pattern simulation, image analysis, EBSD analysis workflows, crystal plasticity and open tools such as AstroEBSD.</p>
 </article>
 </div>
+
+You can also start from what you want to know.
+
+| If you want to know | Start with |
+|---|---|
+| Grain orientations, texture and phases | [EBSD]({{ '/research/ebsd/' | relative_url }}) |
+| Elastic strain and dislocation density | [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' | relative_url }}) |
+| The shape and connectivity of features in 3D | [3D microscopy]({{ '/research/3d-microscopy/' | relative_url }}) |
+| Nanoscale structure from diffraction | [4D-STEM]({{ '/research/4d-stem/' | relative_url }}) |
+| Individual defects and domains in bulk samples | [ECCI]({{ '/research/ecci/' | relative_url }}) |
+| Where strain localizes during deformation | [Digital image correlation]({{ '/research/dic/' | relative_url }}) |
 
 ## Where we apply it
 {: #where}
