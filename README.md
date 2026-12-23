@@ -5,7 +5,7 @@ Live at https://expmicromech.github.io/website/
 
 ## Editing
 
-- **Change a page:** edit its `.md` file (for example `people.md` or `publications.md`). You can do this in the GitHub web editor; the site rebuilds after you commit to `main`.
+- **Change a page:** edit its `.md` file (for example `people.md` or `_data/pubs.yml` for publications). You can do this in the GitHub web editor; the site rebuilds after you commit to `main`.
 - **Add a page:** create a `.md` file with the header below, then add it to `_data/navigation.yml`.
 
       ---
@@ -27,8 +27,8 @@ GitHub pauses scheduled workflows after 60 days without repository activity; re-
 
 ## Paper count and recent research
 
-The home page shows the number of journal papers and the three highest-numbered ones, read from `publications.md` above the "Conference Publications" heading.
-A GitHub Action (`.github/workflows/paper-count.yml`) updates `_data/publications.json` every Monday and whenever `publications.md` changes; do not edit that file by hand.
+The home page shows the number of journal papers and the three highest-numbered ones, read from `_data/pubs.yml`. Add a new paper at the top of its section there; numbering is automatic.
+A GitHub Action (`.github/workflows/paper-count.yml`) updates `_data/publications.json` every Monday and whenever `_data/pubs.yml` changes; do not edit that file by hand.
 Each new entry needs a number and full stop, a title in "quotes" and a link.
 
 ## Preview locally
