@@ -5,8 +5,6 @@ permalink: /people/
 class: team
 ---
 
-Please note that all members of the Experimental Micromechanics Research Group are expected to uphold our [Code of Conduct]({{ "/people/code-of-conduct/" | relative_url }}).
-
 If you are interested in joining the group, please see the [opportunities]({{ "/people/opportunities/" | relative_url }}) page.
 
 {::options toc_levels="2,3" /}
@@ -120,10 +118,14 @@ Materials Engineering, UBC · 2026-2027 undergraduate thesis
 
 Matthew is working with us to help develop correlative and hierarchical data analysis methods for faster SEM-based analytical electron microscopy techniques.
 
+## Alumni, Photos and Conduct
+
+- Past members are listed on our [alumni page]({{ "/people/alumni/" | relative_url }}).
+- If you would like to look back at moments from the group’s history, browse our [archive of group photos]({{ "/people/photos/" | relative_url }}).
+- All current group members are expected to follow our [Code of Conduct]({{ "/people/code-of-conduct/" | relative_url }}).
+
 ## Honourable Mentions
 
 ### Waffles
 
 Waffles (the 🐕) keeps us entertained, and will often be found joining group activities & around UBC.
-
-Past members are listed on the [alumni page]({{ "/people/alumni/" | relative_url }}). See also our [group photos]({{ "/people/photos/" | relative_url }}).
