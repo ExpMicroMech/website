@@ -120,7 +120,10 @@ th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px 
 .cards.team-cards p{margin:.55rem 0 0}
 .cards.team-cards .role{margin-top:.15rem;font-size:.9rem;line-height:1.4}
 .cards.team-cards .support{font-size:.9rem;color:var(--muted)}
-.links{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.9rem}
 .links a{border:1px solid var(--line);padding:.15rem .55rem;text-decoration:none;overflow-wrap:anywhere}
 .links a:hover{border-color:var(--accent)}
 .cards.team-cards .links{margin-top:auto;padding-top:.8rem}
+.pi-links{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.25rem;align-items:baseline;margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.95rem}
+.pi-links dt{font-weight:600}.pi-links dd{margin:0;overflow-wrap:anywhere}
+@media (max-width:500px){.pi-links{grid-template-columns:1fr;gap:.3rem}.pi-links dd{margin-bottom:.6rem}}
