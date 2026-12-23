@@ -281,3 +281,7 @@
 ## People page links (December 2026)
 
 - Added alumni, group photo and code of conduct links below the current team, and corrected Katherine Lumley's name.
+
+## Awards by year (December 2026)
+
+- people/awards.md is now grouped by year, newest first. Add new awards under the matching year.
