@@ -12,6 +12,8 @@ The '**Question**' is as posed by a student in the cohort (with some minor editi
 
 ## MSE 307 Questions:
 
+From MSE 307, Engineering Alloys, at Imperial College London.
+
 **Question:** In the Kroll processing of titanium. How is the chlorine managed, with respect to disposal and reuse?
 
 **Answer:** A full description of the Kroll process can be found in the paper by [Nakamura et al. (2017)](https://www.jim.or.jp/journal/e/pdf3/58/03/319.pdf). Chlorine and magnesium are continually re-used in this process, as they can be decomposed back to chlorine gas and magnesium metal through electrolysis.
@@ -33,6 +35,8 @@ The '**Question**' is as posed by a student in the cohort (with some minor editi
 **Answer:** The BOR indicates that the basal plane of the HCP can be parallel to the {101} plane of the BCC phase, and one &lt;a> direction can overlap with a a/2&lt;111> Burgers vector in the BCC phase. This restricts the number of orientational variants observed in the HCP phase when sampling through the solid state phase transformation. For more examples, see section 4a of [Britton et al.](http://rspa.royalsocietypublishing.org/content/471/2178/20140881) and crystallographic analysis in [Tong et al.](https://dx.doi.org/10.1111/jmi.12569) for more examples (and follow-on references).
 
 ## MSE 104 Questions:
+
+From MSE 104, Deformation and Strength, at Imperial College London.
 
 **Question:** In the pile-up model, why does a larger grain size lead to a larger stress?
 

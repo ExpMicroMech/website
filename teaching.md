@@ -22,17 +22,40 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 
 ## Past Teaching
 
-| Course or role | Institution | Level | Years |
-|---|---|---|---|
-| MANU 458: Manufacturing for Clean Energy | UBC | Undergraduate | 2023 to 2025 |
-| MANU 400A: Special Topics, Manufacturing for Clean Energy | UBC | Undergraduate | 2022 |
-| MANU 481: Advanced Manufacturing Processes III | UBC | Undergraduate | 2021 |
-| MECH 222: guest lectures on equity, diversity and inclusion | UBC | Undergraduate | |
-| MSE 104 | Imperial College London | Undergraduate | |
-| MSE 307 | Imperial College London | Undergraduate | |
-| Electron microscopy lecture course | Imperial College London | Postgraduate | |
-| Senior Demonstrator, third-year Materials Characterisation module | University of Oxford | Undergraduate | 2011 to 2012 |
-| College Lecturer, St Catherine’s College | University of Oxford | Undergraduate | 2010 to 2011 |
+### University of British Columbia
+
+| Course | Level | Years |
+|---|---|---|
+| MANU 458: Manufacturing for Clean Energy | Undergraduate | 2023 to 2025 |
+| MANU 400A: Special Topics, Manufacturing for Clean Energy | Undergraduate | 2022 |
+| MANU 481: Advanced Manufacturing Processes III | Undergraduate | 2021 |
+| MECH 222: guest lectures on equity, diversity and inclusion | Undergraduate | |
+{: .stack}
+
+### Imperial College London
+
+| Course or role | Level | Years |
+|---|---|---|
+| MSE 104: Deformation and Strength (lectures and tutorials) | Undergraduate, first year | 2012 to 2017 |
+| MSE 307: Engineering Alloys (module leader) | Undergraduate, third year | From 2017 |
+| MSE 414: Zirconium | Fourth year, MSc and MRes | From 2014 |
+| MATE97049: Fusion and Advanced Reactors (module development and lectures) | | |
+| Electron microscopy: SEM, EBSD, FIB and EDS | PhD | From 2015 |
+| Introduction for PhD students: writing and conferences (two years) | PhD | |
+| Director, MSc in Advanced Nuclear Engineering (including journal club) | Master’s | 2013 to 2019 |
+{: .stack}
+
+- As director of the MSc in Advanced Nuclear Engineering, Dr Britton was course director and tutor for 91 students.
+- Dr Britton developed MSE 307 around case-based learning, with coursework using MATLAB to solve applied engineering problems.
+- Dr Britton was nominated for Student Academic Choice Awards in 2015, 2016 and 2017.
+
+### University of Oxford
+
+| Role | Level | Years |
+|---|---|---|
+| Senior Demonstrator, third-year Materials Characterisation module | Undergraduate | 2011 to 2012 |
+| College Lecturer (tutorials), St Catherine’s College | Undergraduate | 2010 to 2011 |
+{: .stack}
 
 ## Online Lectures
 

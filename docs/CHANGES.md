@@ -259,3 +259,8 @@
 ## Equipment (December 2026)
 
 - Equipment page rewritten to cover UBC only, based on the Electron Microscopy Laboratory equipment list, with 3D MARVIN and Materials Engineering mechanical testing. Imperial equipment removed (in git history).
+
+## Teaching details (December 2026)
+
+- Added Imperial course titles, years and roles; grouped past teaching by institution.
+- Corrected David Lloyd's institution and the spelling of Li Lin.
