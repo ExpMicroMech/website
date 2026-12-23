@@ -3,34 +3,81 @@ title: "Public Engagement, Media and Advocacy"
 permalink: /media/
 ---
 
-The group is passionate about sharing science, here are a few recent articles and activities in which its members have been involved.
+The group is passionate about sharing science. Here are interviews, talks, comment and coverage involving Professor Ben Britton (UBC Materials Engineering and Imperial College London) and members of the group.
 
 If you are keen to work with any of the team on public engagement, media, or advocacy please {% include email.html who="imperial" label="get in touch" %}.
 
+## Profiles and features
+
+- [Ben Britton on Wikipedia](https://en.wikipedia.org/wiki/Ben_Britton)
+- [UBC Experts Guide](https://news.ubc.ca/expert/ben-britton/): contact point for journalists on nuclear power, materials and manufacturing engineering, electricity generation and equity in STEM.
+- [Creating Space for Neurodivergence](https://apsc.ubc.ca/spotlight/edii/creating-space-for-neurodivergence): Ben talks about dyslexia and academic life (UBC Applied Science).
+- [Interview on the challenges of peer review](https://www.editage.com/insights/too-much-of-modern-peer-review-feels-like-tit-for-tat-gatekeeping-dr-ben-britton) (Editage Insights).
+
+## 2026
+
+- [Turning diffraction into earlier decisions](https://www.tescan.com/news/4d-stem-in-sem-diffraction-characterization): TESCAN interviews Ben about 4D-STEM in the SEM (December).
+- [Ben is named a Tier 1 Canada Research Chair](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs) in Multiscale Correlative Electron Microscopy (UBC Applied Science; also [UBC Materials Engineering](https://mtrl.ubc.ca/2026/05/two-materials-engineering-faculty-named-canada-research-chairs/)).
+
+## 2025
+
+- [Introducing Characterization@UBC](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc), a new research cluster led by Ben.
+
+## 2024
+
+- [Provincial investment supports UBC research infrastructure](https://research.ubc.ca/provincial-investment-through-bckdf-supports-ubc-research-infrastructure), including Materials for Net-Zero, through the B.C. Knowledge Development Fund.
+- [UBC Engineering research awarded over $22M](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc), featuring Materials for Net-Zero, co-led by Ben and Dr Amanda Clifford.
+
+## 2022
+
+- Ben discusses [the future of nuclear fission](https://apsc.ubc.ca/media-coverage?search_media_coverage=britton) on CBC’s On The Coast (December).
+
+## 2021
+
+- [Pride in STEM](https://www.sfu.ca/wwest/projects/best-of-the-WWEST/episode-107-ben-britton.html): Ben is the guest on episode 107 of the Best of the WWEST podcast.
+- [PhD Chats: Diversity and Inclusion](https://podcasts.apple.com/podcast/id1562483091): the episode “An Academic Perspective with Dr. Ben Britton”.
+- [Pride, power and privilege](https://www.tms.org/portal/downloads/profdev/webinars/pride/power_privilege_and_creating_space_TMS.pdf): TMS webinar on creating space for 2SLGBTQ+ people in STEM (slides).
+- [No sexuality please, we’re scientists](https://www.aalto.fi/en/events/no-sexuality-please-were-scientists): talk at Aalto University (February).
+
+## 2020
+
+- [LGBTSTEMDay interview with Dr Ben Britton](https://blogs.imperial.ac.uk/materials/2020/11/17/lgbtstemday-interview-with-dr-ben-britton/) (Imperial Materials).
+- [An interview with Ben Britton](https://lgbtqstem.com/2020/07/24/an-interview-with-ben-britton/) (LGBTQ+ STEM).
+- [Ben on life after a PhD](https://www.discoverphds.com/advice/interviews/dr-ben-britton) (DiscoverPhDs).
+
+## 2019
+
+- [Slack, and other technologies that are transforming lab life](https://www.nature.com/articles/d41586-019-01375-4): Ben on Nature’s Working Scientist podcast.
+- [Get Talking: Pride in STEM](https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem), by Ben in IOM3 Materials World.
+- [Get Talking: Dealing with sexual harassment in materials science](https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science), co-written by Ben in IOM3 Materials World.
+- [No sexuality please, we’re scientists](https://www.imperial.ac.uk/equality/resources/videos-from-imperial/): video of Ben’s talk at Imperial.
+
+## 2018
+
+- [Live at the Imperial Festival](https://scinotsci.com/episode/59/): Ben on the Scientists not the Science podcast.
+- [“Nuclear energy is not as risky as climate change”](https://www.imperial.ac.uk/news/187469/nuclear-energy-risky-climate-change/): Ben joins an Imperial panel on nuclear power.
+- [A walk on the Pride side](https://www.chemistryworld.com/news/a-walk-on-the-pride-side/3009251.article): Ben comments on LGBTQ+ inclusion in Chemistry World.
+
 ## 2017
 
-Alex talks about how he started his PhD and shows some of his card tricks <https://www.youtube.com/watch?v=mi6GHZjqU0k>
+- Alex talks about how he started his PhD and shows some of his card tricks <https://www.youtube.com/watch?v=mi6GHZjqU0k>
 
 ## 2016
 
-In light of the delays to the Hinkley Point C final decisions by the UK government, a group of Imperial Academics (including Ben) issued a [release](http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/newssummary/news_2-8-2016-14-28-7). This was picked up by [World Nuclear News](http://www.world-nuclear-news.org/NP-UK-academics-join-pro-Hinkley-nuclear-project-debate-04081601.html). There is also an associated [Blog post written by Ben over on Medium.](https://medium.com/@BMatB/hinkley-c-where-are-we-going-713665b104b5#.82ettsg6s)
-
-Together with Dr Laurence Hunt (UCL) and Dr John Logan (Imperial) and many others, we have coordinated a letter to the Science and Technology Select Committee on the implications of Brexit and Early Career Researchers. We also had this covered in The Times (a [copy of the letter](https://drive.google.com/open?id=0BzcVPW0PZrI9WElDeVlrYm9SQ1k) can be found here). It was also covered in the [news section](https://drive.google.com/open?id=0BzcVPW0PZrI9RUhrNjIwX3ZJbm8) and referred to in a [BuzzFeed](https://www.buzzfeed.com/kellyoakes/scientists-signing-brexit-petition?utm_term=.uuOe7kPLK#.jem4n62md) piece. (Thus ticking off about three of Ben's bucket list items...) There is also an associated [Blog post written by Ben over on Medium](https://medium.com/@BMatB/moving-beyond-brexit-perspectives-from-an-early-career-researcher-3aea24cc4cbf).
+- In light of the delays to the Hinkley Point C final decisions by the UK government, a group of Imperial Academics (including Ben) issued a [release](http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/newssummary/news_2-8-2016-14-28-7). This was picked up by [World Nuclear News](http://www.world-nuclear-news.org/NP-UK-academics-join-pro-Hinkley-nuclear-project-debate-04081601.html). There is also an associated [Blog post written by Ben over on Medium.](https://medium.com/@BMatB/hinkley-c-where-are-we-going-713665b104b5#.82ettsg6s)
+- Together with Dr Laurence Hunt (UCL) and Dr John Logan (Imperial) and many others, we have coordinated a letter to the Science and Technology Select Committee on the implications of Brexit and Early Career Researchers. We also had this covered in The Times (a [copy of the letter](https://drive.google.com/open?id=0BzcVPW0PZrI9WElDeVlrYm9SQ1k) can be found here). It was also covered in the [news section](https://drive.google.com/open?id=0BzcVPW0PZrI9RUhrNjIwX3ZJbm8) and referred to in a [BuzzFeed](https://www.buzzfeed.com/kellyoakes/scientists-signing-brexit-petition?utm_term=.uuOe7kPLK#.jem4n62md) piece. (Thus ticking off about three of Ben's bucket list items...) There is also an associated [Blog post written by Ben over on Medium](https://medium.com/@BMatB/moving-beyond-brexit-perspectives-from-an-early-career-researcher-3aea24cc4cbf).
+- [Imperial experts share their thoughts on Hinkley Point C](https://www.imperial.ac.uk/news/173787/imperial-experts-share-their-thoughts-hinkley/) (Imperial News).
+- Ben gives [expert reaction to the approval of Hinkley Point C](https://www.sciencemediacentre.org/expert-reaction-to-news-that-the-uk-government-has-approved-plans-for-hinkley-c-nuclear-power-plant/) through the Science Media Centre.
 
 ## 2015
 
-Ben talks about materials and nuclear engineering in the July Issue of [Materials World](http://www.iom3.org/materials-world-magazine) (IOM3 subscription required)
-
-Ben and a team from the [Centre for Nuclear Engineering](https://www.imperial.ac.uk/nuclear-engineering/) host a stand at the Annual Imperial Festival on "Nuclear Engineering"
-
-Vivian and members of [HexMat](http://www3.imperial.ac.uk/hexmat) get involved at the Annual Imperial Festival and show school children "why planes fly" and discuss energy
-
-Ben and a range of scientists and engineers descend on Parliament as part of the ["Voice of our Future"](http://www.parliament.uk/business/committees/committees-a-z/commons-select/science-and-technology-committee/news/voice-of-the-future-2015/) event and question the Science Minister, Science and Technology Select Committee, and the Chief Scientific Advisor (courtesy of an invitation from the Royal Academy of Engineering)
-
-Ben discusses metallurgy on reflection of Kim et al.’s publication on a new high strength steel on the [Nature Podcast](http://www.nature.com/nature/podcast/index-2015-02-05.html)
+- Ben talks about materials and nuclear engineering in the July Issue of [Materials World](http://www.iom3.org/materials-world-magazine) (IOM3 subscription required)
+- Ben and a team from the [Centre for Nuclear Engineering](https://www.imperial.ac.uk/nuclear-engineering/) host a stand at the Annual Imperial Festival on "Nuclear Engineering"
+- Vivian and members of [HexMat](http://www3.imperial.ac.uk/hexmat) get involved at the Annual Imperial Festival and show school children "why planes fly" and discuss energy
+- Ben and a range of scientists and engineers descend on Parliament as part of the ["Voice of our Future"](http://www.parliament.uk/business/committees/committees-a-z/commons-select/science-and-technology-committee/news/voice-of-the-future-2015/) event and question the Science Minister, Science and Technology Select Committee, and the Chief Scientific Advisor (courtesy of an invitation from the Royal Academy of Engineering)
+- Ben discusses metallurgy on reflection of Kim et al.’s publication on a new high strength steel on the [Nature Podcast](http://www.nature.com/nature/podcast/index-2015-02-05.html)
 
 ## 2014
 
-Ben talks with [Radio Cardiff](http://www.rhysphillips.co.uk/pythagoras-trousers/episode176/) about titanium and zirconium alloys
-
-Ben and a team from the [Centre for Nuclear Engineering](https://www.imperial.ac.uk/nuclear-engineering/) host a stand at the Annual Imperial Festival on "Is Nuclear Safe?"
+- Ben talks with [Radio Cardiff](http://www.rhysphillips.co.uk/pythagoras-trousers/episode176/) about titanium and zirconium alloys
+- Ben and a team from the [Centre for Nuclear Engineering](https://www.imperial.ac.uk/nuclear-engineering/) host a stand at the Annual Imperial Festival on "Is Nuclear Safe?"
