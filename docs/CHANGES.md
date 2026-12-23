@@ -337,3 +337,5 @@
 - All contact buttons now use Ben’s UBC email address; the Imperial address was removed. Addresses are still only revealed on click.
 
 - Removed the archived Opportunities page (/opportunities/). Current positions remain at /people/opportunities/.
+
+- Public engagement page: added the Animate Materials Workshop field trip to the UBC Electron Microscopy Laboratory (2026).
