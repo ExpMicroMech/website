@@ -331,3 +331,5 @@
 - Added the supplied electron channelling pattern image as the browser tab icon.
 
 - News page: removed Mastodon; added links to Ben’s Bluesky and LinkedIn (also on the people page).
+
+- Public engagement page: added profiles and 2016–2026 interviews, talks, podcasts and coverage of Professor Ben Britton (UBC / Imperial).
