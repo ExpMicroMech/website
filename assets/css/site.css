@@ -273,5 +273,4 @@ footer .sitemap li a:hover{text-decoration:underline}
 .pi{display:flow-root}
 .pi .mugshot{width:180px;height:180px;float:right;margin:0 0 1rem 1.25rem}
 @media (max-width:600px){.pi .mugshot{float:none;margin:0 0 .75rem}}
-.waffles{display:block;width:min(100%,300px);height:auto;border-radius:6px}
 .pi h3{clear:none}
