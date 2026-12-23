@@ -38,6 +38,8 @@ Get in touch to find out what a course would look like for your team, and what i
 
 **MANU 480: Advanced Manufacturing Processes II**, University of British Columbia.
 
+This 3-credit course has three modules: additive manufacturing (3D printing), bulk metal forming, and winter sports goods manufacturing (skis and other hardgoods).
+
 **MECH 222**: guest lectures on equity, diversity and inclusion (2023 to present), University of British Columbia.
 
 ### Graduate
