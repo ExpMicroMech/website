@@ -49,32 +49,32 @@ class: home
 <div class="cards">
 <article>
 <img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
-<h3><a href="{{ '/techniques/hr-ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
+<h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
 <p>Advanced analysis, including high angular resolution EBSD, of microstructures, elastic strain and defects.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
-<h3><a href="{{ '/techniques/3d-data/' | relative_url }}">3D microscopy</a></h3>
+<h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
 <p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
-<h3><a href="{{ '/techniques/' | relative_url }}#4d-stem">4D-STEM and advanced detectors</a></h3>
+<h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
 <p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channeling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
-<h3><a href="{{ '/publications/' | relative_url }}">Electron channeling contrast</a></h3>
-<p>Electron channeling contrast imaging (ECCI) to look at defects in materials.</p>
+<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
+<h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast</a></h3>
+<p>Electron channelling contrast imaging (ECCI) to look at defects in materials.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
-<h3><a href="{{ '/techniques/' | relative_url }}">Digital image correlation</a></h3>
+<h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
 <p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
-<h3><a href="{{ '/software-tools/' | relative_url }}">Modelling and software</a></h3>
+<h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
 <p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a> toolkit.</p>
 </article>
 </div>
@@ -83,7 +83,7 @@ class: home
 
 {% include youtube.html id="DjVIjENf8Q4" title="3D EBSD dataset of a steel" %}
 
-<p class="caption">3D EBSD of a steel, 150×150×100 μm³, collected by Dr Ruth Birch at UBC (advised by Dr Ben Britton and Dr Warren Poole). <a href="{{ '/techniques/3d-data/' | relative_url }}">See more 3D datasets</a>.</p>
+<p class="caption">3D EBSD of a steel, 150×150×100 μm³, collected by Dr Ruth Birch at UBC (advised by Dr Ben Britton and Dr Warren Poole). <a href="{{ '/research/3d-microscopy/' | relative_url }}">See more 3D datasets</a>.</p>
 
 ## Recent research
 
@@ -101,7 +101,7 @@ class: home
 
 <ul>
 <li><strong>Research from the start:</strong> undergraduates join through summer awards, thesis projects and volunteering.</li>
-<li><strong>Shared training:</strong> lecture materials on <a href="{{ '/techniques/' | relative_url }}">SEM, FIB, EBSD and EDS</a>.</li>
+<li><strong>Shared training:</strong> lecture materials on <a href="{{ '/research/resources/' | relative_url }}#learn-with-us">SEM, FIB, EBSD and EDS</a>.</li>
 <li><strong>A respectful culture:</strong> everyone signs up to our <a href="{{ '/people/code-of-conduct/' | relative_url }}">code of conduct</a>, covering inclusion, mental health, working hours and authorship.</li>
 <li><strong>Where people go:</strong> <a href="{{ '/people/' | relative_url }}">alumni</a> have moved into universities, national laboratories, the energy sector, instrument companies and start-ups.</li>
 </ul>
@@ -122,11 +122,11 @@ class: home
 <div class="places">
 <div>
 <h3>UBC, Vancouver (primary base)</h3>
-<p>Part of the <a href="https://mtrl.ubc.ca/research/research-groups/microstructure/">Microstructure Grouping</a> in Materials Engineering. Our current work uses plasma FIB-SEM, the TESCAN TENSOR 4D-STEM and an automated "robot" SEM that we are developing.</p>
+<p>Part of the <a href="https://mtrl.ubc.ca/research/research-groups/microstructure/">Microstructure Grouping</a> in Materials Engineering. Our current work uses plasma FIB-SEM, 4D-STEM in the SEM and an automated "robot" SEM that we are developing, and our TESCAN TENSOR 100 kV STEM is being installed.</p>
 </div>
 <div>
 <h3>Imperial College London</h3>
-<p>We remain linked to the <a href="http://www3.imperial.ac.uk/engineeringalloys">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/equipment/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
+<p>We remain linked to the <a href="http://www3.imperial.ac.uk/engineeringalloys">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/research/resources/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
 </div>
 </div>
 
@@ -136,6 +136,6 @@ class: home
 <li><strong>Students and postdocs:</strong> see <a href="{{ '/people/opportunities/' | relative_url }}">current opportunities and how to get in touch</a>.</li>
 <li><strong>Undergraduates:</strong> we typically have one or two undergraduate students each year through the honours thesis program at UBC.</li>
 <li><strong>Visitors:</strong> we accept visiting students, typically via our collaborators, to study and work with us at UBC for a short duration.</li>
-<li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/consulting/' | relative_url }}">consulting and longer-term projects</a>.</li>
+<li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/collaborations/' | relative_url }}">commercial and longer-term projects</a>.</li>
 <li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
 </ul>

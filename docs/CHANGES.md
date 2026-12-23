@@ -347,3 +347,5 @@
 - Code of Conduct replaced with the UBC version 2026.12.23: contents sidebar and downloadable PDF (assets/files/ExpMicroMech-Code-of-Conduct-v2026.12.23.pdf).
 
 - Removed the three bracketed editing notes from the data storage guide.
+
+- Research section restructured from the approved content draft: landing page, six technique pages and Research resources under /research/; Collaborations and Consulting merged into "Working with us"; Techniques, Equipment, Software and Consulting addresses redirect; HR-EBSD write-up and EBSD 2019 workshop page moved under /research/ebsd/.

@@ -89,4 +89,4 @@ Our free online lectures explain how modern electron microscopes work and how to
 
 All series are on [Ben’s YouTube playlists](https://www.youtube.com/@benbritton1389/playlists).
 
-Lecture notes are on the [techniques page]({{ "/techniques/" | relative_url }}#tutorial-lectures), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
+Lecture notes are on the [techniques page]({{ "/research/resources/" | relative_url }}#learn-with-us), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).

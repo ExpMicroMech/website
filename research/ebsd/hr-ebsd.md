@@ -1,6 +1,7 @@
 ---
 title: "High Angular Resolution EBSD (HR-EBSD)"
-permalink: /techniques/hr-ebsd/
+permalink: /research/ebsd/hr-ebsd/
+section: Research
 ---
 
 ## Introduction
@@ -97,3 +98,11 @@ Some key highlights in the literature are:
 \[15\] Britton, Jiang, Clough, Tarleton, Kirkland and Wilkinson (2013) Ultramicroscopy v135, p136-141
 
 \[16\] Tong, Jiang, Wilkinson and Britton (2015) Ultramicroscopy
+
+## Workshop material
+
+Slides from the MTEX 2018 workshop [available here](https://www-user.tu-chemnitz.de/~rahi/mtexWorkshop18/presentations/britton.pdf), and MTEX [demo code here](https://www-user.tu-chemnitz.de/~rahi/download/mtexWorkshop2018/). 
+
+Notes from RMS EBSD 2016 workshop are now [available](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=drive_link&resourcekey=0-gOPTo66Nd2Zl586V4qr5UA). 
+
+If you are interested in EBSD & orientations - check out our open access [EBSD tutorial paper](http://dx.doi.org/10.1016/j.matchar.2016.04.008) & associated [MATLAB + Python codes](https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc)
