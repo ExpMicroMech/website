@@ -255,3 +255,7 @@
 - Teaching is split into current and past teaching.
 - Alumni are cards generated from `_data/alumni.yml`, using the CV's supervision records and the earlier biographies (shortened; examiner and most funding details removed, available in git history).
 - Group photos moved to `people/photos.md`.
+
+## Equipment (December 2026)
+
+- Equipment page rewritten to cover UBC only, based on the Electron Microscopy Laboratory equipment list, with 3D MARVIN and Materials Engineering mechanical testing. Imperial equipment removed (in git history).
