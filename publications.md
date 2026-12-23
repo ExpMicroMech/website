@@ -10,14 +10,21 @@ The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](http://www.arxiv.org) l
 
 <p>Names of group trainees are shown in <strong>bold</strong>.</p>
 
-<ul class="jump">
-{% for s in site.data.pubs %}<li><a href="#{{ s.id }}">{{ s.title }}</a></li>
-{% endfor %}</ul>
-
 {% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
+<nav class="pub-index" aria-label="Publication categories">
+<ul>
+{% assign listed = false %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% unless listed %}<li><a href="#peer-reviewed"><span>Peer Reviewed Papers</span> <span class="count">{{ number }}</span></a></li>
+{% assign listed = true %}{% endunless %}{% else %}<li><a href="#{{ s.id }}"><span>{{ s.title }}</span> <span class="count">{{ s.items.size }}</span></a></li>
+{% endif %}{% endfor %}</ul>
+</nav>
+
 {% for s in site.data.pubs %}
-<h2 id="{{ s.id }}">{{ s.title }}</h2>
-{% if s.note %}<p>{{ s.note }}</p>{% endif %}
+{% if s.numbering == "journal" %}{% unless peer %}{% assign peer = true %}
+<h2 id="peer-reviewed">Peer Reviewed Papers</h2>
+<p class="years">{% for y in site.data.pubs %}{% if y.numbering == "journal" %}<a href="#{{ y.id }}">{{ y.title }}</a> {% endif %}{% endfor %}</p>
+{% endunless %}<h3 id="{{ s.id }}">{{ s.title }}</h3>
+{% else %}<h2 id="{{ s.id }}">{{ s.title }}</h2>
+{% endif %}{% if s.note %}<p>{{ s.note }}</p>{% endif %}
 {% if s.numbering == "own" %}{% assign own = s.items.size %}{% endif %}
 <ul class="pubs">
 {% for p in s.items %}<li class="pub">

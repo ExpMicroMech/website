@@ -2015,7 +2015,7 @@
     trainees:
     - Jun Jiang
 - id: limbo
-  title: Pre-prints (in Limbo)
+  title: Pre-prints (in limbo)
   note: These preprints are usually orphaned, either because we have moved on, something wasn't quite right, or the review process was too annoying to deal with.
   items:
   - authors:
@@ -2159,6 +2159,9 @@
     journal: University of British Columbia
     year: 2026
     doi: 10.14288/1.0456616
+    links:
+    - label: PDF
+      url: https://characterization.ubc.ca/media/file/2026-gibeon-round-robin
     trainees:
     - M. Haroon Qaiser
     - Ruth M. Birch
@@ -2173,8 +2176,24 @@
     journal: University of British Columbia
     year: 2026
     doi: 10.14288/1.0455590
+    links:
+    - label: PDF
+      url: https://characterization.ubc.ca/media/file/2026-aug-round-robin-study-xrd
     trainees:
     - M. Haroon Qaiser
+  - authors:
+    - Ben Britton
+    - M. Haroon Qaiser
+    - R. Yeap
+    title: Characterization Facilities at UBC - Survey and Data Analysis Report (2025/26)
+    journal: Characterization@UBC Research Cluster
+    year: 2026
+    doi: 10.17605/OSF.IO/8HNJ7
+    trainees:
+    - M. Haroon Qaiser
+    links:
+    - label: PDF
+      url: https://characterization.ubc.ca/media/file/facilities-data-report-jan-2026
 - id: data
   title: Data
   items:
