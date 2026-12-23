@@ -5,7 +5,7 @@ permalink: /
 class: home
 ---
 
-<p class="lead">We are the Experimental Micromechanical Characterisation Research Group. We develop new ways to see, measure and understand how the microstructure of engineering materials controls their strength, damage and failure.</p>
+<p class="lead">We are the Experimental Micromechanical Characterization Research Group. We develop new ways to see, measure and understand how the microstructure of engineering materials controls their strength, damage and failure.</p>
 
 <p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="http://www.imperial.ac.uk/engineering/departments/materials/">Imperial College London</a>.</p>
 
@@ -38,7 +38,7 @@ class: home
 
 ## What we do
 
-<p>Materials in aircraft engines, vehicles, pipelines and nuclear reactors have to survive demanding conditions. We combine experiments with high-fidelity models to find out how deformation and damage start, so that alloys can be better designed, manufactured and looked after. Our work spans aluminium, titanium and zirconium alloys, steels, nickel superalloys, solders, ceramics and functional materials.</p>
+<p>Materials in aircraft engines, vehicles, pipelines and nuclear reactors have to survive demanding conditions. We combine experiments with high-fidelity models to find out how deformation and damage start, so that alloys can be better designed, manufactured and looked after. Our work spans aluminum, titanium and zirconium alloys, steels, nickel superalloys, solders, ceramics and functional materials.</p>
 
 <p>We also explore materials from the geological and earth sciences, supporting critical mineral discovery and helping to understand the rheology of planet Earth.</p>
 
@@ -68,7 +68,7 @@ class: home
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/techniques/' | relative_url }}">Digital image correlation</a></h3>
-<p>Measuring how strain localises across length scales, using our own analysis codes.</p>
+<p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">

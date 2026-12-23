@@ -31,7 +31,7 @@ permalink: /research/
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/techniques/' | relative_url }}">Digital image correlation</a></h3>
-<p>Measuring how strain localises across length scales, using our own analysis codes.</p>
+<p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
@@ -46,7 +46,7 @@ permalink: /research/
 <article><h3><a href="{{ '/techniques/' | relative_url }}">Techniques</a></h3><p>Our experimental methods and tutorial lectures.</p></article>
 <article><h3><a href="{{ '/equipment/' | relative_url }}">Equipment</a></h3><p>Instruments that support our research.</p></article>
 <article><h3><a href="{{ '/software-tools/' | relative_url }}">Software</a></h3><p>Analysis tools we use and develop.</p></article>
-<article><h3><a href="{{ '/collaborations/' | relative_url }}">Collaborations</a></h3><p>The people and organisations we work with.</p></article>
+<article><h3><a href="{{ '/collaborations/' | relative_url }}">Collaborations</a></h3><p>The people and organizations we work with.</p></article>
 <article><h3><a href="{{ '/consulting/' | relative_url }}">Consulting</a></h3><p>How industry can work with us.</p></article>
 <article><h3><a href="{{ '/gallery/' | relative_url }}">Gallery</a></h3><p>Images from our microscopes and simulations.</p></article>
 <article><h3><a href="{{ '/publications/' | relative_url }}">Publications</a></h3><p>Read the results of our work.</p></article>

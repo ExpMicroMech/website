@@ -3,7 +3,7 @@ title: "Code of Conduct"
 permalink: /people/code-of-conduct/
 ---
 
-Experimental Micromechanical Characterisation Research Group Code of Conduct
+Experimental Micromechanical Characterization Research Group Code of Conduct
 {: .no_toc}
 
 Last reviewed - TBB 13/Sept/2024
@@ -16,7 +16,7 @@ Last reviewed - TBB 13/Sept/2024
 
 ## Overview
 
-We value the participation of every member of our community and want to ensure everyone has an enjoyable and fulfilling experience, both professionally and personally. Accordingly, all members of Experimental Micromechanical Characterisation Research Group (ExpMicroMech) are expected to show respect and courtesy to others at all times. We create our culture and our culture is inclusive.
+We value the participation of every member of our community and want to ensure everyone has an enjoyable and fulfilling experience, both professionally and personally. Accordingly, all members of Experimental Micromechanical Characterization Research Group (ExpMicroMech) are expected to show respect and courtesy to others at all times. We create our culture and our culture is inclusive.
 
 Please note that this code of conduct supplements, and does not trump, Department and UBC/Imperial College level policies for your place and level of employ or study.
 
@@ -28,12 +28,12 @@ We value an inclusive and diverse research environment to support each individua
 * Be kind to others, and do not insult or put down other group members. We acknowledge that we will grow as a team, and learn from each other.
 * Behave professionally. Remember that harassment and sexist, racist, or exclusionary jokes are not appropriate.
 * Harassment includes offensive verbal comments related to gender identity, sexual orientation, disability, physical appearance, body size, race, religion, sexual images in public spaces, deliberate intimidation, stalking, following, harassing photography or recording, sustained disruption of discussions, inappropriate physical contact, and unwelcome sexual attention.
-* Participants asked to stop any harassing behavior are expected to comply immediately.
+* Participants asked to stop any harassing behaviour are expected to comply immediately.
 * Online communication may be public, such as in social media or via (purposeful or inadvertent) forwarding of emails. It is often sensible to be explicit if you require items to remain confidential, though note that we will try to be discreet where possible.
 * Group members are not responsible for policing content of social media and members are individually responsible for considering the impact of the communication on others.
 * It is often best to resolve issues through direct communication, rather than embarrassing people publicly (e.g. via a social media mob).
 
-Ben Britton will discuss the code of conduct with lab members who violate these rules, no matter how much they have contributed to the ExpMicroMech, or how specialized their skill set. If inappropriate behavior persists after this initial discussion, formal processes, in line with either UBC or Imperial College’s (depending on where you are employed/enrolled) work or study practice policies, will commence. 
+Ben Britton will discuss the code of conduct with lab members who violate these rules, no matter how much they have contributed to the ExpMicroMech, or how specialized their skill set. If inappropriate behaviour persists after this initial discussion, formal processes, in line with either UBC or Imperial College’s (depending on where you are employed/enrolled) work or study practice policies, will commence. 
 
 To report an issue, please contact Ben Britton; all communication will be treated as confidential. If you do not feel comfortable contacting Ben directly, you may find discussions with Professors Poole or Sinclair (UBC) or Dunne (Imperial) or the appropriate members of academic staff (e.g. UBC - the Graduate Advisor, Head of Department, the Faculty of Graduate and Postgraduate Studies; Imperial - Tutor for Women, the Post Graduate Tutor, or the Post Doctoral Staff Representatives).
 
