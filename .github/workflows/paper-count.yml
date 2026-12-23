@@ -1,0 +1,43 @@
+name: Update paper count
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - publications.md
+      - scripts/count_papers.py
+      - .github/workflows/paper-count.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: paper-count
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 scripts/count_papers.py
+      - name: Commit the new count and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add _data/publications.json
+          if git diff --cached --quiet; then
+            echo "Count unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update paper count"
+          git pull --rebase
+          git push
+          # Commits made by this workflow do not rebuild Pages on their own.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
