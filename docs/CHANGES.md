@@ -339,3 +339,5 @@
 - Removed the archived Opportunities page (/opportunities/). Current positions remain at /people/opportunities/.
 
 - Public engagement page: added the Animate Materials Workshop field trip to the UBC Electron Microscopy Laboratory (2026).
+
+- Linked the UBC news story about the Canada Research Chair from the home and People pages, and added the Chair to the Awards page.
