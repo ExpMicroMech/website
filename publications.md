@@ -9,7 +9,7 @@ title: "Publications"
 {% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
 <nav class="page-index" aria-label="On this page">
 {% assign listed = false %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% unless listed %}<a href="#peer-reviewed">Peer reviewed ({{ number }})</a>
-{% assign listed = true %}{% endunless %}{% else %}<a href="#{{ s.id }}">{% case s.id %}{% when "under-review" %}Under review{% when "limbo" %}In limbo{% when "conference" %}Conference{% else %}{{ s.title }}{% endcase %} ({{ s.items.size }})</a>
+{% assign listed = true %}{% endunless %}{% elsif s.id != "limbo" %}<a href="#{{ s.id }}">{% case s.id %}{% when "under-review" %}Under review{% when "conference" %}Conference{% else %}{{ s.title }}{% endcase %} ({{ s.items.size }})</a>
 {% endif %}{% endfor %}</nav>
 
 <p class="lead">This page brings together our publications and a range of other outputs, including data, software, reports and theses. Science and engineering rely on communicating our ideas, so that others can test them, use them and build on them.</p>
