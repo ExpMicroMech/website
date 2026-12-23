@@ -266,3 +266,12 @@ footer .sitemap li a:hover{text-decoration:underline}
   footer .sitemap li{margin-bottom:.2rem}
   footer p{display:inline-block;margin:0 .75rem}
 }
+
+/* People photos */
+.mugshot{display:block;width:128px;height:128px;aspect-ratio:1;object-fit:cover;border-radius:6px;margin:0 0 .75rem;background:#fff;border:1px solid var(--line)}
+.cards.team-cards .mugshot{width:128px;height:128px;aspect-ratio:1}
+.pi{display:flow-root}
+.pi .mugshot{width:180px;height:180px;float:right;margin:0 0 1rem 1.25rem}
+@media (max-width:600px){.pi .mugshot{float:none;margin:0 0 .75rem}}
+.waffles{display:block;width:min(100%,300px);height:auto;border-radius:6px}
+.pi h3{clear:none}

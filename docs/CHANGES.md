@@ -357,3 +357,4 @@
 - 2026-12-23: Footer site map fits in one compact row on laptops.
 - 2026-12-23: Past news now includes Bluesky posts from November 2024 (dated, text only) and awards from the awards page. These are written in by hand and do not update automatically.
 - 2026-12-23: A weekly job now adds new Bluesky posts to Past news.
+- 2026-12-23: Square photos on the People page (with replaceable generic images), Waffles' photo, and LinkedIn links.

@@ -1,20 +1,27 @@
 # Current team cards shown on /people/. Add a person under the right group.
-# Optional links: scholar, orcid.
+# Optional links: scholar, orcid, linkedin.
+# Photos: add a square picture to assets/images/people/mugshots/ named after the person,
+# e.g. ruth-birch.jpg (no "Dr"). Until then the generic "placeholder" (woman or man) is shown.
 - title: Postdoctoral Researchers
   id: postdocs
   people:
   - name: Dr Ruth Birch
+    placeholder: woman
     background: PhD, Imperial College London
     about: Ruth develops three-dimensional microstructure characterization methods that combine plasma focused ion beam scanning electron microscopy (pFIB-SEM) with EBSD, EDS and backscattered electron imaging. She applies them to engineering materials such as steels and aluminum alloys.
     support: Co-supervised with Professor Warren Poole.
     scholar: https://scholar.google.com/citations?user=QnhfrLkAAAAJ
     orcid: 0000-0003-1718-1568
   - name: Dr Simon Tsianikas
+    placeholder: man
+    linkedin: https://www.linkedin.com/in/simontsianikas/
     background: PhD, University of Adelaide
     about: Simon develops microstructural characterization approaches and supports the development of our pFIB-SEM. His focus is three-dimensional and nanoscale characterization of metals and alloys, with a view to quantitative metrology.
     support: Co-supervised with Professor Warren Poole.
     orcid: 0000-0003-0485-9149
   - name: Dr Allison Mis
+    placeholder: woman
+    linkedin: https://www.linkedin.com/in/allison-mis-15a05142/
     background: PhD, Colorado School of Mines
     about: Allison develops new ways to analyze advanced materials using four-dimensional scanning transmission electron microscopy (4D-STEM), in the SEM, with a Timepix detector on the MIRA, and for the TESCAN TENSOR, a dedicated 100 kV STEM that is being installed.
     scholar: https://scholar.google.com/citations?user=R4rIEz4AAAAJ
@@ -23,49 +30,63 @@
   id: phd
   people:
   - name: Mitra Ashrafi Golshan
+    placeholder: woman
     background: Master’s in Civil Engineering, UCL · Bachelor’s in Civil Engineering, Brunel University London
     about: Mitra is characterizing damage and failure in Ti-6Al-4V and Inconel 718 aero-engine components using EBSD and electron channelling contrast imaging (ECCI), to develop new methods to understand and classify failure.
     support: Based at Imperial College London. Co-supervised with Dr Abigail Ackerman (Imperial College London). Working with Rolls-Royce.
   - name: Bita Ebrahimpourghandi
+    placeholder: woman
     about: Bita uses advanced characterization techniques to improve our understanding of aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Rio Tinto Aluminium.
     orcid: 0009-0007-2781-9381
   - name: Graeme Francolini
+    placeholder: man
     background: Master’s in Materials Science
     about: Graeme develops three-dimensional characterization of aerospace materials, together with our robot-assisted SEM system, funded through the CFI-JELF and BCKDF programs.
     support: An NSERC Vanier Scholar, previously supported in part by an NSERC Discovery Grant.
     orcid: 0009-0007-2061-7744
   - name: Haroon Qaiser
+    placeholder: man
     background: Master’s in Materials Science and Engineering, Institute of Space Technology
     about: Haroon develops advanced electron imaging methods, including electron channelling contrast imaging (ECCI).
     support: Funded primarily by a PEEF International Scholarship, Pakistan. Awarded the Theodore E. Arnold Fellowship (2026), a UBC Affiliated Fellowship (<a href="https://tools.students.ubc.ca/award-search/">UBC award description</a>, award no. 4871).
     scholar: https://scholar.google.com/citations?user=cirzxOIAAAAJ
     orcid: 0009-0002-5922-3172
   - name: Alejandro Barcenas
+    placeholder: man
     background: MSc in Materials, CINVESTAV Querétaro
     about: Alejandro studies how microstructure influences deformation and failure in automotive aluminum alloys, supporting the drive to make electric vehicles lighter.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Ford Motor Company.
   - name: Shiqing Li
+    placeholder: man
+    linkedin: https://www.linkedin.com/in/shiqing-li-386633203/
     background: Master’s in Forestry, UBC
     about: Shiqing investigates how microstructure affects fracture in extruded aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Rio Tinto Aluminium.
   - name: Sanjith Cumarasurier
+    placeholder: man
+    linkedin: https://www.linkedin.com/in/sanjith-cumarasurier-681700220/
     background: BSc (Research) in Materials, Indian Institute of Science
     about: Sanjith investigates how processing conditions affect the fracture of high-strength wrought aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Ford Motor Company.
     orcid: 0009-0002-1029-6258
   - name: Yasmeena Akhter
+    placeholder: woman
     background: Master’s in Mechatronics Engineering, University of Debrecen
     about: Yasmeena works on understanding materials in three dimensions, including improving the reliability and throughput of our 3D-MARVIN system. She is developing new ways to incorporate reflection Kikuchi diffraction (RKD) and other EBSD methods.
 - title: Master’s Researchers
   id: masters
   people:
   - name: Callum Abraham
+    placeholder: man
+    linkedin: https://www.linkedin.com/in/callumabraham/
     background: BASc in Materials Engineering, UBC
     about: Callum uses 4D-STEM to understand functional materials, such as multiferroic oxide heterostructures for devices.
 - title: Undergraduate Researchers
   id: undergraduates
   people:
   - name: Matthew Teaff
+    placeholder: man
+    linkedin: https://www.linkedin.com/in/matthewteaff/
     background: Materials Engineering, UBC · Undergraduate thesis, 2026–2027
     about: Matthew is developing correlative and hierarchical data analysis methods that speed up SEM-based analytical electron microscopy.
