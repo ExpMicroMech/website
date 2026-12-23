@@ -7,15 +7,18 @@ description: "Meet Professor Ben Britton and the students and postdocs in our ma
 related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 ---
 
+<nav class="page-index" aria-label="On this page">
+<a href="#principal-investigator">PI</a>
+<a href="#postdocs">Postdocs</a>
+<a href="#phd">PhD</a>
+<a href="#masters">Master’s</a>
+<a href="#undergraduates">Undergrads</a>
+<a href="#principal-in-fetch-igator">Waffles</a>
+<a href="#celebrating-our-people">Highlights</a>
+<a href="#who-we-get-to-work-with">Collaborators</a>
+</nav>
+
 <p class="lead">Our people are what make this group. We are curious, skilled materials scientists and engineers, led by Dr Ben Britton and based at UBC in Vancouver, who build new ways to see how materials deform and fail, and who help one another do excellent work.</p>
-
-## Meet the team
-
-<ul class="jump">
-<li><a href="#principal-investigator">Principal Investigator</a></li>
-{% for group in site.data.team %}<li><a href="#{{ group.id }}">{{ group.title }} ({{ group.people | size }})</a></li>
-{% endfor %}<li><a href="#principal-in-fetch-igator">Principal In-fetch-igator</a></li>
-</ul>
 
 ## Principal Investigator
 
@@ -65,7 +68,15 @@ Team members bring expertise that ranges from 3D and 4D electron microscopy to m
 
 We are lucky to work with generous and talented people. Our researchers are co-supervised with colleagues including Professor Warren Poole at UBC and Dr Abigail Ackerman at Imperial College London, and they tackle real engineering challenges with partners such as Rio Tinto Aluminium, Ford Motor Company and Rolls-Royce. We are just as proud of our [alumni]({{ "/people/alumni/" | relative_url }}), who have gone on to universities, national laboratories, instrument companies and start-ups, and you can read more about our wider [collaborations]({{ "/collaborations/" | relative_url }}).
 
-We also enjoy productive links and collaborations with [Professor Renelle Dubosq](https://eesc.ok.ubc.ca/about/contact/renelle-dubosq/) (UBC Okanagan), [Professor Ismail El Baggari](https://qmi.ubc.ca/team-member/ismail-el-baggari/) (UBC Vancouver), [Professor David Wallis](https://www.esc.cam.ac.uk/people/david-wallis) (University of Cambridge), [Professor Kathy Christofidou](https://sheffield.ac.uk/cmbe/people/cbe-academic-staff/kathy-christofidou) (University of Sheffield), [Dr Shelly Conroy](https://profiles.imperial.ac.uk/m.conroy) (Imperial College London) and [Professor Sandra Korte-Kerzel](https://www.imm.rwth-aachen.de/cms/imm/das-institut/team/~ytyet/sandra-korte-kerzel/) (RWTH Aachen University).
+We also enjoy productive links and collaborations with:
+
+- [Professor Renelle Dubosq](https://eesc.ok.ubc.ca/about/contact/renelle-dubosq/) (UBC Okanagan)
+- [Professor Ismail El Baggari](https://qmi.ubc.ca/team-member/ismail-el-baggari/) (UBC Vancouver)
+- [Professor David Wallis](https://www.esc.cam.ac.uk/people/david-wallis) (University of Cambridge)
+- [Professor Kathy Christofidou](https://sheffield.ac.uk/cmbe/people/cbe-academic-staff/kathy-christofidou) (University of Sheffield)
+- [Dr Shelly Conroy](https://profiles.imperial.ac.uk/m.conroy) (Imperial College London)
+- [Professor Sandra Korte-Kerzel](https://www.imm.rwth-aachen.de/cms/imm/das-institut/team/~ytyet/sandra-korte-kerzel/) (RWTH Aachen University)
+{: .collab}
 
 If you would like to join us, please see our [current opportunities]({{ "/people/opportunities/" | relative_url }}).
 
