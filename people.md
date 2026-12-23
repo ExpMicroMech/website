@@ -73,8 +73,10 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 
 ## Honourable Mentions
 
-### Waffles
-
-<img class="waffles" src="{{ '/assets/images/people/mugshots/waffles.jpg' | relative_url }}" alt="Waffles the dog sitting on a colourful crocheted blanket with a toy" width="600" height="600" loading="lazy" decoding="async">
-
-Waffles (the 🐕) keeps us entertained, and will often be found joining group activities & around UBC.
+<div class="cards team-cards">
+<article>
+<img class="mugshot" src="{{ '/assets/images/people/mugshots/waffles.jpg' | relative_url }}" alt="Waffles the dog sitting on a colourful crocheted blanket with a toy" width="400" height="400" loading="lazy" decoding="async">
+<h3>Waffles</h3>
+<p>Waffles (the 🐕) keeps us entertained, and will often be found joining group activities &amp; around UBC.</p>
+</article>
+</div>
