@@ -25,7 +25,7 @@ A daily GitHub Action (`.github/workflows/medium-feed.yml`) saves them to `_data
 To update straight away, open Actions > "Update blog from Medium" > Run workflow.
 GitHub pauses scheduled workflows after 60 days without repository activity; re-enable it from the same page.
 
-## Paper count and recent research
+## Paper count and recent publications
 
 The home page shows the number of journal papers and the three highest-numbered ones, read from `_data/pubs.yml`. Add a new paper at the top of its section there; numbering is automatic.
 A GitHub Action (`.github/workflows/paper-count.yml`) updates `_data/publications.json` every Monday and whenever `_data/pubs.yml` changes; do not edit that file by hand.

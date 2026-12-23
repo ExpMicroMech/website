@@ -9,8 +9,8 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <nav class="page-index" aria-label="On this page">
 <a href="#latest-news">News</a>
 <a href="#what-we-do">What we do</a>
-<a href="#look-inside-a-steel">3D steel</a>
-<a href="#recent-research">Recent research</a>
+<a href="#look-inside-a-steel">An example of our work</a>
+<a href="#recent-publications">Recent publications</a>
 <a href="#a-place-to-train-and-grow">Training</a>
 <a href="#where-we-work">Where we work</a>
 <a href="#work-with-us">Work with us</a>
@@ -97,7 +97,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 <p class="caption">3D EBSD of a steel, 150×150×100 μm³, collected by Dr Ruth Birch at UBC (advised by Dr Ben Britton and Dr Warren Poole). <a href="{{ '/research/3d-microscopy/' | relative_url }}">See more 3D datasets</a>.</p>
 
-## Recent research
+## Recent publications
 
 <ul>
 {% for paper in site.data.publications.latest %}
@@ -140,7 +140,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <div>
 <h3>Imperial College London</h3>
 <p>We remain linked to the <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/research/resources/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
-<p class="links"><a href="https://www.imperial.ac.uk/materials/">Imperial Department of Materials</a> <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a> <a href="https://www.imperial.ac.uk/materials/facilities/em/">Imperial electron microscopy</a></p>
+<p class="links"><a href="https://www.imperial.ac.uk/materials/">Imperial Department of Materials</a> <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a></p>
 </div>
 </div>
 
