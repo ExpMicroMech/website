@@ -7,7 +7,11 @@ permalink: /research/ebsd/
 
 **What it is.** In the SEM, electrons scattering from a tilted crystal form a pattern of bands that works like a fingerprint of the lattice. Scan the beam and you get a map of grains, orientations and phases.
 
-**What we bring.** We like to push past the standard map. High angular resolution EBSD (HR-EBSD) cross-correlates patterns to measure lattice rotations to about 0.006° and elastic strain to about 1 × 10⁻⁴, which gives access to stresses and geometrically necessary dislocation densities. We also work on pattern simulation, conventional pattern indexing, pattern matching, direct electron detectors, and combining EBSD with chemical analysis (EDS).
+**What we bring.** We have been working with EBSD for almost twenty years. It is part of our everyday toolkit for quantitative analysis of microstructure and texture, and we take it further: into 3D through serial sectioning, and alongside energy dispersive X-ray spectroscopy (EDS) to connect crystal structure with chemistry.
+
+We also like to build new methods. A particular strength is cross-correlation-based high angular resolution EBSD (HR-EBSD), developed together with Professor Angus Wilkinson and his team. It measures elastic strain and subtle variations in lattice rotation in real materials, with a precision of about 1×10<sup>-4</sup> (in strain, and in radians of rotation), giving access to stresses and geometrically necessary dislocation densities.
+
+More recently, we have been working on new indexing algorithms, pattern matching (both spherical and non-spherical approaches), pattern simulation, direct electron detectors and advanced diffraction-based imaging.
 
 ## Read
 
