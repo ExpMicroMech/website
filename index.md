@@ -21,7 +21,7 @@ class: home
 </p>
 
 <ul class="facts">
-<li><strong>130+</strong> <span>numbered journal papers from Dr Britton and collaborators</span></li>
+<li><a href="{{ '/publications/' | relative_url }}"><strong>{{ site.data.publications.journal_papers | default: "130+" }}</strong> <span>papers published to date. Read our work to find out more</span></a></li>
 <li><strong>Tier 1</strong> <span>Canada Research Chair leading the group</span></li>
 <li><strong>UBC + Imperial</strong> <span>research links across Canada and the UK</span></li>
 </ul>
