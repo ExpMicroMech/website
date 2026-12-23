@@ -2090,76 +2090,7 @@
     trainees:
     - Tianhong Gu
 - id: articles
-  title: Articles
-  items:
-  - authors:
-    - Ben Britton
-    - Ian Holton
-    - Graham Meaden
-    - David Dingley
-    n: 1
-    title: 'High angular resolution electron backscatter diffraction: measurement of strain in functional and structural materials'
-    journal: Microscopy and Analysis
-    url: http://www.microscopy-analysis.com/sites/default/files/2013_May_Britton.pdf
-    year: 2013
-  - authors:
-    - Ben Britton
-    n: 2
-    title: Energizing Our Future
-    journal: Jumpstart Magazine
-    url: https://jumpstartmag.com/energizing-our-future/
-    year: 2019
-    links:
-    - label: Magazine issue (page 17)
-      url: https://issuu.com/jumpstartmagazine/docs/july_covers
-  - authors:
-    - Ben Britton
-    - Jessica Wade
-    - Chris Jackson
-    n: 3
-    title: The reward and risk of social media for academics
-    journal: Nature Reviews Chemistry
-    url: https://www.nature.com/articles/s41570-019-0121-3
-    year: 2019
-    links:
-    - label: OSF copy
-      url: https://osf.io/5x6mr/
-  - authors:
-    - Ben Britton
-    n: 4
-    title: Get Talking - Pride in STEM
-    journal: IOM3 Materials World
-    url: https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem
-    year: 2019
-  - authors:
-    - Laurie Winkless
-    n: 5
-    title: 'Lab Profile: Dr Ben Britton'
-    journal: Materials Today
-    url: https://www.materialstoday.com/lab-profile-dr-ben-britton/
-  - authors:
-    - Rachel A. Oliver
-    - Tanvir Hussain
-    - Ben Britton
-    - Clara Barker
-    n: 6
-    title: Get Talking - Dealing with Sexual Harassment in Materials Science
-    journal: IOM3 Materials World
-    url: https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science
-    year: 2019
-  - authors:
-    - Jessica Wade
-    - Ben Britton
-    - Clara Nellist
-    - Rachel A. Oliver
-    - Brian Patton
-    n: 7
-    title: 'Equality, diversity and inclusion in 2019: the good, the bad and the bigoted'
-    journal: Royal Society, In Verba blog
-    url: https://blogs.royalsociety.org/in-verba/2019/10/29/equality-diversity-and-inclusion-in-2019-the-good-the-bad-and-the-bigoted/
-    year: 2019
-- id: reports
-  title: Reports
+  title: Articles and reports
   numbering: own
   items:
   - authors:
@@ -2210,6 +2141,65 @@
     links:
     - label: PDF
       url: https://characterization.ubc.ca/media/file/facilities-data-report-jan-2026
+  - authors:
+    - Jessica Wade
+    - Ben Britton
+    - Clara Nellist
+    - Rachel A. Oliver
+    - Brian Patton
+    title: 'Equality, diversity and inclusion in 2019: the good, the bad and the bigoted'
+    journal: Royal Society, In Verba blog
+    url: https://blogs.royalsociety.org/in-verba/2019/10/29/equality-diversity-and-inclusion-in-2019-the-good-the-bad-and-the-bigoted/
+    year: 2019
+  - authors:
+    - Rachel A. Oliver
+    - Tanvir Hussain
+    - Ben Britton
+    - Clara Barker
+    title: Get Talking - Dealing with Sexual Harassment in Materials Science
+    journal: IOM3 Materials World
+    url: https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science
+    year: 2019
+  - authors:
+    - Laurie Winkless
+    title: 'Lab Profile: Dr Ben Britton'
+    journal: Materials Today
+    url: https://www.materialstoday.com/lab-profile-dr-ben-britton/
+  - authors:
+    - Ben Britton
+    title: Get Talking - Pride in STEM
+    journal: IOM3 Materials World
+    url: https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem
+    year: 2019
+  - authors:
+    - Ben Britton
+    - Jessica Wade
+    - Chris Jackson
+    title: The reward and risk of social media for academics
+    journal: Nature Reviews Chemistry
+    url: https://www.nature.com/articles/s41570-019-0121-3
+    year: 2019
+    links:
+    - label: OSF copy
+      url: https://osf.io/5x6mr/
+  - authors:
+    - Ben Britton
+    title: Energizing Our Future
+    journal: Jumpstart Magazine
+    url: https://jumpstartmag.com/energizing-our-future/
+    year: 2019
+    links:
+    - label: Magazine issue (page 17)
+      url: https://issuu.com/jumpstartmagazine/docs/july_covers
+  - authors:
+    - Ben Britton
+    - Ian Holton
+    - Graham Meaden
+    - David Dingley
+    title: 'High angular resolution electron backscatter diffraction: measurement of strain in functional and structural materials'
+    journal: Microscopy and Analysis
+    url: http://www.microscopy-analysis.com/sites/default/files/2013_May_Britton.pdf
+    year: 2013
 - id: data
   title: Data
   items:
