@@ -43,4 +43,4 @@ See [docs/CHANGES.md](docs/CHANGES.md) for the corrections made and items still 
 
 ## Lecture view counts
 
-`.github/workflows/youtube-views.yml` totals the views of the lecture playlists each Monday. It needs a free YouTube Data API v3 key, saved as the repository secret `YOUTUBE_API_KEY` (Settings → Secrets and variables → Actions). Without the key the workflow does nothing.
+The totals on the Teaching page come from `_data/youtube.json`. They are a December 2026 snapshot; edit that file to refresh them.
