@@ -229,3 +229,7 @@
 | EBSD 2019 workshop | `Matlab` | `MATLAB` | 3 |
 | EBSD 2019 workshop | `matlab` | `MATLAB` | 1 |
 | EBSD 2019 workshop | `decks' and run, step by step,` | `decks' and running, step by step,` | 1 |
+
+## Later updates
+
+- Home page rewritten (December 2026) around research, training and UBC/Imperial. The earlier text is in the Git history.
