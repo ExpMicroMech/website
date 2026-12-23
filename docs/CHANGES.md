@@ -2,7 +2,6 @@
 
 ## Needs a human check (not changed)
 
-- Publications: two entries are numbered 107 (one 2022, one 2023).
 - Publications: Articles 4 and 6 ("Get Talking - Pride in STEM") are identical.
 - Publications: conference entries spell "Rounthwaite", but #84 has "Routhwaite".
 - Equipment: the JEOL 6400 "Harvey Flower Website" link points to the Helios page.
@@ -233,3 +232,4 @@
 ## Later updates
 
 - Home page rewritten (December 2026) around research, training and UBC/Imperial. The earlier text is in the Git history.
+- Publications: the two entries numbered 107 are now 107 (2022) and 108 (2023); later entries moved up by one.
