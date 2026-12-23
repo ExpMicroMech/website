@@ -349,3 +349,4 @@
 - Removed the three bracketed editing notes from the data storage guide.
 
 - Research section restructured from the approved content draft: landing page, six technique pages and Research resources under /research/; Collaborations and Consulting merged into "Working with us"; Techniques, Equipment, Software and Consulting addresses redirect; HR-EBSD write-up and EBSD 2019 workshop page moved under /research/ebsd/.
+- Working with us: added NSERC Alliance overview, Mitacs and a consulting note.
