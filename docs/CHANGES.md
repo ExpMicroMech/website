@@ -355,3 +355,4 @@
 - 2026-12-23: Added a "Collaborate with us" button to the home page.
 - 2026-12-23: Phone layout (menu button, scrolling section row, larger tap targets, equipment cards), plain link labels and cIRcle copies on Publications, microscopy preamble on Research, "Read our research" button renamed "Publications".
 - 2026-12-23: Footer site map fits in one compact row on laptops.
+- 2026-12-23: Past news now includes Bluesky posts from November 2024 (dated, text only) and awards from the awards page. These are written in by hand and do not update automatically.
