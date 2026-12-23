@@ -12,7 +12,7 @@ People who have studied, worked or visited with us, with their institution durin
 {:toc}
 
 {% for group in site.data.alumni %}
-## {{ group.title }} {#{{ group.id }}}
+## {{ group.title }} ({{ group.people | size }}) {#{{ group.id }}}
 
 <div class="cards people">
 {% for p in group.people %}<article>
