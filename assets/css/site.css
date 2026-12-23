@@ -96,3 +96,5 @@ th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px 
 .cards.people .inst{font-size:.85rem;font-weight:600;color:var(--accent-text)}
 .cards.people .now{margin-top:.5rem;padding-top:.4rem;border-top:1px solid var(--line)}
 @media (max-width:800px){table{font-size:.85rem;overflow-wrap:anywhere}th,td{padding:.35rem .25rem}}
+
+@media (max-width:600px){table.stack,.stack tbody,.stack tr{display:block}.stack thead{display:none}.stack tr{padding:.5rem 0;border-bottom:1px solid #e5e5e5}.stack td{display:block;border:0;padding:0;overflow-wrap:normal}.stack td+td{color:#666}}
