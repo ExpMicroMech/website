@@ -9,23 +9,6 @@ related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 
 <p class="lead">Our people are what make this group. We are curious, skilled materials scientists and engineers, led by Dr Ben Britton and based at UBC in Vancouver, who build new ways to see how materials deform and fail, and who help one another do excellent work.</p>
 
-## Celebrating our people
-
-Team members bring expertise that ranges from 3D and 4D electron microscopy to micromechanical testing and data analysis, and it is a pleasure to see that work recognized. Recent highlights include:
-
-- **Graeme Francolini**, who was awarded a Vanier Canada Graduate Scholarship (2025).
-- **Haroon Qaiser**, who was awarded the Theodore E. Arnold Fellowship (2026).
-- **Tianbi Zhang**, who received the UBC Faculty of Applied Science Dean’s Graduate Academic Excellence Award (2026).
-- **Channing Chen**, who won an NSERC Undergraduate Student Research Award (2026).
-
-<p><a class="button" href="{{ '/people/awards/' | relative_url }}">Celebrate all of our awards</a></p>
-
-## Who we get to work with
-
-We are lucky to work with generous and talented people. Our researchers are co-supervised with colleagues including Professor Warren Poole at UBC and Dr Abigail Ackerman at Imperial College London, and they tackle real engineering challenges with partners such as Rio Tinto Aluminium, Ford Motor Company and Rolls-Royce. We are just as proud of our [alumni]({{ "/people/alumni/" | relative_url }}), who have gone on to universities, national laboratories, instrument companies and start-ups, and you can read more about our wider [collaborations]({{ "/collaborations/" | relative_url }}).
-
-If you would like to join us, please see our [current opportunities]({{ "/people/opportunities/" | relative_url }}).
-
 ## Meet the team
 
 <ul class="jump">
@@ -65,6 +48,23 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 </article>
 {% endfor %}</div>
 {% endfor %}
+## Celebrating our people
+
+Team members bring expertise that ranges from 3D and 4D electron microscopy to micromechanical testing and data analysis, and it is a pleasure to see that work recognized. Recent highlights include:
+
+- **Graeme Francolini**, who was awarded a Vanier Canada Graduate Scholarship (2025).
+- **Haroon Qaiser**, who was awarded the Theodore E. Arnold Fellowship (2026).
+- **Tianbi Zhang**, who received the UBC Faculty of Applied Science Dean’s Graduate Academic Excellence Award (2026).
+- **Channing Chen**, who won an NSERC Undergraduate Student Research Award (2026).
+
+<p><a class="button" href="{{ '/people/awards/' | relative_url }}">Celebrate all of our awards</a></p>
+
+## Who we get to work with
+
+We are lucky to work with generous and talented people. Our researchers are co-supervised with colleagues including Professor Warren Poole at UBC and Dr Abigail Ackerman at Imperial College London, and they tackle real engineering challenges with partners such as Rio Tinto Aluminium, Ford Motor Company and Rolls-Royce. We are just as proud of our [alumni]({{ "/people/alumni/" | relative_url }}), who have gone on to universities, national laboratories, instrument companies and start-ups, and you can read more about our wider [collaborations]({{ "/collaborations/" | relative_url }}).
+
+If you would like to join us, please see our [current opportunities]({{ "/people/opportunities/" | relative_url }}).
+
 ## Our Community
 
 - Past members are listed on our [alumni page]({{ "/people/alumni/" | relative_url }}).
