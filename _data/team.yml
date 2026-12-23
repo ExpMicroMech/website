@@ -22,6 +22,9 @@
 - title: PhD Researchers
   id: phd
   people:
+  - name: Mitra Ashrafi Golshan
+    about: Mitra is characterizing damage and failure in Ti-6Al-4V and Inconel 718 aero-engine components using EBSD and electron channelling contrast imaging (ECCI), to develop new methods to understand and classify failure.
+    support: Based at Imperial College London. Co-supervised with Dr Katharina Marquardt and Professor Angus Wilkinson (Oxford). Working with Rolls-Royce.
   - name: Bita Ebrahimpourghandi
     about: Bita uses advanced characterization techniques to improve our understanding of aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Rio Tinto Aluminium.

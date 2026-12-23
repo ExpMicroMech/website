@@ -308,3 +308,4 @@
 - Resources page regrouped by theme (_data/resources.yml); dead links replaced, archived or removed.
 - Canadian English spelling across the site (official titles and names unchanged).
 - Publications index limited to eight categories; added the Characterization@UBC facilities report.
+- Moved Mitra Ashrafi Golshan from alumni to the current team.
