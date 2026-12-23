@@ -277,3 +277,7 @@
 ## More awards (December 2026)
 
 - Added departmental and conference poster prizes for former group members to people/awards.md.
+
+## People page links (December 2026)
+
+- Added alumni, group photo and code of conduct links below the current team, and corrected Katherine Lumley's name.
