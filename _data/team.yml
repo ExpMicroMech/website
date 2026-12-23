@@ -17,6 +17,7 @@
   - name: Dr Allison Mis
     background: PhD, Colorado School of Mines
     about: Allison develops new ways to analyse advanced materials using four-dimensional scanning transmission electron microscopy (4D-STEM), both in the SEM, with a Timepix detector on the MIRA, and in the TESCAN TENSOR, a dedicated 100 kV STEM.
+    scholar: https://scholar.google.com/citations?user=R4rIEz4AAAAJ
     orcid: 0000-0002-3618-4652
 - title: PhD Researchers
   id: phd
@@ -32,6 +33,7 @@
   - name: Haroon Qaiser
     about: Haroon develops advanced electron imaging methods, including electron channelling contrast imaging (ECCI).
     support: Funded primarily by a PEEF International Scholarship, Pakistan.
+    scholar: https://scholar.google.com/citations?user=cirzxOIAAAAJ
     orcid: 0009-0002-5922-3172
   - name: Alejandro Barcenas
     background: MSc in Materials, CINVESTAV Querétaro
