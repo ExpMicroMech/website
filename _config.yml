@@ -1,0 +1,12 @@
+title: Experimental Micromechanical Characterisation Research Group
+description: Experimental micromechanics and materials characterisation research led by Dr Ben Britton (UBC and Imperial College London).
+lang: en-GB
+markdown: kramdown
+theme: null
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md, docs, Gemfile, Gemfile.lock, vendor]

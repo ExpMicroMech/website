@@ -1,0 +1,25 @@
+# The left-hand menu. Add a page here to show it in the menu.
+- title: Home
+  url: /
+  children:
+    - { title: News Archive, url: /news-archive/ }
+- title: People
+  url: /people/
+  children:
+    - { title: Opportunities, url: /people/opportunities/ }
+    - { title: Code of Conduct, url: /people/code-of-conduct/ }
+- { title: Publications, url: /publications/ }
+- { title: External Resources, url: /resources/ }
+- title: Experimental Techniques
+  url: /techniques/
+  children:
+    - { title: 3D Data, url: /techniques/3d-data/ }
+    - { title: High Angular Resolution EBSD (HR-EBSD), url: /techniques/hr-ebsd/ }
+- { title: Blog, url: /blog/ }
+- { title: Collaborations, url: /collaborations/ }
+- { title: Consulting, url: /consulting/ }
+- { title: Equipment, url: /equipment/ }
+- { title: Gallery, url: /gallery/ }
+- { title: "Public Engagement, Media and Advocacy", url: /media/ }
+- { title: Software Tools, url: /software-tools/ }
+- { title: Teaching, url: /teaching/ }
