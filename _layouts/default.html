@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js')</script>
   {% seo %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon-32.png' | relative_url }}">
@@ -24,7 +25,8 @@
   <header class="topbar">
     <div class="bar">
       <a class="site-title" href="{{ '/' | relative_url }}" title="{{ site.title }}">ExpMicroMech <span>UBC &middot; Imperial</span></a>
-      <nav aria-label="Main">
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-menu">Menu</button>
+      <nav id="main-menu" aria-label="Main">
         <ul>
         {% for item in site.data.navigation %}
           <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif section.title == item.title %} aria-current="true"{% endif %}>{{ item.title }}</a></li>
@@ -42,6 +44,14 @@
     </nav>
     {% endif %}
   </header>
+  <script>
+  (function(){var h=document.querySelector('.topbar'),b=h.querySelector('.menu-btn');
+  function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';}
+  b.addEventListener('click',function(){set(!h.classList.contains('open'));});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+  var row=h.querySelector('.subnav ul'),cur=row&&row.querySelector('[aria-current]');
+  if(cur){row.scrollLeft+=cur.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+cur.offsetWidth/2;}})();
+  </script>
   <div class="page">
     <main id="content" class="{{ page.class }}">
       {% include breadcrumbs.html section=section %}

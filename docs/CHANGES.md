@@ -353,3 +353,4 @@
 - Research landing page: jump links, application-area cards, clickable technique cards and work-with-us boxes.
 - 2026-12-23: Site-wide review: added Collaborate to the top menu, simplified the Research menu, added breadcrumbs, "In brief" summaries, related-page links and a footer site map; per-page search descriptions, structured data and llms.txt; EM Lab training and custom courses on Teaching; removed or repointed dead links.
 - 2026-12-23: Added a "Collaborate with us" button to the home page.
+- 2026-12-23: Phone layout (menu button, scrolling section row, larger tap targets, equipment cards), plain link labels and cIRcle copies on Publications, microscopy preamble on Research, "Read our research" button renamed "Publications".

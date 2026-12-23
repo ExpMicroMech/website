@@ -28,6 +28,7 @@ Most of our instruments are in the [UBC Materials Engineering Electron Microscop
 |Bruker D6 PHASER|X-ray diffraction: phases, texture, residual stress, thin films|Available|
 |TESCAN TENSOR (100 kV STEM)|4D-STEM, precession diffraction, EDS|Arrived in Canada; being installed|
 |Thermo Scientific Nexsa G2 (XPS)|Surface chemistry and depth profiling|Coming 2027|
+{: .gear}
 
 Sample preparation includes sectioning, mechanical and vibratory polishing, electropolishing, broad ion beam milling and coating. Through [other UBC facilities](https://cmpe.ubc.ca/facilities/) we can also use thermomechanical simulation (Gleeble), load frames, nanoindentation and 3D digital image correlation. Booking and rates are on the [EM Lab site](https://emlab.mtrl.ubc.ca/booking-information/); the lab also welcomes [industry and commercial work](https://emlab.mtrl.ubc.ca/industry-commercial-access/).
 

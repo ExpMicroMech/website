@@ -403,6 +403,9 @@
     title: The performance of different etchants on the microstructure and carbides of Ni600 & Ni625
     journal: Metals
     doi: 10.3390/met14010091
+    links:
+    - label: UBC cIRcle copy
+      url: https://doi.org/10.14288/1.0440665
     year: 2024
     trainees:
     - Ning Fang
