@@ -1,0 +1,10 @@
+{% if page.url != "/" and page.url != "/404.html" and page.url != include.section.url or page.parent %}{% if include.section or page.url == "/collaborations/" %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    {% if include.section and include.section.url != page.url %}<li><a href="{{ include.section.url | relative_url }}">{{ include.section.title }}</a></li>{% endif %}
+    {% if page.parent %}{% assign up = site.pages | where: "url", page.parent | first %}<li><a href="{{ up.url | relative_url }}">{{ up.heading | default: up.title }}</a></li>{% endif %}
+    <li aria-current="page">{{ page.heading | default: page.title }}</li>
+  </ol>
+</nav>
+{% endif %}{% endif %}

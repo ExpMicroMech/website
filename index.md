@@ -1,13 +1,14 @@
 ---
-title: "Home"
 heading: "Seeing how materials perform"
 permalink: /
 class: home
+title: "Microscopy and micromechanics research at UBC and Imperial"
+description: "The Experimental Micromechanical Characterization Research Group, led by Professor Ben Britton at UBC with links to Imperial College London, uses EBSD, 3D FIB-SEM, 4D-STEM and more to understand how materials deform and fail."
 ---
 
 <p class="lead">We are the Experimental Micromechanical Characterization Research Group. We develop new ways to see, measure and understand how the microstructure of engineering materials controls their strength, damage and failure.</p>
 
-<p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="http://www.imperial.ac.uk/engineering/departments/materials/">Imperial College London</a>.</p>
+<p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
 
 <figure class="hero">
 <img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
@@ -123,10 +124,12 @@ class: home
 <div>
 <h3>UBC, Vancouver (primary base)</h3>
 <p>Part of the <a href="https://mtrl.ubc.ca/research/research-groups/microstructure/">Microstructure Grouping</a> in Materials Engineering. Our current work uses plasma FIB-SEM, 4D-STEM in the SEM and an automated "robot" SEM that we are developing, and our TESCAN TENSOR 100 kV STEM is being installed.</p>
+<p class="links"><a href="https://mtrl.ubc.ca/">UBC Materials Engineering</a> <a href="https://emlab.mtrl.ubc.ca/">Electron Microscopy Laboratory</a> <a href="https://characterization.ubc.ca/">Characterization@UBC</a></p>
 </div>
 <div>
 <h3>Imperial College London</h3>
-<p>We remain linked to the <a href="http://www3.imperial.ac.uk/engineeringalloys">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/research/resources/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
+<p>We remain linked to the <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/research/resources/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
+<p class="links"><a href="https://www.imperial.ac.uk/materials/">Imperial Department of Materials</a> <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a> <a href="https://www.imperial.ac.uk/materials/facilities/em/">Imperial electron microscopy</a></p>
 </div>
 </div>
 
@@ -136,6 +139,7 @@ class: home
 <li><strong>Students and postdocs:</strong> see <a href="{{ '/people/opportunities/' | relative_url }}">current opportunities and how to get in touch</a>.</li>
 <li><strong>Undergraduates:</strong> we typically have one or two undergraduate students each year through the honours thesis program at UBC.</li>
 <li><strong>Visitors:</strong> we accept visiting students, typically via our collaborators, to study and work with us at UBC for a short duration.</li>
+<li><strong>Training:</strong> we offer <a href="{{ '/teaching/' | relative_url }}#electron-microscopy-training">one-to-one microscopy training and custom courses for companies</a>.</li>
 <li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/collaborations/' | relative_url }}">commercial and longer-term projects</a>.</li>
 <li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
 </ul>

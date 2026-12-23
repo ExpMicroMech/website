@@ -351,3 +351,4 @@
 - Research section restructured from the approved content draft: landing page, six technique pages and Research resources under /research/; Collaborations and Consulting merged into "Working with us"; Techniques, Equipment, Software and Consulting addresses redirect; HR-EBSD write-up and EBSD 2019 workshop page moved under /research/ebsd/.
 - Working with us: added NSERC Alliance overview, Mitacs and a consulting note.
 - Research landing page: jump links, application-area cards, clickable technique cards and work-with-us boxes.
+- 2026-12-23: Site-wide review: added Collaborate to the top menu, simplified the Research menu, added breadcrumbs, "In brief" summaries, related-page links and a footer site map; per-page search descriptions, structured data and llms.txt; EM Lab training and custom courses on Teaching; removed or repointed dead links.

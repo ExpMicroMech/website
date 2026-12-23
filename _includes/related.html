@@ -1,0 +1,10 @@
+{% if page.related %}
+<aside class="related" aria-labelledby="related-title">
+  <h2 id="related-title">Related pages</h2>
+  <ul>
+  {% for u in page.related %}{% assign r = site.pages | where: "url", u | first %}{% if r %}
+    <li><a href="{{ r.url | relative_url }}"><strong>{{ r.heading | default: r.title }}</strong><span>{{ r.description }}</span></a></li>
+  {% endif %}{% endfor %}
+  </ul>
+</aside>
+{% endif %}

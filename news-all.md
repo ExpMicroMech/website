@@ -2,6 +2,8 @@
 title: "Recent posts and past news"
 permalink: /news/all/
 section: News & Media
+description: "Recent posts and past news from the group, 2015 onwards."
+related: ["/news/", "/media/"]
 ---
 
 Our ten most recent posts from [Bluesky](https://bsky.app/profile/expmicromech.com) are below, followed by [past news](#past-news). Back to [News and media]({{ "/news/" | relative_url }}).
@@ -38,7 +40,7 @@ Jump to [2024](#y2024), [2023](#y2023), [2018](#y2018), [2017](#y2017), [2016](#
 
 - **18 June 2018:** We shared Dr Britton's [introduction to electron backscatter diffraction](https://drive.google.com/open?id=1oJr1JQdZ2x7DkvzQy4HhB55yKi8veBMB), a talk given at the UK-Israel Workshop Summer School 2018 on Nano Scale Crystallography for Bio and Materials Research.
 - **14 June 2018:** We published a new paper on imaging in the scanning electron microscope: Britton, T.B., Goran, D., Tong, V., "Space rocks and optimising scanning electron channelling contrast", Materials Characterization (2018). [Read the paper](https://doi.org/10.1016/j.matchar.2018.06.001) or the [open access preprint](https://arxiv.org/abs/1804.08754).
-- **8 April 2018:** We launched AstroEBSD, a new EBSD indexing code based on the Hough transform, which we hope will support community efforts to increase the rigour of EBSD analysis. [Find out more about the project](http://www.twitter.com/astroebsd).
+- **8 April 2018:** We launched AstroEBSD, a new EBSD indexing code based on the Hough transform, which we hope will support community efforts to increase the rigour of EBSD analysis. Find out more about the project.
 - **27 March 2018:** We adopted a [Code of Conduct]({{ "/people/code-of-conduct/" | relative_url }}) for group members.
 - **13 March 2018:** Congratulations to Dr Giorgio Sernicola, who successfully defended his thesis.
 - **11 January 2018:** Congratulations to Giorgio Sernicola, who submitted his thesis.
@@ -68,7 +70,7 @@ Jump to [2024](#y2024), [2023](#y2023), [2018](#y2018), [2017](#y2017), [2016](#
 - **20 October 2016:** We published a new paper on deformation in nickel-based superalloys, an excellent joining of experiment and simulation: Guan, Y., Chen, B., Zou, J., Britton, B., Jiang, J. and Dunne, F.P.E., "Crystal Plasticity Modelling and HR-DIC measurements of Slip Activation and Strain Localisation in Single and Oligo-crystal Ni Alloys under Fatigue", International Journal of Plasticity (2016). [Read the paper](http://www.sciencedirect.com/science/article/pii/S0749641916301978) or the [blog write-up](https://medium.com/@BMatB/super-times-with-superalloys-a-wee-micromechanics-quest-with-experiments-and-simulations-cd5f8aef718c#.f4jotj79y).
 - **3 October 2016:** We welcomed Alex, who joined us as a PhD candidate to develop new HR-EBSD analysis approaches.
 - **29 September 2016:** Congratulations to Vivian, who successfully defended her thesis, subject to a few minor corrections. Many thanks to Prof John Wheeler (Liverpool) and Dr Luc Vandeperre (Imperial) for examining her.
-- **23 September 2016:** Ben attended the Recent Appointees in Materials Science conference ([read the story](https://storify.com/BMatB/recent-appointees-in-materials-science-2016)).
+- **23 September 2016:** Ben attended the Recent Appointees in Materials Science conference (read the story).
 - **19 September 2016:** Congratulations to Siyang, Qinmeng and Monojit, who finished their MSc projects with us.
 - **7 August 2016:** We updated our [Public Engagement, Media and Advocacy]({{ "/media/" | relative_url }}) page, featuring recent work on Brexit and nuclear power.
 - **7 August 2016:** We published two new papers, both open access:
@@ -77,15 +79,15 @@ Jump to [2024](#y2024), [2023](#y2023), [2018](#y2018), [2017](#y2017), [2016](#
 - **27 July 2016:** Ben became a Fellow of the [Institute of Materials, Minerals and Mining](http://www.iom3.org/).
 - **24 July 2016:** We added an EBSD tutorial talk, given to the Focused Interest Group on electron diffraction at Microscopy and Microanalysis 2016, to our [EBSD techniques]({{ "/research/ebsd/" | relative_url }}) page.
 - **11 July 2016:** Ben became a Chartered Engineer.
-- **1 July 2016:** Jim Hickey headed to Tsinghua University for the [Global Fellows Programme on Climate Change and the Environment](https://www.imperial.ac.uk/students/global-opportunities/pg/summerschools/tsinghua/), where he planned to collaborate with Prof Andrew Godfrey on EBSD of steels.
-- **27 June 2016:** Ben won the RAEng Engineers Trust Young Engineer of the Year award ([Imperial College release](http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/newssummary/news_24-6-2016-14-17-28)).
-- **20 June 2016:** We presented a [new poster](https://drive.google.com/open?id=0BzcVPW0PZrI9UjlETndSeGhscWs) on deformation compatibility at the [IUTAM symposium](http://iutam2016ics.usacm.org/), based on our [Proceedings of the Royal Society A paper](http://rspa.royalsocietypublishing.org/content/472/2185/20150690) using HR-EBSD and HR-DIC.
+- **1 July 2016:** Jim Hickey headed to Tsinghua University for the Global Fellows Programme on Climate Change and the Environment, where he planned to collaborate with Prof Andrew Godfrey on EBSD of steels.
+- **27 June 2016:** Ben won the RAEng Engineers Trust Young Engineer of the Year award (Imperial College release).
+- **20 June 2016:** We presented a new poster on deformation compatibility at the IUTAM symposium, based on our [Proceedings of the Royal Society A paper](https://doi.org/10.1098/rspa.2015.0690) using HR-EBSD and HR-DIC.
 - **9 June 2016:** We published a new paper: Wallis, D., Hansen, L.N., Britton, T.B. and Wilkinson, A.J., "Geometrically necessary dislocation densities in olivine obtained using high-angular resolution electron backscatter diffraction", Ultramicroscopy (2016). [Read the paper](http://www.sciencedirect.com/science/article/pii/S0304399116300821).
 - **7 June 2016:** We added [Spiral](https://spiral.imperial.ac.uk/) links for many of the [publications listed on this site]({{ "/publications/" | relative_url }}), giving easy open access to much of our work.
-- **2 June 2016:** Following the EBSD workshop at the MAS USA EBSD meeting, we released [new HR-EBSD tutorial notes](https://drive.google.com/file/d/0BzcVPW0PZrI9X2NvcWtzakVsSTA/view?usp=sharing).
-- **11 May 2016:** We published a new paper: Zhang, T., Jiang, J., Britton, T.B., Shollock, B. and Dunne, F.P.E., "Crack nucleation using combined crystal plasticity modelling, HR-DIC and HR-EBSD in a superalloy containing non-metallic inclusions under fatigue", Proceedings of the Royal Society A (2016). [Read the paper](http://rspa.royalsocietypublishing.org/content/472/2189/20150792).
+- **2 June 2016:** Following the EBSD workshop at the MAS USA EBSD meeting, we released new HR-EBSD tutorial notes.
+- **11 May 2016:** We published a new paper: Zhang, T., Jiang, J., Britton, T.B., Shollock, B. and Dunne, F.P.E., "Crack nucleation using combined crystal plasticity modelling, HR-DIC and HR-EBSD in a superalloy containing non-metallic inclusions under fatigue", Proceedings of the Royal Society A (2016). [Read the paper](https://doi.org/10.1098/rspa.2015.0792).
 - **21 April 2016:** We published a tutorial establishing and validating conventions for orientations measured with EBSD: T.B. Britton, J. Jiang, Y. Guo, A. Vilalta-Clemente, D. Wallis, L. Hansen, A. Winkelmann and A.J. Wilkinson, "Tutorial: Crystal orientations and EBSD — Or which way is up?", Materials Characterization (2016). [Read the paper](http://dx.doi.org/10.1016/j.matchar.2016.04.008).
-- **24 March 2016:** Following the EBSD workshop at the RMS EBSD meeting, we released our [HR-EBSD tutorial notes](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=sharing).
+- **24 March 2016:** Following the EBSD workshop at the RMS EBSD meeting, we released our [HR-EBSD tutorial notes](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=drive_link&resourcekey=0-gOPTo66Nd2Zl586V4qr5UA).
 - **19 March 2016:** We updated our [tutorial materials]({{ "/research/resources/" | relative_url }}) on SEM, EDS, EBSD and FIB.
 - **18 March 2016:** We published a new paper: Ayan Bhowmik, Igor P. Dolbnya, T. Ben Britton, Nicholas G. Jones, Giorgio Sernicola, Claudia Walter, Peter Gille, David Dye, William J. Clegg and Finn Giuliani, "Using coupled micropillar compression and micro-Laue diffraction to investigate deformation mechanisms in a complex metallic alloy Al13Co4", Applied Physics Letters (2016). [Read the paper](http://dx.doi.org/10.1063/1.4944486).
 - **22 February 2016:** We published new work measuring strain rate sensitivity in titanium alloys with nanoindentation: Jun, T.S., Armstrong, D.E.J. and Britton, T.B., "A nanoindentation investigation of local strain rate sensitivity in dual-phase Ti alloys", Journal of Alloys and Compounds (2016). [Read the paper](http://dx.doi.org/10.1016/j.jallcom.2016.02.146).

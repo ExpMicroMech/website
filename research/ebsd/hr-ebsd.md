@@ -1,7 +1,12 @@
 ---
 title: "High angular resolution EBSD (HR-EBSD)"
 permalink: /research/ebsd/hr-ebsd/
-section: Research
+section: "Research"
+parent: "/research/ebsd/"
+article: true
+description: "How high angular resolution EBSD (HR-EBSD) measures elastic strain, lattice rotation and dislocation density using cross-correlation: method, history, limits and references."
+summary: "HR-EBSD compares diffraction patterns by cross-correlation to measure small changes in elastic strain and lattice rotation, from which stress and geometrically necessary dislocation density can be estimated. This page explains the method, its history and its limits."
+related: ["/research/ebsd/", "/research/dic/", "/research/modelling/"]
 ---
 
 High angular resolution electron backscatter diffraction (HR-EBSD) measures lattice rotation and residual elastic strain (and hence stress, through Hooke’s law) with very high precision. Conventional, Hough-based EBSD measures lattice rotation to within about 0.5°. HR-EBSD tracks small changes in the diffraction pattern, which brings this to about 0.006° and lets us measure deviatoric elastic strain with a precision of about 1×10<sup>-4</sup>.
@@ -69,11 +74,9 @@ The literature suggests that HR-EBSD is now used more widely, but major challeng
 
 ## Learn more
 
-- [EBSD tutorial paper](http://dx.doi.org/10.1016/j.matchar.2016.04.008) on crystal orientations (open access), with [MATLAB and Python code](https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc)
+- [EBSD tutorial paper](https://doi.org/10.1016/j.matchar.2016.04.008) on crystal orientations (open access), with MATLAB and Python code (the original download is no longer online)
 - MTEX 2018 workshop: [slides](https://www-user.tu-chemnitz.de/~rahi/mtexWorkshop18/presentations/britton.pdf) and [demonstration code](https://www-user.tu-chemnitz.de/~rahi/download/mtexWorkshop2018/)
-- Microscopy & Microanalysis 2016 Focused Interest Group meeting: [slides](https://drive.google.com/open?id=0BzcVPW0PZrI9UjNNcDlrekN2bXM)
 - RMS EBSD 2016 workshop: [notes](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=drive_link&resourcekey=0-gOPTo66Nd2Zl586V4qr5UA)
-- MAS EBSD 2016 workshop: [notes](https://drive.google.com/file/d/0BzcVPW0PZrI9X2NvcWtzakVsSTA/view?usp=sharing) (slightly more detailed than the RMS notes)
 
 ## References
 
@@ -94,4 +97,3 @@ The literature suggests that HR-EBSD is now used more widely, but major challeng
 15. Britton, Jiang, Clough, Tarleton, Kirkland and Wilkinson (2013), Ultramicroscopy 135, 136–141
 16. Tong, Jiang, Wilkinson and Britton (2015), Ultramicroscopy
 
-[Back to electron backscatter diffraction]({{ "/research/ebsd/" | relative_url }})

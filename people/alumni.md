@@ -2,6 +2,8 @@
 title: "Alumni"
 heading: "Alumni and Former Group Members"
 permalink: /people/alumni/
+description: "Former students, postdocs and visitors of the group, and where they have gone next."
+related: ["/people/", "/people/awards/", "/people/opportunities/"]
 ---
 
 People who have studied, worked or visited with us, with their institution during that time.

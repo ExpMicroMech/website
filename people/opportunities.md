@@ -1,6 +1,8 @@
 ---
 title: "Opportunities"
 permalink: /people/opportunities/
+description: "Postdoctoral, PhD, Masters and undergraduate opportunities in electron microscopy and materials engineering at UBC."
+related: ["/research/", "/people/", "/people/code-of-conduct/"]
 ---
 
 <p class="lead">We are interested in hearing from people who want to advance microscopy and our understanding of materials.</p>

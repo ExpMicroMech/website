@@ -2,6 +2,8 @@
 title: "News and media"
 permalink: /news/
 section: News & Media
+description: "Latest news from the group: papers, preprints, awards, people and public engagement."
+related: ["/publications/", "/media/", "/blog/"]
 ---
 
 <p class="lead">This is where we share what the group is doing: new papers and preprints, awards, people joining and moving on, and our public engagement.</p>

@@ -1,6 +1,8 @@
 ---
 title: "Student Q&A"
 permalink: /teaching/questions/
+description: "Answers to student questions on engineering alloys, titanium, zirconium, dislocations and microscopy."
+related: ["/teaching/", "/research/"]
 ---
 
 The '**Question**' is as posed by a student in the cohort (with some minor editing by me). The '**Answer**' is my response. I've tried to include links to further (web) resources where I can. I will also respond to comments if you'd like!

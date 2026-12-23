@@ -1,13 +1,29 @@
 ---
-title: "Modelling and software"
 permalink: /research/modelling/
+title: "Modelling and software for materials microscopy"
+heading: "Modelling and software"
+summary: "We simulate diffraction patterns, write open analysis code and connect experiments to crystal plasticity and dislocation models, so that others can check, reuse and improve the work."
+description: "Diffraction pattern simulation, AstroEBSD, machine learning for correlative microscopy data, and crystal plasticity modelling."
+related: ["/research/ebsd/", "/research/dic/", "/publications/"]
+image: "/assets/images/gallery/zr-diffraction-pattern.jpg"
+article: true
+section: "Research"
 ---
+
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
+## Why model alongside experiments?
 
 ![Simulated zirconium diffraction pattern]({{ "/assets/images/gallery/zr-diffraction-pattern.jpg" | relative_url }}){: .float}
 
-**What it is.** Measurements are much more useful when you can predict what you should see. We simulate diffraction patterns, write analysis code, and connect experiments to models of how materials deform.
+Measurements are much more useful when you can predict what you should see. We simulate diffraction patterns, write analysis code, and connect experiments to models of how materials deform.
 
-**What we bring.** Open tools that others can check, reuse and improve; dynamical pattern simulation; statistical and machine learning methods for large, correlative datasets; and crystal plasticity and dislocation-based modelling, often with collaborators.
+## What we bring
+
+Open tools that others can check, reuse and improve; dynamical pattern simulation; statistical and machine learning methods for large, correlative datasets; and crystal plasticity and dislocation-based modelling, often with collaborators.
 
 ## Read
 
@@ -15,6 +31,6 @@ permalink: /research/modelling/
 - McAuliffe et al. (2020), [statistics from correlative electron diffraction and X-ray spectroscopy](https://doi.org/10.1016/j.ultramic.2020.112944), with [example data](https://doi.org/10.5281/zenodo.3737987)
 - Xin et al. (2026), [plasticity in tin single crystals, experiment and modelling](https://doi.org/10.1016/j.jmps.2026.106714)
 
-Software: [our GitHub organization](https://github.com/ExpMicroMech). We work with a variety of partners, especially for crystal plasticity simulations. We have experience using DAMASK and a Crystal Plasticity Framework in ABAQUS (together with Prof Fionn Dunne, Imperial College London). We have also used a dislocation dynamics toolkit developed by Prof Daniel Balint (Imperial College London) and Prof Edmund Tarleton (University of Oxford).
+## Software
 
-[All research themes]({{ '/research/' | relative_url }})
+[Our GitHub organization](https://github.com/ExpMicroMech). We work with a variety of partners, especially for crystal plasticity simulations. We have experience using DAMASK and a Crystal Plasticity Framework in ABAQUS (together with Prof Fionn Dunne, Imperial College London). We have also used a dislocation dynamics toolkit developed by Prof Daniel Balint (Imperial College London) and Prof Edmund Tarleton (University of Oxford).

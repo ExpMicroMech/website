@@ -1,6 +1,9 @@
 ---
 title: "Gallery"
 permalink: /gallery/
+section: "Research"
+description: "Images from our research, including simulated electron diffraction patterns."
+related: ["/research/", "/research/ebsd/"]
 ---
 
 Some shiny results from our work...
