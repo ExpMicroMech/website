@@ -233,3 +233,12 @@
 
 - Home page rewritten (December 2026) around research, training and UBC/Imperial. The earlier text is in the Git history.
 - Publications: the two entries numbered 107 are now 107 (2022) and 108 (2023); later entries moved up by one.
+
+## Navigation and structure (December 2026)
+
+- Replaced the left-hand menu with a compact horizontal top bar, plus a second row of links within each section.
+- Menu order: Home, Research, Publications, People, News & Media, Teaching, Join Us (edit `_data/navigation.yml`).
+- Added a Research overview page (`research.md`).
+- Split People into the current team (`people.md`) and alumni (`people/alumni.md`). Past undergraduates moved to alumni; Dr White, Dr Jun and Dr Jiang moved from "Academic Visitors" to their correct groups.
+- Added jump links to long pages (add `* TOC` / `{:toc}` to a page to get them).
+- New publication years need a heading such as `## 2028 {#y2028}`.

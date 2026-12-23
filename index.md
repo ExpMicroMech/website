@@ -16,7 +16,7 @@ class: home
 
 <p class="actions">
 <a class="button primary" href="{{ '/people/opportunities/' | relative_url }}">Join the group</a>
-<a class="button" href="{{ '/techniques/' | relative_url }}">Explore our techniques</a>
+<a class="button" href="{{ '/research/' | relative_url }}">Explore our research</a>
 <a class="button" href="{{ '/publications/' | relative_url }}">Read our research</a>
 </p>
 

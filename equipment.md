@@ -5,6 +5,11 @@ permalink: /equipment/
 
 We have access to a wide range of equipment within the Department of Materials. Here are a few that we use more regularly.
 
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
 ## Electron Microscopes
 
 These are housed within the [Harvey Flower Electron Microscopy Suite](https://www.imperial.ac.uk/engineering/departments/materials/eqpmt/em/) and represent the ones that the team use most often.
