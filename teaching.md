@@ -3,7 +3,7 @@ permalink: /teaching/
 title: "Teaching and microscopy training"
 heading: "Teaching and training"
 description: "One-to-one electron microscopy training at the UBC EM Lab, custom EBSD courses for companies, university courses and free online lectures on SEM, FIB, EBSD and EDS."
-related: ["/teaching/questions/", "/research/resources/", "/collaborations/"]
+related: ["/research/resources/", "/collaborations/"]
 ---
 
 <nav class="page-index" aria-label="On this page">
@@ -113,4 +113,4 @@ Our free online lectures explain how modern electron microscopes work and how to
 
 All series are on [Ben’s YouTube playlists](https://www.youtube.com/@benbritton1389/playlists).
 
-Lecture notes are on the [equipment and resources page]({{ "/research/resources/" | relative_url }}#learn-with-us), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
+Lecture notes are on the [equipment and resources page]({{ "/research/resources/" | relative_url }}#learn-with-us).

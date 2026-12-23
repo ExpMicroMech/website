@@ -35,7 +35,6 @@
   url: /teaching/
   children:
     - { title: Courses, url: /teaching/ }
-    - { title: Student Q&A, url: /teaching/questions/ }
     - { title: External Resources, url: /resources/ }
 - title: Collaborate
   url: /collaborations/
