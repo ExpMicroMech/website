@@ -289,3 +289,7 @@
 ## Photo page redesign (December 2026)
 
 - people/photos.md now uses photo cards grouped by location, newest first, and includes the two group photos from the home page.
+
+## Current team page (December 2026)
+
+- Rewrote the narrative and moved team members to _data/team.yml, shown as cards with Google Scholar and ORCID links. Removed the Flockademic link from the page.

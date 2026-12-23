@@ -5,124 +5,42 @@ permalink: /people/
 class: team
 ---
 
-If you are interested in joining the group, please see the [opportunities]({{ "/people/opportunities/" | relative_url }}) page.
+<p class="lead">We are a team of materials scientists and engineers who study how microstructure controls the way materials deform and fail. Led by Dr Ben Britton and based at UBC in Vancouver, we develop advanced microscopy and micromechanical methods and apply them to alloys and functional materials.</p>
 
-{::options toc_levels="2,3" /}
+If you would like to work with us, please see our [current opportunities]({{ "/people/opportunities/" | relative_url }}).
 
-* TOC
-{:toc}
+<ul class="jump">
+<li><a href="#principal-investigator">Principal Investigator</a></li>
+{% for group in site.data.team %}<li><a href="#{{ group.id }}">{{ group.title }}</a></li>
+{% endfor %}</ul>
 
 ## Principal Investigator
 
-### Dr Ben Britton
+<article class="pi">
+<h3>Dr Ben Britton</h3>
+<p class="role">DPhil (Oxford), CSci, CEng, FIMMM</p>
+<p class="position">Professor and Associate Head (Graduates), UBC Materials Engineering<br>Tier 1 Canada Research Chair<br>Visiting Reader in Metallurgy and Microscopy, Imperial College London</p>
+<p>Ben’s research uses advanced characterisation to understand the relationship between the structure, properties and performance of engineering alloys used in high-value applications, including nuclear power, aerospace, and oil and gas. He combines techniques such as digital image correlation, electron backscatter diffraction and micromechanical testing to study fatigue crack initiation, plastic deformation and microstructural evolution in metallic and metal–ceramic materials.</p>
+<p class="links"><a href="https://scholar.google.com/citations?user=Py3Jx9sAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0001-5343-9365">ORCID</a><a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a><a href="https://www.imperial.ac.uk/people/b.britton">Imperial profile</a><a href="https://bsky.app/profile/bmatb.bsky.social">Bluesky</a><a href="mailto:ben.britton@ubc.ca">ben.britton@ubc.ca</a></p>
+</article>
 
-CSci, CEng, FIMMM, DPhil (Oxford)
-{: .role}
-
-Professor & Associate Head (Graduates), UBC-Vancouver, Tier 1 Canada Research Chair & Visiting Reader in Metallurgy and Microscopy-Imperial College London
-
-Ben focuses on trying to understand materials using advanced characterization techniques, typically focusing on expanding our understanding of the structure - property - performance relationship of real alloys used in high value engineering applications such as nuclear power, aerospace, and oil & gas applications. He combines a range of appropriate techniques, such as digital image correlation, electron backscatter diffraction and micro-mechanical testing to understand processes such as fatigue crack initiation, plastic deformation and microstructural evolution in metallic and metallic / ceramic materials.
-
- [UBC Faculty Page](https://mtrl.ubc.ca/faculty/ben-britton/) / [Imperial People Page](http://www.imperial.ac.uk/people/b.britton) /  [ORCID](https://orcid.org/0000-0001-5343-9365) /  [Flockademic](https://flockademic.com/profile/0000-0001-5343-9365) / [@bmatb.bsky.social](https://bsky.app/profile/bmatb.bsky.social)
-
- Email: [ben.britton@ubc.ca](mailto:ben.britton@ubc.ca)
-
-## Postdoctoral Researchers
-
-### Dr Ruth Birch
-
-PhD, Imperial College London · University of British Columbia
-{: .role}
-
-Ruth is working to develop new 3D microstructure characterization methods, using plasma focused ion beam - scanning electron microscopy (pFIB-SEM) methods and advanced analytical methods (EBSD, EDS and BSE). Ruth focuses her work on engineering materials such as steels and aluminium alloys. Ruth is co-supervised with Dr Warren Poole.
-
-ORCID: <https://orcid.org/0000-0003-1718-1568>
-
-### Dr Simon Tsianikas
-
-PhD, University of Adelaide · University of British Columbia
-{: .role}
-
-Simon is working to develop microstructural characterisation approaches and support the development of the pFIB-SEM. He will be working especially on 3D and nano-scale characterisation of metals and alloys, with a view to develop quantitative metrology. Simon is co-supervised with Dr Warren Poole.
-
-### Dr Allison Mis
-
-PhD, Colorado School of Mines · University of British Columbia
-{: .role}
-
-Allison is working to develop new ways of analysing advanced materials using 4D STEM, both in the SEM (using a Timepix detector in the MIRA-SEM) and in the TESCAN TENSOR dedicated 100kV STEM.
-
-## PhD Researchers
-
-### Bita Ebrahimpourghandi
-
-University of British Columbia
-{: .role}
-
-Bita is working on our Rio-Tinto Aluminium-NSERC Alliance project to improve understanding of aluminum alloys, using advanced characterization techniques. Bita is co-supervised with Professor Warren Poole, and is supported by an NSERC Alliance-Rio Tinto Aluminium project.
-
-### Graeme Francolini
-
-University of British Columbia
-{: .role}
-
-Graeme is working on developing 3D characterization of aerospace materials and our robot SEM (funded via the CFI-JELF/BCKDF program). Graeme has been partly funded from an NSERC Discovery Grant and is now a recipient of an NSERC Vanier award.
-
-### Haroon Qaiser
-
-University of British Columbia
-{: .role}
-
-Haroon is working to develop advanced electron imaging methods, including electron channeling contrast imaging (ECCI). Haroon is funded primarily via the PEEF International Scholarship, Pakistan.
-
-### Alejandro Barcenas
-
-MSc. in Materials from CINVESTAV - Queretaro · University of British Columbia
-{: .role}
-
-Alejandro is working to develop understanding of the microstructural influence on deformation and failure in automotive aluminum alloys, with a view to supporting the trend of light weighting of electric vehicles. Alejandro is co-supervised by Dr Warren Poole, and is supported by an NSERC Alliance-Ford Motors project.
-
-### Shiqing Li
-
-Masters in Forestry - UBC · University of British Columbia
-{: .role}
-
-Shiqing is exploring the effect of microstructure on fracture in extruded Al alloys, as part of the NSERC-Alliance Rio Tinto Aluminium funded project. Shiqing is co-supervised by Dr Warren Poole, and is supported by an NSERC Alliance-Rio Tinto Aluminium project.
-
-### Sanjith Cumarasurier
-
-Bachelor of Science (Research) in Materials at the Indian Institute of Science · University of British Columbia
-{: .role}
-
-Sanjith is exploring the effect of processing conditions on the fracture of high strength wrought aluminium alloys, as part of the NSERC-Alliance Ford funded project. Sanjith is co-supervised by Dr Warren Poole, and is supported by an NSERC Alliance-Ford Motors project.
-
-### Yasmeena Akhter
-
-Masters in Mechatronics Engineering, University of Debrecen, Hungary · University of British Columbia
-{: .role}
-
-Yasmeena is working to develop and understand materials in 3D, including improving the reliability and throughput of the 3D-MARVIN system. She will develop new approaches to incorporate reflection Kikuchi diffraction (RKD) and other electron backscatter diffraction (EBSD) methods.
-
-## Masters Researchers
-
-### Callum Abraham
-
-Callum is exploring the use of 4D-STEM techniques to understand functional materials, such as multiferroic heteroxide device materials.
-
-## Undergraduate Researchers
-
-### Matthew Teaff
-
-Materials Engineering, UBC · 2026-2027 undergraduate thesis
-{: .role}
-
-Matthew is working with us to help develop correlative and hierarchical data analysis methods for faster SEM-based analytical electron microscopy techniques.
-
-## Alumni, Photos and Conduct
+{% for group in site.data.team %}
+<h2 id="{{ group.id }}">{{ group.title }}</h2>
+<div class="cards team-cards">
+{% for p in group.people %}<article>
+<h3>{{ p.name }}</h3>
+{% if p.background %}<p class="role">{{ p.background }}</p>{% endif %}
+<p>{{ p.about }}</p>
+{% if p.support %}<p class="support">{{ p.support }}</p>{% endif %}
+{% if p.scholar or p.orcid %}<p class="links">{% if p.scholar %}<a href="{{ p.scholar }}" aria-label="{{ p.name }} on Google Scholar">Google Scholar</a>{% endif %}{% if p.orcid %}<a href="https://orcid.org/{{ p.orcid }}" aria-label="{{ p.name }} on ORCID">ORCID</a>{% endif %}</p>{% endif %}
+</article>
+{% endfor %}</div>
+{% endfor %}
+## Our Community
 
 - Past members are listed on our [alumni page]({{ "/people/alumni/" | relative_url }}).
-- If you would like to look back at moments from the group’s history, browse our [archive of group photos]({{ "/people/photos/" | relative_url }}).
-- All current group members are expected to follow our [Code of Conduct]({{ "/people/code-of-conduct/" | relative_url }}).
+- Moments from the group’s history are collected in our [archive of group photos]({{ "/people/photos/" | relative_url }}).
+- All group members are expected to follow our [Code of Conduct]({{ "/people/code-of-conduct/" | relative_url }}).
 
 ## Honourable Mentions
 
