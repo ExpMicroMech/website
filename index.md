@@ -19,6 +19,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <a class="button primary" href="{{ '/people/opportunities/' | relative_url }}">Join the group</a>
 <a class="button" href="{{ '/research/' | relative_url }}">Explore our research</a>
 <a class="button" href="{{ '/publications/' | relative_url }}">Read our research</a>
+<a class="button" href="{{ '/collaborations/' | relative_url }}">Collaborate with us</a>
 </p>
 
 <ul class="facts">
