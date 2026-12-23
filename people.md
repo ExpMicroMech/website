@@ -73,10 +73,19 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 
 ## Honourable Mentions
 
-<div class="cards team-cards">
-<article>
+<article class="pi">
 <img class="mugshot" src="{{ '/assets/images/people/mugshots/waffles.jpg' | relative_url }}" alt="Waffles the dog sitting on a colourful crocheted blanket with a toy" width="400" height="400" loading="lazy" decoding="async">
 <h3>Waffles</h3>
+<p class="role">BSc (Biscuits), MSc (Sniffing), PhD (Belly Rubs), Fellow of the Institute of Fetch</p>
+<p class="position">Chief Morale Officer<br>Head of the Treat Characterization Service<br>Microscopist in Training (&gt;100 hrs logged at the microscope)</p>
 <p>Waffles (the 🐕) keeps us entertained, and will often be found joining group activities &amp; around UBC.</p>
+<p>His research uses advanced sniffing to understand the relationship between the structure, properties and disappearance rate of snacks. He is a firm believer that every sample deserves a thorough inspection, ideally at close range with the nose.</p>
+<dl class="pi-links">
+<dt>Research interests</dt>
+<dd>Crumb detection, squirrel dynamics and the fatigue behaviour of soft toys</dd>
+<dt>Techniques</dt>
+<dd>Tail-wag spectroscopy, correlative napping and high-resolution begging</dd>
+<dt>Office hours</dt>
+<dd>Whenever there are treats</dd>
+</dl>
 </article>
-</div>
