@@ -25,7 +25,7 @@ Sample preparation includes sectioning, mechanical and vibratory polishing, elec
 
 ## Computational capabilities
 
-- Analysis software: [AstroEBSD](https://github.com/ExpMicroMech/AstroEBSD), [MTEX](https://mtex-toolbox.github.io/), [DREAM.3D](https://dream3d.bluequartz.net/), [CrossPy](https://github.com/ApexBurger/crosspy) for DIC, MATLAB and our private HR-EBSD code.
+- Analysis software: [AstroEBSD](https://github.com/ExpMicroMech/AstroEBSD), [MTEX](https://mtex-toolbox.github.io/), [CrossPy](https://github.com/ApexBurger/crosspy) for DIC, MATLAB and our private HR-EBSD code.
 - UBC Advanced Research Computing: access to [UBC ARC Sockeye](https://arc.ubc.ca/compute-storage/ubc-arc-sockeye), a shared high-performance cluster with nearly 16,000 CPU cores and 200 GPUs.
 - Digital Research Alliance of Canada (DRAC): access to the [national clusters and cloud](https://docs.alliancecan.ca/wiki/Getting_started), including the general-purpose systems Fir, Narval, Nibi and Rorqual, and Trillium for large parallel jobs.
 - Research data: how we store, share and archive data is set out in our [data storage and management guide]({{ '/people/resources/' | relative_url }}).
