@@ -6,12 +6,12 @@ permalink: /techniques/
 Our group use a wide range of experimental techniques, and a few that we have been developing within the team are listed here.
 
 ## Developing research techniques
-### Four-dimensional scanning transmission electron microscopy (4D-STEM)
+### 4D-STEM and advanced detectors
 {: #4d-stem}
 
 ![4D-STEM spot diffraction pattern]({{ "/assets/images/techniques/4d-stem.jpg" | relative_url }}){: .float}
 
-4D-STEM records a diffraction pattern at each point as the electron beam scans across a sample. We are developing 4D-STEM in the SEM, using a Timepix detector on our MIRA, and we use the TESCAN TENSOR, a dedicated 100 kV STEM, to explore materials at the atomic scale.
+Four-dimensional scanning transmission electron microscopy (4D-STEM) records a diffraction pattern at each point as the electron beam scans across a sample. We are developing 4D-STEM in the SEM, using a Timepix detector on our MIRA, and we use the TESCAN TENSOR, a dedicated 100 kV STEM, to explore materials at the atomic scale.
 
 ### [High angular resolution electron backscatter diffraction (HR-EBSD)]({{ "/techniques/hr-ebsd/" | relative_url }})
 
