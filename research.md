@@ -82,6 +82,8 @@ For many areas of research, our basic workflow starts with sample preparation an
 
 We also develop and apply more advanced techniques, and target our research at unlocking new modes of characterization through new workflows, hardware, software and machine learning methods.
 
+To find out how the basic techniques work, and what equipment we have, see our [equipment and research resources]({{ '/research/resources/' | relative_url }}) page, with lectures and notes on SEM, FIB, EBSD and EDS.
+
 ### Choosing a technique
 {: .no_toc}
 
