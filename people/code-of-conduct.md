@@ -76,7 +76,7 @@ If you experience any challenges related to flexible working or communication wi
 
 ## Manuscript writing
 
-Group members are expected to complete a check-list document for each manuscript they submit. This check-list is there to provide a standard and appropriate method of ensuring a minimum standard (both written and ethical) of the group's output. The checklist document can be downloaded from [here](https://docs.google.com/spreadsheets/d/1GWiVbvgGDJftvtBrnWIHT5TxoV-grIKbUBblAv_Sja4/edit?usp=sharing).
+Group members are expected to complete a check-list document for each manuscript they submit. This check-list is there to provide a standard and appropriate method of ensuring a minimum standard (both written and ethical) of the group's output. The checklist document can be downloaded from [here]({{ '/assets/files/ExpMicroMech-Manuscript-Checklist.xlsx' | relative_url }}).
 
 ## Authorship
 

@@ -24,6 +24,7 @@
     - { title: Awards, url: /people/awards/ }
     - { title: Group Photos, url: /people/photos/ }
     - { title: Code of Conduct, url: /people/code-of-conduct/ }
+    - { title: Resources, url: /people/resources/ }
 - title: News & Media
   url: /news/
   children:
