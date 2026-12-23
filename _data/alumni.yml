@@ -84,9 +84,9 @@
   - name: Dr Shuheng Li
     role: PhD
     institution: UBC
-    years: From 2020
+    years: 2020–2026
     about: Deformation of Mg alloys using indentation and 3D EBSD. Co-supervised with Dr Warren Poole.
-    now: Postdoctoral Fellow, Materials Engineering, UBC
+    now: Postdoctoral Fellow with Professor Warren Poole, Materials Engineering, UBC
   - name: Dr Yusen Wang
     role: PhD
     institution: Imperial College London
@@ -395,6 +395,8 @@
     years: 2015–2016
     about: Virtual microstructures for FFT-based simulations of property bounds.
     now: Went on to a PhD at Brunel
+    link: https://www.linkedin.com/in/qiu-yi
+    label: LinkedIn
   - name: Tianhan Yang
     role: MSc
     institution: Imperial College London

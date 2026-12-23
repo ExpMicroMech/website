@@ -269,3 +269,7 @@
 
 - Added current roles and profile links to alumni cards, updated three project summaries, moved Mitra Ashrafi Golshan to alumni.
 - New page: people/awards.md (add new awards there).
+
+## Teaching and alumni confirmations (December 2026)
+
+- Added end years for MSE 307 and MSE 414, Oxford tutorial subjects, moved MECH 222 guest lectures to current teaching, and updated Shuheng Li's record.
