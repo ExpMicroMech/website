@@ -56,15 +56,6 @@ Allison is working to develop new ways of analysing advanced materials using 4D 
 
 ## PhD Researchers
 
-### Mitra Ashrafi Golshan
-
-Imperial College London
-{: .role}
-
-Mitra is working to develop new methods to understand and classify failure in aeroengine components.
-
-Mitra is on the Advanced Characterisation Centre for Doctoral Training. Mitra is co-supervised by Dr Britton, Dr Marquardt and Prof Angus Wilkinson (Oxford).
-
 ### Bita Ebrahimpourghandi
 
 University of British Columbia
