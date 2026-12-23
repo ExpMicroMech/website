@@ -12,7 +12,7 @@ We share what we can for that reason. We also hold private and commercially sens
 
 Further links to publications can be found via: [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](https://orcid.org/0000-0001-5343-9365).
 
-The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](https://arxiv.org) links below often provide free (author's versions) of each manuscript.
+The [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below often provide free (author's) versions of each manuscript.
 
 <p>Names of group trainees are shown in <strong>bold</strong>.</p>
 
@@ -35,9 +35,9 @@ The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](https://arxiv.org) link
 <ul class="pubs">
 {% for p in s.items %}<li class="pub">
 {% if s.id == "software" %}<p class="cite"><strong>{{ p.title }}</strong>: {{ p.about }}</p>
-<p class="refs"><a href="{{ p.url }}">{{ p.url }}</a></p>
+<p class="refs"><a href="{{ p.url }}" aria-label="View on GitHub: {{ p.title | escape }}">View on GitHub</a></p>
 {% else %}<p class="cite">{% if s.numbering == "journal" %}<span class="num">{{ number }}.</span> {% assign number = number | minus: 1 %}{% elsif s.numbering == "own" %}<span class="num">{{ own }}.</span> {% assign own = own | minus: 1 %}{% elsif p.n %}<span class="num">{{ p.n }}.</span> {% endif %}{% for a in p.authors %}{% if p.trainees contains a %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}, <em class="title">“{{ p.title }}”</em>, {{ p.journal }}{% if p.year %} ({{ p.year }}){% endif %}{% if p.note %}. {{ p.note }}{% endif %}</p>
-{% if p.preprint or p.doi or p.url or p.links %}<p class="refs">{% if p.preprint %}<a href="{{ p.preprint }}">preprint</a> {% endif %}{% if p.doi %}<a href="https://doi.org/{{ p.doi | replace: '<', '%3C' | replace: '>', '%3E' }}">https://doi.org/{{ p.doi | escape }}</a> {% endif %}{% if p.url %}<a href="{{ p.url }}">{{ p.url }}</a> {% endif %}{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p>{% endif %}
+{% if p.preprint or p.doi or p.url or p.links %}<p class="refs">{% if p.preprint %}<a href="{{ p.preprint }}">preprint</a> {% endif %}{% if p.doi %}{% assign prefix = p.doi | split: '/' | first %}{% assign label = "Read at publisher" %}{% if prefix == "10.14288" %}{% assign label = "UBC cIRcle copy" %}{% elsif prefix == "10.25560" %}{% assign label = "Spiral copy" %}{% elsif prefix == "10.5281" %}{% assign label = "View on Zenodo" %}{% elsif prefix == "10.17605" %}{% assign label = "View on OSF" %}{% elsif prefix == "10.2139" or prefix == "10.1101" %}{% assign label = "Read preprint" %}{% if p.preprint %}{% assign label = nil %}{% endif %}{% endif %}{% if label %}<a href="https://doi.org/{{ p.doi | replace: '<', '%3C' | replace: '>', '%3E' }}" aria-label="{{ label }}: {{ p.title | strip_html | escape }}">{{ label }}</a> {% endif %}{% endif %}{% if p.url %}<a href="{{ p.url }}" aria-label="Read at publisher: {{ p.title | strip_html | escape }}">Read at publisher</a> {% endif %}{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a> {% endfor %}</p>{% endif %}
 {% endif %}</li>
 {% endfor %}</ul>
 {% endfor %}
