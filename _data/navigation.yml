@@ -21,6 +21,7 @@
   children:
     - { title: Current Team, url: /people/ }
     - { title: Alumni, url: /people/alumni/ }
+    - { title: Awards, url: /people/awards/ }
     - { title: Group Photos, url: /people/photos/ }
     - { title: Code of Conduct, url: /people/code-of-conduct/ }
 - title: News & Media

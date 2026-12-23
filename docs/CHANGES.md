@@ -264,3 +264,8 @@
 
 - Added Imperial course titles, years and roles; grouped past teaching by institution.
 - Corrected David Lloyd's institution and the spelling of Li Lin.
+
+## Alumni profiles and awards (December 2026)
+
+- Added current roles and profile links to alumni cards, updated three project summaries, moved Mitra Ashrafi Golshan to alumni.
+- New page: people/awards.md (add new awards there).
