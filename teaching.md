@@ -60,11 +60,27 @@ Informal teaching through the **Characterization @ UBC** Fall and Summer Schools
 
 ## Online Lectures
 
-Our online lectures have had more than 87,000 views across 20 videos (July 2026), and are used as core resources at institutions including Microscopy Australia and McGill.
+{% assign yt = site.data.youtube %}{% assign thousands = yt.total | divided_by: 1000 %}
+Our free online lectures explain how modern electron microscopes work and how to get reliable data from them. They have had more than **{{ thousands }},000 views** across {{ yt.videos }} videos (updated {{ yt.updated | date: "%B %Y" }}), and are used as core resources at institutions including Microscopy Australia and McGill. Watch them in order, or jump to the topic you need.
 
-- [Electron backscatter diffraction (EBSD) video series](https://www.youtube.com/playlist?list=PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT)
-- [Focused ion beam (FIB) video series](https://www.youtube.com/playlist?list=PLo_ZiAxtCLkq8aTrEu622S82UmWSDJpEX)
-- [Scanning electron microscopy (SEM) lecture](https://youtu.be/h3Z2RTAlZSU)
-- [Energy dispersive X-ray spectroscopy (EDS) lecture](https://youtu.be/vBu9Xzc1TgE)
+<div class="cards">
+<article>
+<h3><a href="https://www.youtube.com/playlist?list=PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT">Electron backscatter diffraction (EBSD)</a></h3>
+<p>Recorded in 2021. Starts with what EBSD can tell you and basic crystallography, then covers pattern formation, indexing, orientation conventions, data analysis, running an experiment and future directions, plus a seminar on discovering materials with EBSD.</p>
+{% assign s = yt.series["PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT"] %}<p class="caption">{{ s.videos }} videos · about {{ s.views | divided_by: 1000.0 | round }},000 views</p>
+</article>
+<article>
+<h3><a href="https://www.youtube.com/playlist?list=PLo_ZiAxtCLkq8aTrEu622S82UmWSDJpEX">Focused ion beams (FIB)</a></h3>
+<p>Recorded in 2026. Seven lectures on how a FIB works, milling and polishing, deposition and etching, machining, tomography, and future directions, including capabilities at UBC.</p>
+{% assign s = yt.series["PLo_ZiAxtCLkq8aTrEu622S82UmWSDJpEX"] %}<p class="caption">{{ s.videos }} videos · about {{ s.views | divided_by: 1000.0 | round }},000 views</p>
+</article>
+<article>
+<h3><a href="https://www.youtube.com/playlist?list=PLo_ZiAxtCLkr1Voqk27Xb_LuJicH1vUjQ">Electron microscopy foundations</a></h3>
+<p>Single-lecture introductions to <a href="https://youtu.be/h3Z2RTAlZSU">scanning electron microscopy (SEM)</a>, <a href="https://youtu.be/vBu9Xzc1TgE">energy dispersive X-ray spectroscopy (EDS)</a> and <a href="https://youtu.be/X-XG5RHlC-E">focused ion beams</a>. A good place to start.</p>
+{% assign s = yt.series["PLo_ZiAxtCLkr1Voqk27Xb_LuJicH1vUjQ"] %}<p class="caption">{{ s.videos }} videos · about {{ s.views | divided_by: 1000.0 | round }},000 views</p>
+</article>
+</div>
+
+All series are on [Ben’s YouTube playlists](https://www.youtube.com/@benbritton1389/playlists).
 
 Lecture notes are on the [techniques page]({{ "/techniques/" | relative_url }}#tutorial-lectures), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
