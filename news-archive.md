@@ -5,6 +5,11 @@ permalink: /news-archive/
 
 An archive of older news events. Return [home]({{ "/" | relative_url }}) for newer activities.
 
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
 ## 2024
 
 June 2024 - congratulations to Ning and Ruth for both having their papers accepted for publication!

@@ -1,6 +1,7 @@
 ---
 title: "Opportunities (archived)"
 permalink: /opportunities/
+section: Join Us
 sitemap: false
 ---
 

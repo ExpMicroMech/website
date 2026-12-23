@@ -1,25 +1,37 @@
-# The left-hand menu. Add a page here to show it in the menu.
+# Top menu. "children" appear in the second row when you are inside that section.
+# A page can also join a section with "section: <title>" in its front matter.
 - title: Home
   url: /
+- title: Research
+  url: /research/
   children:
-    - { title: News Archive, url: /news-archive/ }
+    - { title: Overview, url: /research/ }
+    - { title: Techniques, url: /techniques/ }
+    - { title: HR-EBSD, url: /techniques/hr-ebsd/ }
+    - { title: 3D Data, url: /techniques/3d-data/ }
+    - { title: Equipment, url: /equipment/ }
+    - { title: Software, url: /software-tools/ }
+    - { title: Collaborations, url: /collaborations/ }
+    - { title: Consulting, url: /consulting/ }
+- title: Publications
+  url: /publications/
 - title: People
   url: /people/
   children:
-    - { title: Opportunities, url: /people/opportunities/ }
+    - { title: Current Team, url: /people/ }
+    - { title: Alumni, url: /people/alumni/ }
     - { title: Code of Conduct, url: /people/code-of-conduct/ }
-- { title: Publications, url: /publications/ }
-- { title: External Resources, url: /resources/ }
-- title: Experimental Techniques
-  url: /techniques/
+- title: News & Media
+  url: /blog/
   children:
-    - { title: 3D Data, url: /techniques/3d-data/ }
-    - { title: High Angular Resolution EBSD (HR-EBSD), url: /techniques/hr-ebsd/ }
-- { title: Blog, url: /blog/ }
-- { title: Collaborations, url: /collaborations/ }
-- { title: Consulting, url: /consulting/ }
-- { title: Equipment, url: /equipment/ }
-- { title: Gallery, url: /gallery/ }
-- { title: "Public Engagement, Media and Advocacy", url: /media/ }
-- { title: Software Tools, url: /software-tools/ }
-- { title: Teaching, url: /teaching/ }
+    - { title: Blog, url: /blog/ }
+    - { title: News Archive, url: /news-archive/ }
+    - { title: Public Engagement & Media, url: /media/ }
+    - { title: Gallery, url: /gallery/ }
+- title: Teaching
+  url: /teaching/
+  children:
+    - { title: Teaching, url: /teaching/ }
+    - { title: External Resources, url: /resources/ }
+- title: Join Us
+  url: /people/opportunities/

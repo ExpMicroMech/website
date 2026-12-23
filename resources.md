@@ -5,6 +5,11 @@ permalink: /resources/
 
 Here is an archive of some useful resources.
 
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
 ## Academia
 
 Publication charges and subscription analysis: <https://www.jisc.ac.uk/reports/apcs-and-subscriptions>

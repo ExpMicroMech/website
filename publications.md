@@ -8,6 +8,11 @@ Further links to publications can be found via: [google scholar](https://scholar
 
 The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](http://www.arxiv.org) links below often provide free (author's versions) of each manuscript.
 
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
 ## Pre-prints (under review)
 
 Ebrahimpourghandi, Bita and Rometsch, Paul and Poole, Warren and Ben Britton, T., "Variations in the precipitate free zone width along grain boundaries in an Al-Si-Mg-Cu extrusion alloy." Available at SSRN: <https://ssrn.com/abstract=7434920>  or <http://dx.doi.org/10.2139/ssrn.7434920> 
@@ -22,11 +27,11 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 ## In Press
 
-## 2027
+## 2027 {#y2027}
 
 137\. Lukas Berners, Nisa Ulumuddin, Annika Baum, Silvia Richter, Khalil Rejiba, Joshua Spille, Siyuan Zhang, Ulrich Kerzel, Christina Scheu, Joachim Mayer, Benjamin Berkels, T. Ben Britton, Sandra Korte-Kerzel "EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ Phases" <https://arxiv.org/abs/2608.01210> and Ultramicroscopy (2027) [https://doi.org/10.1016/j.ultramic.2026.114463](https://doi.org/10.1016/j.ultramic.2026.114463) 
 
-## 2026
+## 2026 {#y2026}
 
 136\. Graeme J. Francolini, Brendan V. Dyck, Paul Mack and Ben Britton "Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment" <https://arxiv.org/abs/2604.14187> and Journal of Microscopy (2027) <http://doi.org/10.1111/jmi.70197>  
 
@@ -52,7 +57,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 125\. Ben Britton and Tianbi Zhang "Angular Resolution Enhancement of Electron Backscatter Diffraction Patterns" <https://arxiv.org/abs/2509.23039> and accepted for publication in Ultramicroscopy <https://doi.org/10.1016/j.ultramic.2025.114304>  
 
-## 2025
+## 2025 {#y2025}
 
 124\. Tianbi Zhang, Jakub Holzer, Tomáš Vystavěl, Miroslav Kolíbal, Estácio Paiva de Araújo, Chris Stephens, T. Ben Britton "Characterization of WSe\_2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses" <https://arxiv.org/abs/2506.22575> and ACS Nano (2025) <https://doi.org/10.1021/acsnano.5c10753>
 
@@ -68,7 +73,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 118\. Ruth M Birch, T. Ben Britton, and Warren Poole "Improving parent-austenite twinned grain reconstruction using electron backscatter diffraction in low carbon austenite" <https://arxiv.org/abs/2408.16788> and Scripta Materialia (2025) <https://doi.org/10.1016/j.scriptamat.2024.116459>.
 
-## 2024
+## 2024 {#y2024}
 
 117\. Tianhong Gu, Yilun Xu, Christopher M Gourlay, Fionn P E Dunne, and T Ben Britton "Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders" in Materials Science and Engineering A (2024) <https://doi.org/10.1016/j.msea.2024.147429> 
 
@@ -82,7 +87,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 112\. Tianbi Zhang and Ben Britton "Multi-exposure diffraction pattern fusion applied to enable wider-angle transmission Kikuchi diffraction with direct electron detectors" Ultramicroscopy (2024) <https://doi.org/10.1016/j.ultramic.2023.113902>  & preprint available <https://arxiv.org/abs/2306.14167> 
 
-## 2023
+## 2023 {#y2023}
 
 111\. Sarah Hiew Sze Kei, Willem Maarten van Haaften, Ben Britton, Stella Pedrazzini “Review of Factors Contributing to Sulfide Stress Cracking in TMCP Seamless Pipeline Steels” – invited review in Advanced Engineering Materials (2023) <https://doi.org/10.1002/adem.202300406> 
 
@@ -92,7 +97,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 108\. Baptiste Gault, Heena Khanchandani, T.S. Prithiv, Stoichko Antonov, T. Ben Britton "Transmission Kikuchi diffraction mapping induces structural damage in atom probe specimens" <https://arxiv.org/abs/2212.06362> and Microscopy and Microanalysis (2023) <https://doi.org/10.1093/micmic/ozad029> 
 
-## 2022
+## 2022 {#y2022}
 
 107\. Yilun Xu, Tianhong Gu, Jingwei Xian, Finn Giuliani, T Ben Britton, Christopher M Gourlay, Fionn PE Dunne "Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics" <https://doi.org/10.1016/j.msea.2022.143876> 
 
@@ -104,7 +109,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 103\. Ruth Birch, Thomas Benjamin Britton "Effective structural unit analysis in hexagonal close packed alloys - reconstruction of prior beta microstructures & crystal orientation post processing analysis" Journal of Applied Crystallography (2022) <https://arxiv.org/abs/2104.10648> & <https://doi.org/10.1107/S1600576721011584>
 
-## 2021
+## 2021 {#y2021}
 
 102\. Tianhong Gu, Chris Gourlay and Ben Britton "The role of lengthscale in the creep of Sn-3Ag-0.5 Cu solder microstructures" <https://arxiv.org/abs/2007.08266> and Journal of Electronic Materials (2021)
 
@@ -134,7 +139,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 89\. Yilun Xu, Tianhong Gu, Jingwei Xian, Finn Giuliani, T. Ben Britton, Christopher M. Gourlay, and Fionn P.E. Dunne "Intermetallic size and morphology effects on creep rate of Sn-3Ag-0.5Cu solder" International Journal of Plasticity (2021) <https://doi.org/10.1016/j.ijplas.2020.102904>
 
-## 2020
+## 2020 {#y2020}
 
 88\. Thomas P McAuliffe, David Dye, T Ben Britton "Spherical-angular dark field imaging and sensitive microstructural phase clustering with unsupervised machine learning" <https://arxiv.org/abs/2005.10581> and [Ultramicroscopy](https://doi.org/10.1016/j.ultramic.2020.113132)  (2020)
 
@@ -152,7 +157,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 81\. Tianhong Gu, Christopher M. Gourlay, T. Ben Britton "In-situ electron backscatter diffraction of thermal cycling in a single grain Cu/Sn-3Ag-0.5Cu/Cu solder joint" Scripta Materialia (2020) <https://doi.org/10.1016/j.scriptamat.2019.09.003> and preprint <https://arxiv.org/abs/1908.00401>
 
-## 2019
+## 2019 {#y2019}
 
 80\. Yi Guo, David Collins, Edmund Tarleton, Felix Hofmann, Angus Wilkinson, Ben Britton "Dislocation density distribution at slip band-grain boundary intersections" Acta Materialia (2019) <https://doi.org/10.1016/j.actamat.2019.10.031>  and <https://arxiv.org/abs/1909.00674>
 
@@ -182,7 +187,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 67\. Tianhong Gu, Chris Gourlay, and T. Ben Britton "Evaluating Creep Deformation in Controlled Microstructures of Sn-3Ag-0.5Cu Solder" Journal of Electronic Materials (2019) <https://doi.org/10.1007/s11664-018-6744-1> 
 
-## 2018
+## 2018 {#y2018}
 
 66\. Thomas Benjamin Britton, Vivian Tong, Jim Hickey, Alex Foden, and Angus Wilkinson "AstroEBSD: exploring new space in pattern indexing with methods launched from an astronomical approach" Journal of Applied Crystallography (2018) <https://doi.org/10.1107/S1600576718010373> (& preprint <https://arxiv.org/abs/1804.02602> )
 
@@ -198,7 +203,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 60\. Bhowmik, A., Lee, J., Britton, T.B., Liu, W., Jun, T.S., Sernicola, G., Karimpour, M., Balint, D., and Giuliani, F. "Deformation behaviour of [001] oriented MgO using combined in-situ nano-indentation and micro-Laue diffraction" Acta Materialia (2018) <https://doi.org/10.1016/j.actamat.2017.12.002>
 
-## 2017
+## 2017 {#y2017}
 
 59\. Wallis, D., Hansen, L.N., Britton, T.B. and Wilkinson, A.J. "Dislocation interactions in olivine revealed by HR-EBSD" Journal of Geophysical Research : Solid Earth (2017) <http://dx.doi.org/10.1002/2017JB014513>
 
@@ -222,7 +227,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 49\. Guan, Y., Chen, B., Zou, J., Britton, B., Jiang, J. and Dunne, F.P.E. Crystal Plasticity Modelling and HR-DIC measurements of Slip Activation and Strain Localisation in Single and Oligo-crystal Ni Alloys under Fatigue International Journal of Plasticity (2017) [http://dx.doi.org/10.1016/j.ijplas.2016.10.001](http://www.sciencedirect.com/science/article/pii/S0749641916301978)
 
-## 2016
+## 2016 {#y2016}
 
 48\. Zhang, Z., Jun, T-S., Britton, T.B., and Dunne, F.P.E. Intrinsic anisotropy of strain rate sensitivity in single crystal alpha titanium Acta Materialia (2016) <http://dx.doi.org/10.1016/j.actamat.2016.07.044> #OpenAccess
 
@@ -266,7 +271,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <https://spiral.imperial.ac.uk/handle/10044/1/26966>
 
-## 2015
+## 2015 {#y2015}
 
 37\. Antusch, S., Armstrong, D.E.J., Britton, T.B. ,Commin, L., Gibson, J.S. K-L,, Greuner, H., Hoffmann, J., Knabl, W., Pintsuk, G., Rieth, M., Roberts, S.G., Weingaertner, T. Mechanical and microstructural investigations of tungsten and doped tungsten materials produced via powder injection moulding Nuclear Materials and Energy (2015)
 
@@ -326,7 +331,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <https://spiral.imperial.ac.uk/handle/10044/1/19491>
 
-## 2014
+## 2014 {#y2014}
 
 26\. Wilkinson, A.J., Tarleton, E. Vilalta-Clemente, A., Jiang, J., Britton, T.B. and Collins, D.M. Measurement of probability distributions for internal stresses in dislocated crystals Applied Physics Letters (2014)
 
@@ -352,7 +357,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <http://dx.doi.org/10.1016/j.msea.2014.01.031>
 
-## 2013
+## 2013 {#y2013}
 
 21\. Jiang, J., Britton, T.B., and Wilkinson, A.J. Evolution of dislocation density distributions in copper during tensile deformation Acta Materialia (2013)
 
@@ -388,7 +393,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <http://dx.doi.org/10.1021/nn3049297>
 
-## 2012
+## 2012 {#y2012}
 
 13\. Britton, T.B. and Wilkinson, A.J. Stress fields and geometrically necessary dislocation density distributions near the head of a blocked slip band Acta Materialia (2012)
 
@@ -410,7 +415,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <http://dx.doi.org/10.1016/j.ultramic.2012.01.004>
 
-## 2011
+## 2011 {#y2011}
 
 8\. Speller, S.C., Britton, T.B., Hughes, G., Lozano-Perez, S., Boothroyd, A.T., Pomjakushina, E., Conder, K., Grovenor, C.R.M. Analysis of local chemical and structural inhomogeneities in FeySe1-xTex single crystals Applied Physics Letters (2011) and selected for the Virtual Journal of Applications of Superconductivity
 
@@ -424,7 +429,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <http://dx.doi.org/10.1016/j.actamat.2011.07.016> 
 
-## 2010
+## 2010 {#y2010}
 
 5\. Britton, T.B., Maurice, C., Fortunier, R., Driver, J.H., Day, A.P., Meaden, G., Dingley, D.J., Mingard, K. Wilkinson, A.J. Factors affecting the accuracy of high resolution electron backscatter diffraction when using simulated patterns Ultramicroscopy (2010)
 
@@ -438,7 +443,7 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 <http://dx.doi.org/10.1243/03093247JSA587>
 
-## 2009
+## 2009 {#y2009}
 
 2\. Britton, T.B., Liang, H., Dunne, F.P.E., and Wilkinson, A.J. The effect of crystal orientation on the indentation response of commercially pure titanium: experiments and simulations Proceedings of the Royal Society A (2009)
 
