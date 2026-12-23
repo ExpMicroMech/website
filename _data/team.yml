@@ -23,6 +23,7 @@
   id: phd
   people:
   - name: Mitra Ashrafi Golshan
+    background: Master’s in Civil Engineering, UCL · Bachelor’s in Civil Engineering, Brunel University London
     about: Mitra is characterizing damage and failure in Ti-6Al-4V and Inconel 718 aero-engine components using EBSD and electron channelling contrast imaging (ECCI), to develop new methods to understand and classify failure.
     support: Based at Imperial College London. Co-supervised with Dr Abigail Ackerman (Imperial College London). Working with Rolls-Royce.
   - name: Bita Ebrahimpourghandi
@@ -60,6 +61,7 @@
   id: masters
   people:
   - name: Callum Abraham
+    background: BASc in Materials Engineering, UBC
     about: Callum uses 4D-STEM to understand functional materials, such as multiferroic oxide heterostructures for devices.
 - title: Undergraduate Researchers
   id: undergraduates
