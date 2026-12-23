@@ -257,3 +257,12 @@ footer .sitemap li a:hover{text-decoration:underline}
   .gear td:nth-child(2)::before{content:"Good for: ";color:var(--muted)}
   .gear td:nth-child(3)::before{content:"Status: ";color:var(--muted)}
 }
+
+/* Laptop footer: all columns in one compact row */
+@media (min-width:801px){
+  footer{padding:1.25rem 1rem;font-size:.85rem}
+  footer .sitemap{grid-template-columns:repeat(7,minmax(0,auto));justify-content:space-between;gap:1rem;max-width:1140px;margin-bottom:.75rem;line-height:1.25}
+  footer .sitemap h2{font-size:.9rem;margin-bottom:.35rem}
+  footer .sitemap li{margin-bottom:.2rem}
+  footer p{display:inline-block;margin:0 .75rem}
+}
