@@ -135,3 +135,4 @@ button.contact:hover{color:var(--accent-text)}
 .pub p{margin:0}.pub .num{font-weight:600;color:var(--accent-text)}
 .pub .refs{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.4rem;font-size:.9rem;overflow-wrap:anywhere}
 .pub .refs a{min-width:0;overflow-wrap:anywhere}
+.top-news{border-left:4px solid var(--accent);padding:.1rem 1rem;margin:0 0 1rem;overflow-wrap:anywhere}
