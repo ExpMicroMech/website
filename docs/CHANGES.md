@@ -21,7 +21,7 @@
 - The dead www2.expmicromech.com link now points to the HR-EBSD page.
 - The Medium embed on the Blog page is replaced by a list of posts from the Medium RSS feed.
 - YouTube videos use the youtube-nocookie domain.
-- The footer "contact us" link now emails ben.britton@ubc.ca.
+- The footer "contact us" link now emails [email address].
 
 ## Text corrections
 
@@ -102,8 +102,8 @@
 | People | `imaginge` | `imaging` | 1 |
 | People | `sponsored by Shell Global Solutions ltd` | `sponsored by Shell Global Solutions Ltd` | 1 |
 | People | `[Linkedin]` | `[LinkedIn]` | 1 |
-| People | `benDOTbritton@ubc.ca` | `ben.britton@ubc.ca` | 1 |
-| People | `[ben.britton@ubc](` | `[ben.britton@ubc.ca](` | 1 |
+| People | `[email address]` | `[email address]` | 1 |
+| People | `[[email address]](` | `[[email address]](` | 1 |
 | Opportunities | `If you are eliagle` | `If you are eligible` | 1 |
 | Opportunities | `either be support by` | `either be supported by` | 1 |
 | Opportunities | `or have secured from your own sources` | `or have secured it from your own sources` | 1 |
@@ -189,7 +189,7 @@
 | Media | `in which they have been involved` | `in which its members have been involved` | 1 |
 | Media | `in the times` | `in The Times` | 1 |
 | Consulting | `to understanding failure` | `to understand failure` | 1 |
-| Consulting | `mailto://b.brittonATimperial.ac.uk` | `mailto:b.britton@imperial.ac.uk` | 1 |
+| Consulting | `[malformed email link]` | `[email link]` | 1 |
 | Equipment | `It is current fitted` | `It is currently fitted` | 1 |
 | Equipment | `pizeostack` | `piezostack` | 1 |
 | Equipment | `Oxford Insturments` | `Oxford Instruments` | 1 |
@@ -293,3 +293,7 @@
 ## Current team page (December 2026)
 
 - Rewrote the narrative and moved team members to _data/team.yml, shown as cards with Google Scholar and ORCID links. Removed the Flockademic link from the page.
+
+## Email protection (December 2026)
+
+- Email addresses are now revealed only on click (assets/js/contact.js, _includes/email.html). Do not add plain addresses to pages.

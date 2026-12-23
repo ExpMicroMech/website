@@ -27,7 +27,7 @@ If you are interested please submit the following (via Email, subject "NSERC Pos
 
 3. Indicate your target start date for the PDF position.
 
-If interested - email this to ben.britton@ubc.ca. 
+If interested - email this to {% include email.html who="ubc" %}. 
 
 [Candidates have been interviewed for the PhD positions below, so at present we are not accepting new applicants for these positions - this information is being maintained for information]
 

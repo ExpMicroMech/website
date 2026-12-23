@@ -5,7 +5,7 @@ permalink: /media/
 
 The group is passionate about sharing science, here are a few recent articles and activities in which its members have been involved.
 
-If you are keen to work with any of the team on public engagement, media, or advocacy please [get in touch](mailto:b.britton@imperial.ac.uk).
+If you are keen to work with any of the team on public engagement, media, or advocacy please {% include email.html who="imperial" label="get in touch" %}.
 
 ## 2017
 

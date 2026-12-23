@@ -28,7 +28,7 @@ If you would like to work with us, please see our [current opportunities]({{ "/p
 <dt>Profiles</dt>
 <dd class="links"><a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC</a> <a href="https://www.imperial.ac.uk/people/b.britton">Imperial College London</a> <a href="https://bsky.app/profile/bmatb.bsky.social">Bluesky</a></dd>
 <dt>Email</dt>
-<dd><a href="mailto:ben.britton@ubc.ca">ben.britton@ubc.ca</a></dd>
+<dd>{% include email.html who="ubc" %}</dd>
 </dl>
 </article>
 

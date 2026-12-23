@@ -1,0 +1,1 @@
+<button type="button" class="contact" data-contact="{{ include.who | default: 'ubc' }}"{% if include.label %} data-label="{{ include.label }}"{% endif %}>{{ include.label | default: "Show email address" }}</button>

@@ -17,7 +17,7 @@ TSL OIM EBSD analysis packages
 
 We also have a license for [CrossCourt v3](http://www.hrebsd.com) used for High Resolution EBSD.
 
-We actively develop and maintain a significant range of in-house EBSD tools including our own HR-EBSD analysis code/library (XEBSD), simple pattern simulation, enhanced pattern analysis, and orientation determination codes. For more information please contact [Dr Ben Britton](mailto://b.brittonATimperial.ac.uk).
+We actively develop and maintain a significant range of in-house EBSD tools including our own HR-EBSD analysis code/library (XEBSD), simple pattern simulation, enhanced pattern analysis, and orientation determination codes. For more information please contact {% include email.html who="imperial" label="Dr Ben Britton" %}.
 
 ## Computational Plasticity
 
