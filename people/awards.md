@@ -38,6 +38,10 @@ Awards, scholarships and fellowships received by current and former members of t
 - **Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
 - **Dr Ben Britton**: Mary Fortune Global Diversity Medal, Acta Materialia
 
+## 2022
+
+- **Ebru Karakurt Uluscu**: Turkish Ministry of Education scholarship
+
 ## 2021
 
 - **Ning Fang**: [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/), Department of Materials Postgraduate Research Day, Imperial College London
@@ -73,7 +77,3 @@ Awards, scholarships and fellowships received by current and former members of t
 - **Giorgio Sernicola**: [First prize, best scientific content](https://www.linkedin.com/in/giorgio-sernicola), Department of Materials, Imperial College London
 - **Giorgio Sernicola**: [First prize, best industrial relevance](https://www.linkedin.com/in/giorgio-sernicola), Department of Materials, Imperial College London
 - **Dr Ben Britton**: IOM3 Silver Medal
-
-## Year not recorded
-
-- **Ebru Karakurt Uluscu**: Turkish Ministry of Education scholarship
