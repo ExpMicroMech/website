@@ -2,9 +2,6 @@
 # A page can also join a section with "section: <title>" in its front matter.
 - title: Home
   url: /
-  children:
-    - { title: Overview, url: / }
-    - { title: News, url: /news/ }
 - title: Research
   url: /research/
   children:
@@ -28,10 +25,11 @@
     - { title: Group Photos, url: /people/photos/ }
     - { title: Code of Conduct, url: /people/code-of-conduct/ }
 - title: News & Media
-  url: /blog/
+  url: /news/
   children:
+    - { title: News, url: /news/ }
+    - { title: Posts & Past News, url: /news/all/ }
     - { title: Blog, url: /blog/ }
-    - { title: News Archive, url: /news-archive/ }
     - { title: Public Engagement & Media, url: /media/ }
 - title: Teaching
   url: /teaching/

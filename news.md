@@ -1,19 +1,19 @@
 ---
-title: "News"
+title: "News and media"
 permalink: /news/
+section: News & Media
 ---
 
-<p>Follow us on <a href="https://bsky.app/profile/expmicromech.com">Bluesky</a>, find @bmatb on <a rel="me" href="https://mastodon.social/@bmatb">Mastodon</a>, read the <a href="{{ '/blog/' | relative_url }}">blog</a> or browse the <a href="{{ '/news-archive/' | relative_url }}">news archive</a>.</p>
+<p class="lead">This is where we share what the group is doing: new papers and preprints, awards, people joining and moving on, and our public engagement.</p>
 
-<script src="https://cdn.jsdelivr.net/npm/bsky-embed@0.0.5/dist/bsky-embed.es.js" async></script>
-<div class="feed"><bsky-embed username="expmicromech.com" limit="10"></bsky-embed></div>
-<script>
-// Stop long post text from widening the Bluesky widget beyond the page.
-customElements.whenDefined('bsky-embed').then(function () {
-  var root = document.querySelector('bsky-embed').shadowRoot;
-  if (!root) return;
-  var style = document.createElement('style');
-  style.textContent = ':host{display:block} div,p,a{min-width:0;max-width:100%} p,a,span{overflow-wrap:anywhere} img{max-width:100%}';
-  root.appendChild(style);
-});
-</script>
+<p>Our day-to-day updates are posted on <a href="https://bsky.app/profile/expmicromech.com">Bluesky</a> (<a href="https://bsky.app/profile/did:plc:3uabql6vdxrzfup7y4zznv2r/rss">RSS feed</a>), and Ben is @bmatb on <a rel="me" href="https://mastodon.social/@bmatb">Mastodon</a>. For longer pieces, read the <a href="{{ '/blog/' | relative_url }}">blog</a>, or see our <a href="{{ '/media/' | relative_url }}">public engagement and media</a> work.</p>
+
+## Latest posts
+
+<div class="bsky" data-bsky-limit="3">
+<p>See our latest posts on <a href="https://bsky.app/profile/expmicromech.com">Bluesky</a>.</p>
+</div>
+
+<p><a class="button" href="{{ '/news/all/' | relative_url }}">More posts and past news</a></p>
+
+<script src="{{ '/assets/js/feed.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
