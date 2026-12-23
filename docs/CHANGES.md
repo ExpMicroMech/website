@@ -341,3 +341,5 @@
 - Public engagement page: added the Animate Materials Workshop field trip to the UBC Electron Microscopy Laboratory (2026).
 
 - Linked the UBC news story about the Canada Research Chair from the home and People pages, and added the Chair to the Awards page.
+
+- Added People > Resources (/people/resources/) with the data storage guide and a site-hosted copy of the manuscript checklist (typos corrected); checklist links now point to it.
