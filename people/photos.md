@@ -3,35 +3,79 @@ title: "Group Photos"
 permalink: /people/photos/
 ---
 
-![Group bowling night, December 2026]({{ "/assets/images/home/group-bowling-2026.jpg" | relative_url }}){: .photo}
+<p class="lead">Moments from the group’s history, in Vancouver and London. Select a photo to see it full size.</p>
 
-From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Not pictured: Bita, Matt and Allison.
-{: .caption}
+{::options toc_levels="2" /}
 
-![Group and alumni bowling]({{ "/assets/images/people/group-bowling-2021.jpg" | relative_url }}){: .photo}
+* TOC
+{:toc}
 
-Group/alum bowling (17/11/2021)
+## UBC, Vancouver
 
-From left to right: Vivian, Ning, Yusen, Chris, Ben, Ruth, Mitra
+<figure class="photo-card">
+<a href="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" aria-label="View full-size photo: Group bowling night"><img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952" loading="lazy"></a>
+<figcaption>
+<div><h3>Group bowling night</h3>
+<p class="meta"><time datetime="2026-12-10">10 December 2026</time> · Vancouver</p></div>
+<div><p><strong>From left:</strong> Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon</p>
+<p class="note">Not pictured: Bita, Matt and Allison.</p></div>
+</figcaption>
+</figure>
 
-![Group at the Engineering Alloys Summer Party]({{ "/assets/images/people/group-summer-party.jpg" | relative_url }}){: .photo}
+<figure class="photo-card">
+<a href="{{ '/assets/images/home/group-ubc-2024.jpg' | relative_url }}" aria-label="View full-size photo: Group meal at UBC"><img src="{{ '/assets/images/home/group-ubc-2024.jpg' | relative_url }}" alt="The UBC group seated around a long restaurant table" width="1920" height="1523" loading="lazy"></a>
+<figcaption>
+<div><h3>Group meal at UBC</h3>
+<p class="meta"><time datetime="2024">2024</time> · Vancouver</p></div>
+<div><p><strong>Pictured:</strong> Haroon, Bita, Ben, Tianbi, Graeme, Jacqueline, Ruth, Ebru, Shuheng and Simon</p></div>
+</figcaption>
+</figure>
 
-Group @ the Engineering Alloys Summer Party (Imperial College London)
+## Imperial College London
 
-From left to right: Sarah, Ning, Yusen, Mitra, Ruth, Jiyu
+<figure class="photo-card">
+<a href="{{ '/assets/images/people/group-bowling-2021.jpg' | relative_url }}" aria-label="View full-size photo: Imperial team bowling"><img src="{{ '/assets/images/people/group-bowling-2021.jpg' | relative_url }}" alt="Members of the Imperial team at a bowling alley" width="1249" height="937" loading="lazy"></a>
+<figcaption>
+<div><h3>Imperial team bowling</h3>
+<p class="meta"><time datetime="2021-11-17">17 November 2021</time> · London</p></div>
+<div><p><strong>From left:</strong> Vivian, Ning, Yusen, Chris, Ben, Ruth and Mitra</p></div>
+</figcaption>
+</figure>
 
-![Group lunch, 2016]({{ "/assets/images/people/group-lunch-2016.jpg" | relative_url }}){: .photo}
+<figure class="photo-card">
+<a href="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" aria-label="View full-size photo: Engineering Alloys Summer Party"><img src="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" alt="Group members at the Engineering Alloys Summer Party" width="1280" height="720" loading="lazy"></a>
+<figcaption>
+<div><h3>Engineering Alloys Summer Party</h3>
+<p class="meta">Date not recorded · Imperial College London</p></div>
+<div><p><strong>From left:</strong> Sarah, Ning, Yusen, Mitra, Ruth and Jiyu</p></div>
+</figcaption>
+</figure>
 
-Group lunch (10/06/2016)
+<figure class="photo-card">
+<a href="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" aria-label="View full-size photo: Imperial group meal"><img src="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" alt="The Imperial group seated around a long restaurant table" width="1920" height="1523" loading="lazy"></a>
+<figcaption>
+<div><h3>Imperial group meal</h3>
+<p class="meta"><time datetime="2019-06-20">20 June 2019</time> · London</p></div>
+<div><p><strong>From left, clockwise around the table:</strong> Ruth, Suki, Chris, Tom, Ben, Simon, Alex, Guillaume, Jim, Siyang, Yi, Yusen, Theo, Alessandro, Tianhong, Thibaut, Jack and Dafni</p></div>
+</figcaption>
+</figure>
 
-From left to right: Simon, Suki, Yi, Tianhong, Solene, Qinmeng, Siyang, Jim, Monojit, Giorgio, Vivian and Ben
+<figure class="photo-card">
+<a href="{{ '/assets/images/people/group-lunch-2017.jpg' | relative_url }}" aria-label="View full-size photo: Group lunch"><img src="{{ '/assets/images/people/group-lunch-2017.jpg' | relative_url }}" alt="The group at lunch in 2017" width="1280" height="960" loading="lazy"></a>
+<figcaption>
+<div><h3>Group lunch</h3>
+<p class="meta"><time datetime="2017-08-11">11 August 2017</time> · London</p></div>
+<div><p><strong>From left:</strong> Rocco, Ruth, Vivian, Jim, Josie, Simon, Giorgio, Tianhong, Siyang, Alex and Ben</p>
+<p class="note">Away: Suki and William.</p></div>
+</figcaption>
+</figure>
 
-(William and Terry were away)
-
-![Group lunch, 2017]({{ "/assets/images/people/group-lunch-2017.jpg" | relative_url }}){: .photo}
-
-Group lunch (11/08/2017)
-
-From left to right: Rocco, Ruth, Vivian, Jim, Josie, Simon, Giorgio, Tianhong, Siyang, Alex and Ben
-
-(Suki and William were away)
+<figure class="photo-card">
+<a href="{{ '/assets/images/people/group-lunch-2016.jpg' | relative_url }}" aria-label="View full-size photo: Group lunch"><img src="{{ '/assets/images/people/group-lunch-2016.jpg' | relative_url }}" alt="The group at lunch in 2016" width="1280" height="720" loading="lazy"></a>
+<figcaption>
+<div><h3>Group lunch</h3>
+<p class="meta"><time datetime="2016-06-10">10 June 2016</time> · London</p></div>
+<div><p><strong>From left:</strong> Simon, Suki, Yi, Tianhong, Solene, Qinmeng, Siyang, Jim, Monojit, Giorgio, Vivian and Ben</p>
+<p class="note">Away: William and Terry.</p></div>
+</figcaption>
+</figure>

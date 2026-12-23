@@ -11,7 +11,7 @@ class: home
 
 <figure class="hero">
 <img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
-<figcaption>Group bowling night, December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Not pictured: Bita, Matt and Allison.</figcaption>
+<figcaption>Group bowling night, 10 December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Not pictured: Bita, Matt and Allison.</figcaption>
 </figure>
 
 <p class="actions">
@@ -101,7 +101,7 @@ class: home
 </figure>
 <figure>
 <img src="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" alt="Group meal in London" loading="lazy">
-<figcaption>With the Imperial team</figcaption>
+<figcaption>With the Imperial team, 20 June 2019</figcaption>
 </figure>
 </div>
 

@@ -285,3 +285,7 @@
 ## Awards by year (December 2026)
 
 - people/awards.md is now grouped by year, newest first. Add new awards under the matching year.
+
+## Photo page redesign (December 2026)
+
+- people/photos.md now uses photo cards grouped by location, newest first, and includes the two group photos from the home page.
