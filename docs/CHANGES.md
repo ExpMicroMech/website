@@ -312,3 +312,4 @@
 - Rewrote the home page "What we do" section around three themes.
 - Removed the unused weekly view-count workflow; the Teaching page totals are now a fixed snapshot.
 - Added a Software section to Publications and the MTEX workshop to Teaching.
+- Added an introduction to the Publications page.
