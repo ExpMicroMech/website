@@ -1,11 +1,13 @@
-name: Update paper count
+name: Update publication highlights
 
 on:
+  schedule:
+    - cron: "37 14 * * 1" # weekly, Mondays
   push:
     branches: [main]
     paths:
       - publications.md
-      - scripts/count_papers.py
+      - scripts/update_publications.py
       - .github/workflows/paper-count.yml
   workflow_dispatch:
 
@@ -24,19 +26,19 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
-      - run: python3 scripts/count_papers.py
-      - name: Commit the new count and rebuild the site
+      - run: python3 scripts/update_publications.py
+      - name: Commit changes and rebuild the site
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add _data/publications.json
           if git diff --cached --quiet; then
-            echo "Count unchanged"
+            echo "No changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update paper count"
+          git commit -m "Update publication highlights"
           git pull --rebase
           git push
           # Commits made by this workflow do not rebuild Pages on their own.
