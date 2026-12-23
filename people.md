@@ -135,12 +135,4 @@ Matthew is working with us to help develop correlative and hierarchical data ana
 
 Waffles (the 🐕) keeps us entertained, and will often be found joining group activities & around UBC.
 
-## Group photo
-{: .no_toc}
-
-![Group bowling night, December 2026]({{ "/assets/images/home/group-bowling-2026.jpg" | relative_url }}){: .photo}
-
-From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Not pictured: Bita, Matt and Allison.
-{: .caption}
-
-Past members are listed on the [alumni page]({{ "/people/alumni/" | relative_url }}).
+Past members are listed on the [alumni page]({{ "/people/alumni/" | relative_url }}). See also our [group photos]({{ "/people/photos/" | relative_url }}).

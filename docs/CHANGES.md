@@ -249,3 +249,9 @@
 - Removed the repeated article entry and the empty "In Press" heading.
 - Moved Gallery under Research.
 - Rebuilt Teaching from the CV (courses, supervision, online lectures, training). The Q&A moved to `teaching/questions.md`.
+
+## Teaching, alumni and group photos (December 2026)
+
+- Teaching is split into current and past teaching.
+- Alumni are cards generated from `_data/alumni.yml`, using the CV's supervision records and the earlier biographies (shortened; examiner and most funding details removed, available in git history).
+- Group photos moved to `people/photos.md`.
