@@ -313,3 +313,4 @@
 - Removed the unused weekly view-count workflow; the Teaching page totals are now a fixed snapshot.
 - Added a Software section to Publications and the MTEX workshop to Teaching.
 - Added an introduction to the Publications page.
+- Added the 2026 Microscopy and Microanalysis abstract to Conference Publications.
