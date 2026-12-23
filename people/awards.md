@@ -13,7 +13,7 @@ Awards, scholarships and fellowships received by current and former members of t
 
 ## 2026
 
-- **Haroon Qaiser**: Theodore E. Arnold Fellowship, UBC Affiliated Fellowship
+- **Haroon Qaiser**: Theodore E. Arnold Fellowship, UBC Affiliated Fellowship ([UBC award description](https://tools.students.ubc.ca/award-search/), award no. 4871)
 - **Tianbi Zhang**: [Dean’s Graduate Academic Excellence Award](https://apsc.ubc.ca/students/awards), UBC Faculty of Applied Science
 - **Channing Chen**: [NSERC Undergraduate Student Research Award](https://mtrl.ubc.ca/2026/09/transforming-undergraduate-research-through-nserc-usra/)
 

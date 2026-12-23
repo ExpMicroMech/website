@@ -319,3 +319,5 @@
 - Updated Mitra Ashrafi Golshan’s co-supervisor to Dr Abigail Ackerman.
 - Added Haroon Qaiser’s 2026 Theodore E. Arnold Fellowship.
 - Added degree details for Mitra Ashrafi Golshan and Callum Abraham.
+
+- Linked the UBC description of the Theodore E. Arnold Fellowship (award no. 4871).
