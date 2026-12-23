@@ -15,7 +15,7 @@ HKL / Oxford Instruments EBSD analysis packages - used principally to support da
 
 TSL OIM EBSD analysis packages
 
-We also have a license for [CrossCourt v3](http://www.hrebsd.com) used for High Resolution EBSD.
+We also have a licence for [CrossCourt v3](http://www.hrebsd.com) used for High Resolution EBSD.
 
 We actively develop and maintain a significant range of in-house EBSD tools including our own HR-EBSD analysis code/library (XEBSD), simple pattern simulation, enhanced pattern analysis, and orientation determination codes. For more information please contact {% include email.html who="imperial" label="Dr Ben Britton" %}.
 
@@ -29,7 +29,7 @@ Fast Fourier transform (spectral) solvers for crystal plasticity (in collaborati
 
 ## Digital Image Correlation
 
-We have developed our own in-house digital image correlation software for analysis of strain across a range of length scales. This affords us flexibility in utilisation of a wide range of input image streams and precise control of the post-processing algorithms. These have been written within MATLAB.
+We have developed our own in-house digital image correlation software for analysis of strain across a range of length scales. This affords us flexibility in utilization of a wide range of input image streams and precise control of the post-processing algorithms. These have been written within MATLAB.
 
 ## Laue Diffraction
 

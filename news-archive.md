@@ -96,7 +96,7 @@ Tong, V. and Britton, T.B. "Formation of very large ‘blocky alpha’ grains in
 
 <https://www.sciencedirect.com/science/article/pii/S1359645417301817>
 
-Finally, Jun, Fionn and Ben have written a review of their work in the "Nickel Campaign" - a three year programme of work to understand fatigue crack initiation in Ni alloys
+Finally, Jun, Fionn and Ben have written a review of their work in the "Nickel Campaign" - a three year program of work to understand fatigue crack initiation in Ni alloys
 
 Jiang, J., Dunne, F.P.E., and Britton, T.B. "Towards predictive understanding of fatigue crack nucleation in Ni-based superalloys" JOM (2017)
 

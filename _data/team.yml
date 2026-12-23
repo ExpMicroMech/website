@@ -5,29 +5,29 @@
   people:
   - name: Dr Ruth Birch
     background: PhD, Imperial College London
-    about: Ruth develops three-dimensional microstructure characterisation methods that combine plasma focused ion beam scanning electron microscopy (pFIB-SEM) with EBSD, EDS and backscattered electron imaging. She applies them to engineering materials such as steels and aluminium alloys.
+    about: Ruth develops three-dimensional microstructure characterization methods that combine plasma focused ion beam scanning electron microscopy (pFIB-SEM) with EBSD, EDS and backscattered electron imaging. She applies them to engineering materials such as steels and aluminum alloys.
     support: Co-supervised with Professor Warren Poole.
     scholar: https://scholar.google.com/citations?user=QnhfrLkAAAAJ
     orcid: 0000-0003-1718-1568
   - name: Dr Simon Tsianikas
     background: PhD, University of Adelaide
-    about: Simon develops microstructural characterisation approaches and supports the development of our pFIB-SEM. His focus is three-dimensional and nanoscale characterisation of metals and alloys, with a view to quantitative metrology.
+    about: Simon develops microstructural characterization approaches and supports the development of our pFIB-SEM. His focus is three-dimensional and nanoscale characterization of metals and alloys, with a view to quantitative metrology.
     support: Co-supervised with Professor Warren Poole.
     orcid: 0000-0003-0485-9149
   - name: Dr Allison Mis
     background: PhD, Colorado School of Mines
-    about: Allison develops new ways to analyse advanced materials using four-dimensional scanning transmission electron microscopy (4D-STEM), both in the SEM, with a Timepix detector on the MIRA, and in the TESCAN TENSOR, a dedicated 100 kV STEM.
+    about: Allison develops new ways to analyze advanced materials using four-dimensional scanning transmission electron microscopy (4D-STEM), both in the SEM, with a Timepix detector on the MIRA, and in the TESCAN TENSOR, a dedicated 100 kV STEM.
     scholar: https://scholar.google.com/citations?user=R4rIEz4AAAAJ
     orcid: 0000-0002-3618-4652
 - title: PhD Researchers
   id: phd
   people:
   - name: Bita Ebrahimpourghandi
-    about: Bita uses advanced characterisation techniques to improve our understanding of aluminium alloys.
+    about: Bita uses advanced characterization techniques to improve our understanding of aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Rio Tinto Aluminium.
     orcid: 0009-0007-2781-9381
   - name: Graeme Francolini
-    about: Graeme develops three-dimensional characterisation of aerospace materials, together with our robot-assisted SEM system, funded through the CFI-JELF and BCKDF programmes.
+    about: Graeme develops three-dimensional characterization of aerospace materials, together with our robot-assisted SEM system, funded through the CFI-JELF and BCKDF programs.
     support: An NSERC Vanier Scholar, previously supported in part by an NSERC Discovery Grant.
     orcid: 0009-0007-2061-7744
   - name: Haroon Qaiser
@@ -37,15 +37,15 @@
     orcid: 0009-0002-5922-3172
   - name: Alejandro Barcenas
     background: MSc in Materials, CINVESTAV Querétaro
-    about: Alejandro studies how microstructure influences deformation and failure in automotive aluminium alloys, supporting the drive to make electric vehicles lighter.
+    about: Alejandro studies how microstructure influences deformation and failure in automotive aluminum alloys, supporting the drive to make electric vehicles lighter.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Ford Motor Company.
   - name: Shiqing Li
     background: Master’s in Forestry, UBC
-    about: Shiqing investigates how microstructure affects fracture in extruded aluminium alloys.
+    about: Shiqing investigates how microstructure affects fracture in extruded aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Rio Tinto Aluminium.
   - name: Sanjith Cumarasurier
     background: BSc (Research) in Materials, Indian Institute of Science
-    about: Sanjith investigates how processing conditions affect the fracture of high-strength wrought aluminium alloys.
+    about: Sanjith investigates how processing conditions affect the fracture of high-strength wrought aluminum alloys.
     support: Co-supervised with Professor Warren Poole. Supported by an NSERC Alliance project with Ford Motor Company.
     orcid: 0009-0002-1029-6258
   - name: Yasmeena Akhter

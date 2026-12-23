@@ -20,15 +20,15 @@ From MSE 307, Engineering Alloys, at Imperial College London.
 
 **Question:** For jet engine parts, why is the lifetime of the parts different? Would it be more cost effective to have parts that have a similar lifetime (like how automobiles are engineered)?
 
-**Answer:** The jet engine industry tends to operate with a significant investment in the maintenance and continued running of the jet engine. The air frame and jet engine are routinely inspected, and parts, as needed, are replaced. In this service contract model, it is in the interest of manufacturers to increase the duration between inspections and to maximise the life between part rotations. For an idea of the inspection cycles, please see the Wikipedia article on [Aircraft inspections](https://en.m.wikipedia.org/wiki/Aircraft_maintenance_checks), as with any Wikipedia article it is important that you follow up to the primary sources to assess the quality of the article, such as the FAA and the [skybrary](https://www.skybrary.aero/index.php/Airworthiness_-_The_System). In contrast, automobiles are sold to have an estimated lifecycle of c.10-15 years (depending on fleet), even with annual inspections and services (which do represent a direct financial return for the manufacturers).
+**Answer:** The jet engine industry tends to operate with a significant investment in the maintenance and continued running of the jet engine. The air frame and jet engine are routinely inspected, and parts, as needed, are replaced. In this service contract model, it is in the interest of manufacturers to increase the duration between inspections and to maximize the life between part rotations. For an idea of the inspection cycles, please see the Wikipedia article on [Aircraft inspections](https://en.m.wikipedia.org/wiki/Aircraft_maintenance_checks), as with any Wikipedia article it is important that you follow up to the primary sources to assess the quality of the article, such as the FAA and the [skybrary](https://www.skybrary.aero/index.php/Airworthiness_-_The_System). In contrast, automobiles are sold to have an estimated lifecycle of c.10-15 years (depending on fleet), even with annual inspections and services (which do represent a direct financial return for the manufacturers).
 
 **Question:** On slide 32 of L1&2 you mention that titanium is weight saving, in terms of primary and secondary, what does this mean?
 
 **Answer:** There is primary weight saving of the part, secondary weight saving is that less weight is required to support the part, to contain the part (in accident scenarios), and to carry the part (fuel).
 
-**Question:** What do you mean about phase stabilising elements for titanium?
+**Question:** What do you mean about phase stabilizing elements for titanium?
 
-**Answer:** The alpha phase stabilisers [O,N,C,Al] enhance the fraction of alpha phase in the alloy and (often) raise the alpha transus temperature. The beta phase stabilisers increase the volume fraction of the beta phase, reduce the beta transus temperature. These elements also often preferentially segregate to their respective phases.
+**Answer:** The alpha phase stabilizers [O,N,C,Al] enhance the fraction of alpha phase in the alloy and (often) raise the alpha transus temperature. The beta phase stabilizers increase the volume fraction of the beta phase, reduce the beta transus temperature. These elements also often preferentially segregate to their respective phases.
 
 **Question:** Please can you explain the Burgers orientation (BOR) relationship?
 
@@ -82,7 +82,7 @@ The mobile dislocation segment is a dislocation segment that is contained on a g
 
 **Follow up answer #2 (following help from some Tweeps, answer courtesy of @egg\_daddy):** "The dislocation is the boundary between slipped and unslipped crystal. Boundaries can't just stop, cf coastlines."
 
-**Question:** Please can you supply more information about grain boundary characterisation?
+**Question:** Please can you supply more information about grain boundary characterization?
 
 **Answer:** You can find out more on this within Hull & Bacon. There are a few interesting resources on this:
 

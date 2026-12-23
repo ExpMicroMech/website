@@ -17,7 +17,7 @@ We actively collaborate with the Mechanics of Materials teams who are based with
 
 ### [Center for Nuclear Engineering](https://www.imperial.ac.uk/nuclear-engineering/)
 
-The Centre for Nuclear Engineering (CNE) is an umbrella organisation that covers a range of nuclear activities across the College. Dr Britton sits on the management board, primarily due to his Directorship of the MSc in Nuclear Engineering, and his duties overseeing the entire Nuclear Education Portfolio at Imperial College.
+The Centre for Nuclear Engineering (CNE) is an umbrella organization that covers a range of nuclear activities across the College. Dr Britton sits on the management board, primarily due to his Directorship of the MSc in Nuclear Engineering, and his duties overseeing the entire Nuclear Education Portfolio at Imperial College.
 
 ### [Rolls-Royce Nuclear UTC](http://www3.imperial.ac.uk/rrnuclearutc)
 

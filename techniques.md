@@ -31,7 +31,7 @@ Digital image correlation involves comparison of a series of video images from d
 
 We use this technique across a range of length and time scales, using optical and scanning electron microscopy, to generate maps of strain across a range of lengthscales suited to our engineering and science problem.
 
-We have an in-house set of software codes developed by our team within MATLAB. This enables precise understanding of the correlation routine and optimisation of our results towards our particular research question.
+We have an in-house set of software codes developed by our team within MATLAB. This enables precise understanding of the correlation routine and optimization of our results towards our particular research question.
 
 Image of slip bands in Ni - from Jiang, J., Zhang, T., Dunne, F.P.E., and Britton T.B. Deformation compatibility in a single crystalline Ni superalloy Proceedings of the Royal Society A (2016)
 
@@ -40,7 +40,7 @@ Image of slip bands in Ni - from Jiang, J., Zhang, T., Dunne, F.P.E., and Britto
 
 ### In situ micromechanical testing
 
-We have been utilising an Alemnis micro- / nano- indenter housed within a very high performance scanning electron microscope (Zeiss Auriga-40) to enable localised testing of material performance combined with real-time observation of the deformation mechanisms. 
+We have been utilizing an Alemnis micro- / nano- indenter housed within a very high performance scanning electron microscope (Zeiss Auriga-40) to enable localized testing of material performance combined with real-time observation of the deformation mechanisms. 
 
 We routinely measure properties such as elastic performance, yield, strain rate sensitivity, and failure of a range of materials. We are developing new insight into strain rate sensitivity and fracture through innovative design of sample geometries and complementary analysis with finite element modelling methods.
 

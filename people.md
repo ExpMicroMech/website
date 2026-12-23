@@ -20,7 +20,7 @@ If you would like to work with us, please see our [current opportunities]({{ "/p
 <h3>Dr Ben Britton</h3>
 <p class="role">DPhil (Oxford), CSci, CEng, FIMMM</p>
 <p class="position">Professor and Associate Head (Graduates), UBC Materials Engineering<br>Tier 1 Canada Research Chair<br>Visiting Reader in Metallurgy and Microscopy, Imperial College London</p>
-<p>Ben’s research uses advanced characterisation to understand the relationship between the structure, properties and performance of engineering alloys used in high-value applications, including nuclear power, aerospace, and oil and gas. He combines techniques such as digital image correlation, electron backscatter diffraction and micromechanical testing to study fatigue crack initiation, plastic deformation and microstructural evolution in metallic and metal–ceramic materials.</p>
+<p>Ben’s research uses advanced characterization to understand the relationship between the structure, properties and performance of engineering alloys used in high-value applications, including nuclear power, aerospace, and oil and gas. He combines techniques such as digital image correlation, electron backscatter diffraction and micromechanical testing to study fatigue crack initiation, plastic deformation and microstructural evolution in metallic and metal–ceramic materials.</p>
 <p>Ben is an active member of the UBC Senate and the UBC Faculty Association, and serves as 2nd Vice-President of the Microscopy Society of Canada.</p>
 <dl class="pi-links">
 <dt>Research</dt>
