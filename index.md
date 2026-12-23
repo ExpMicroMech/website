@@ -11,7 +11,7 @@ class: home
 
 <figure class="hero">
 <img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
-<figcaption>Group bowling night, December 2026</figcaption>
+<figcaption>Group bowling night, December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Not pictured: Bita, Matt and Allison.</figcaption>
 </figure>
 
 <p class="actions">
@@ -30,31 +30,35 @@ class: home
 
 <p>Materials in aircraft engines, vehicles, pipelines and nuclear reactors have to survive demanding conditions. We combine experiments with high-fidelity models to find out how deformation and damage start, so that alloys can be better designed, manufactured and looked after. Our work spans aluminium, titanium and zirconium alloys, steels, nickel superalloys, solders, ceramics and functional materials.</p>
 
+<p>We also explore materials from the geological and earth sciences, supporting critical mineral discovery and helping to understand the rheology of planet Earth.</p>
+
+<p>We develop new techniques and apply them to materials such as functional materials for advancing computing and energy applications, including quantum materials.</p>
+
 <div class="cards">
 <article>
 <img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
-<h3><a href="{{ '/techniques/hr-ebsd/' | relative_url }}">High resolution EBSD</a></h3>
-<p>Mapping crystal orientation, elastic strain (to 1×10<sup>-4</sup>) and the dislocations stored in a microstructure.</p>
+<h3><a href="{{ '/techniques/hr-ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
+<p>Advanced analysis, including high angular resolution EBSD, of microstructures, elastic strain and defects.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
 <h3><a href="{{ '/techniques/3d-data/' | relative_url }}">3D microscopy</a></h3>
-<p>Plasma FIB-SEM tomography with EBSD, chemical and backscatter imaging to reconstruct materials in three dimensions.</p>
+<p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/ni-ebsd-pattern.png' | relative_url }}" alt="Electron backscatter diffraction pattern from nickel" loading="lazy">
-<h3><a href="{{ '/people/' | relative_url }}">4D-STEM and electron detectors</a></h3>
-<p>New diffraction methods in the SEM and STEM, including direct electron detection for alloys and functional materials.</p>
+<img src="{{ '/assets/images/techniques/ni-ebsd-pattern.png' | relative_url }}" alt="Electron diffraction pattern from nickel" loading="lazy">
+<h3><a href="{{ '/people/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
+<p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
+</article>
+<article>
+<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channeling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
+<h3><a href="{{ '/publications/' | relative_url }}">Electron channeling contrast</a></h3>
+<p>Electron channeling contrast imaging (ECCI) to look at defects in materials.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/techniques/' | relative_url }}">Digital image correlation</a></h3>
 <p>Measuring how strain localises across length scales, using our own analysis codes.</p>
-</article>
-<article>
-<img src="{{ '/assets/images/home/micropillar-ti624x.jpg' | relative_url }}" alt="Micropillar compression test with load and displacement plots" loading="lazy">
-<h3><a href="{{ '/techniques/' | relative_url }}">In situ micromechanics</a></h3>
-<p>Testing micrometre-scale specimens inside the microscope, and watching individual slip systems operate.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
@@ -72,9 +76,9 @@ class: home
 ## Recent research
 
 <ul>
-<li><a href="https://doi.org/10.1016/j.ultramic.2026.114463">EBSD and subtle crystallographic differences: resolving interlayer spacings in Nb-Ni and Nb-Co μ phases</a> (Ultramicroscopy)</li>
-<li><a href="https://arxiv.org/abs/2604.28120">Polar topologies in a ferroelastic metal membrane</a> (preprint)</li>
-<li><a href="https://arxiv.org/abs/2603.07378">The role of austenite twins on variant selection during decomposition in low carbon steels</a> (preprint)</li>
+{% for paper in site.data.publications.latest %}
+<li><a href="{{ paper.url }}">{{ paper.title | escape }}</a>{% if paper.venue != "" %} ({{ paper.venue | escape }}){% endif %}</li>
+{% endfor %}
 </ul>
 
 <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
@@ -118,6 +122,8 @@ class: home
 
 <ul>
 <li><strong>Students and postdocs:</strong> see <a href="{{ '/people/opportunities/' | relative_url }}">current opportunities and how to get in touch</a>.</li>
+<li><strong>Undergraduates:</strong> we typically have one or two undergraduate students each year through the honours thesis program at UBC.</li>
+<li><strong>Visitors:</strong> we accept visiting students, typically via our collaborators, to study and work with us at UBC for a short duration.</li>
 <li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/consulting/' | relative_url }}">consulting and longer-term projects</a>.</li>
 <li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
 </ul>

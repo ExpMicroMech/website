@@ -1,1 +1,23 @@
-{"journal_papers": 137}
+{
+  "journal_papers": 137,
+  "latest": [
+    {
+      "number": 136,
+      "title": "EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ Phases",
+      "url": "https://doi.org/10.1016/j.ultramic.2026.114463",
+      "venue": "Ultramicroscopy"
+    },
+    {
+      "number": 135,
+      "title": "Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment",
+      "url": "http://doi.org/10.1111/jmi.70197",
+      "venue": "Journal of Microscopy"
+    },
+    {
+      "number": 134,
+      "title": "Supersaturation dynamics govern crystallographic orientation inheritance during mineral nucleation: insights from aqueous salt systems",
+      "url": "https://link.springer.com/article/10.1007/s00410-026-02363-4",
+      "venue": "Contributions to Mineralogy and Petrology"
+    }
+  ]
+}
