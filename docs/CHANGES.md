@@ -329,3 +329,5 @@
 - Added the supplied 4D-STEM diffraction pattern (converted to JPG) to a new 4D-STEM entry on the techniques page and to the home page 4D-STEM card.
 
 - Added the supplied electron channelling pattern image as the browser tab icon.
+
+- News page: removed Mastodon; added links to Ben’s Bluesky and LinkedIn (also on the people page).
