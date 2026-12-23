@@ -6,12 +6,15 @@ description: "One-to-one electron microscopy training at the UBC EM Lab, custom 
 related: ["/teaching/questions/", "/research/resources/", "/collaborations/"]
 ---
 
+<nav class="page-index" aria-label="On this page">
+<a href="#electron-microscopy-training">EM training</a>
+<a href="#current-teaching">Current</a>
+<a href="#past-teaching">Past</a>
+<a href="#workshops">Workshops</a>
+<a href="#online-lectures">Online lectures</a>
+</nav>
+
 <p class="lead">Teaching spans advanced manufacturing, clean energy and sustainability, and materials characterization, combining hands-on learning with real-world case studies.</p>
-
-{::options toc_levels="2" /}
-
-* TOC
-{:toc}
 
 ## Electron microscopy training
 

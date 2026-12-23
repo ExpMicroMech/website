@@ -6,6 +6,12 @@ related: ["/research/", "/research/modelling/", "/news/"]
 title: "Publications"
 ---
 
+{% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
+<nav class="page-index" aria-label="On this page">
+{% assign listed = false %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% unless listed %}<a href="#peer-reviewed">Peer reviewed ({{ number }})</a>
+{% assign listed = true %}{% endunless %}{% else %}<a href="#{{ s.id }}">{% case s.id %}{% when "under-review" %}Under review{% when "limbo" %}In limbo{% when "conference" %}Conference{% else %}{{ s.title }}{% endcase %} ({{ s.items.size }})</a>
+{% endif %}{% endfor %}</nav>
+
 <p class="lead">This page brings together our publications and a range of other outputs, including data, software, reports and theses. Science and engineering rely on communicating our ideas, so that others can test them, use them and build on them.</p>
 
 We share what we can for that reason. We also hold private and commercially sensitive intellectual property and tools, which we cannot release into the public domain.
@@ -17,13 +23,6 @@ The [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca
 <p>Names of group trainees are shown in <strong>bold</strong>.</p>
 
 {% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
-<nav class="pub-index" aria-label="Publication categories">
-<ul>
-{% assign listed = false %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% unless listed %}<li><a href="#peer-reviewed"><span>Peer Reviewed Papers</span> <span class="count">{{ number }}</span></a></li>
-{% assign listed = true %}{% endunless %}{% else %}<li><a href="#{{ s.id }}"><span>{{ s.title }}</span> <span class="count">{{ s.items.size }}</span></a></li>
-{% endif %}{% endfor %}</ul>
-</nav>
-
 {% for s in site.data.pubs %}
 {% if s.numbering == "journal" %}{% unless peer %}{% assign peer = true %}
 <h2 id="peer-reviewed">Peer Reviewed Papers</h2>

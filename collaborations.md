@@ -6,12 +6,14 @@ description: "Work with our microscopy group at UBC: research collaboration, ind
 related: ["/research/", "/research/resources/", "/teaching/"]
 ---
 
+<nav class="page-index" aria-label="On this page">
+<a href="#industry-and-longer-term-projects">Industry</a>
+<a href="#training-and-courses">Training</a>
+<a href="#funding-a-project-together">Funding</a>
+<a href="#consulting">Consulting</a>
+</nav>
+
 Good materials research is a team sport. Here is how to work with us.
-
-{::options toc_levels="2" /}
-
-* TOC
-{:toc}
 
 <div class="cards text work" markdown="1">
 <article markdown="1">

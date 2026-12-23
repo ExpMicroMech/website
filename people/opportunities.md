@@ -5,14 +5,14 @@ description: "Postdoctoral, PhD, Masters and undergraduate opportunities in elec
 related: ["/research/", "/people/", "/people/code-of-conduct/"]
 ---
 
-<p class="lead">We are interested in hearing from people who want to advance microscopy and our understanding of materials.</p>
+<nav class="page-index" aria-label="On this page">
+<a href="#postdoctoral-fellows">Postdocs</a>
+<a href="#phd-and-masters-students">PhD &amp; Masters</a>
+<a href="#undergraduate-students">Undergrads</a>
+<a href="#before-you-write">Before you write</a>
+</nav>
 
-<ul class="jump">
-<li><a href="#postdoctoral-fellows">Postdoctoral fellows</a></li>
-<li><a href="#phd-and-masters-students">PhD and Masters students</a></li>
-<li><a href="#undergraduate-students">Undergraduate students</a></li>
-<li><a href="#before-you-write">Before you write</a></li>
-</ul>
+<p class="lead">We are interested in hearing from people who want to advance microscopy and our understanding of materials.</p>
 
 <h2 id="postdoctoral-fellows">Postdoctoral fellows</h2>
 
