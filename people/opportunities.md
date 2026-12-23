@@ -3,105 +3,73 @@ title: "Opportunities"
 permalink: /people/opportunities/
 ---
 
-## NEW OPPORTUNITIES:
+<p class="lead">We are interested in hearing from people who want to advance microscopy and our understanding of materials.</p>
 
-Post Doctoral Fellowship Opportunity:
+<ul class="jump">
+<li><a href="#postdoctoral-fellows">Postdoctoral fellows</a></li>
+<li><a href="#phd-and-masters-students">PhD and Masters students</a></li>
+<li><a href="#undergraduate-students">Undergraduate students</a></li>
+<li><a href="#before-you-write">Before you write</a></li>
+</ul>
 
-If you are eligible and interested, please reach out to Dr Britton via email concerning the NSERC/tricouncil postdoctoral research awards: 
+<h2 id="postdoctoral-fellows">Postdoctoral fellows</h2>
 
-<https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program>
+We are potentially interested in postdoctoral fellows (PDFs) who will advance microscopy and our understanding of materials, including through externally funded fellowships such as the Tri-Council (CIHR, NSERC and SSHRC) awards.
 
-This is available to domestic (e.g. Canadian/PR), or international students who have completed their studies in Canada. You should have completed your PhD by the intended start date, and no more than 3 years ago.
+Areas of interest include 4D-STEM, diffraction and ptychography; analytical and 3D FIB-SEM; robot-enabled and automated SEM; and XPS. These methods apply to a wide range of materials and engineering challenges, including structural metals and ceramics, functional materials, and materials for transportation, clean energy and net zero. See our [equipment]({{ "/equipment/" | relative_url }}).
 
-Funding: Two years @ $70k, + benefits
+### Fellowship schemes
 
-Research Areas:  Application and/or development of advanced materials characterization, notably with scanning transmission electron microscope (STEM) - 4D-STEM/Diffraction/Ptychography; analytical FIB-SEM tomography; robot/automated analytical scanning electron microscopy; and XPS. (details of our equipment can be found on the Electron Microscopy @ UBC facility website).
+- **[Canada Postdoctoral Research Award, NSERC stream](https://www.nserc-crsng.gc.ca/Students-Etudiants/PD-NP/cpra-bprc_eng.asp):** $70,000 per year for 24 months. The annual NSERC deadline has been 17 October. The [SSHRC](https://sshrc-crsh.canada.ca/en/funding/opportunities/canada-postdoctoral-research-award-program.aspx) and [CIHR](https://cihr-irsc.gc.ca/e/54335.html) streams have earlier deadlines.
+- **[Killam Postdoctoral Research Fellowship](https://www.postdocs.ubc.ca/award/killam-postdoctoral-research-fellowship)** at UBC.
+- **More options:** the UBC Postdoctoral Fellows Office lists [awards and funding](https://www.postdocs.ubc.ca/awards-funding) and a searchable set of [funding opportunities](https://www.postdocs.ubc.ca/awards-funding/funding-opportunities).
 
-These techniques can be applied to a wide range of materials and engineering challenges, and I am flexible as to application areas. I have most of my expertise in structural materials (e.g. ceramics and metals), and we have strategic priorities towards net zero and energy based applications (including transportation and energy production).
+For the Canada Postdoctoral Research Award, you must complete your PhD before the award starts, and no more than three years before 1 September of the year you apply (extensions are possible). If you are not a Canadian citizen, permanent resident or protected person, you need to be doing, or have completed, a doctorate at a Canadian institution, or be a current postdoctoral researcher at one. Always check the current rules with the funder.
 
-If you are interested please submit the following (via Email, subject "NSERC Post Doctoral Fellowship"):
+### How to express interest
 
-1. A short CV, with educational history and evidence of research impact.
+Please contact us well before the funder's deadline. Use the email subject **"Interest in NSERC Postdoctoral Fellowship"**, or the equivalent for another scheme (for example, "Interest in Killam Postdoctoral Fellowship"), and include:
 
-2. A 1 page expression of interest that aligns your work against the equipment/characterization approaches listed above.
+1. A short CV, with your education and evidence of research impact.
+2. A one-page expression of interest that connects your work to the methods above.
+3. Your target start date.
 
-3. Indicate your target start date for the PDF position.
+{% include email.html who="ubc" label="Email Professor Britton" %}
 
-If interested - email this to {% include email.html who="ubc" %}. 
+<h2 id="phd-and-masters-students">PhD and Masters students</h2>
 
-[Candidates have been interviewed for the PhD positions below, so at present we are not accepting new applicants for these positions - this information is being maintained for information]
+We tend to recruit **one or two graduate students each year**. Current interests include:
 
-2 Funded PhD Positions: Advanced Electron Microscopy for Materials Engineering @ UBC (Vancouver) – see the details below
+- Advancing our understanding of aluminum alloys for automotive applications.
+- Developing 4D-STEM methods.
+- Developing electron channeling contrast imaging (ECCI) for minerals and oxide heterostructures.
 
-Join the Experimental Micromechanics & Characterization Group in Materials Engineering at UBC! We are offering two fully funded PhD opportunities—starting May or September 2026—to work at the frontier of electron microscopy and materials innovation.
+### Eligibility
 
-* Project 1: Explore next-generation multimodal electron microscopy. Use UBC’s [TESCAN TENSOR STEM](https://info.tescan.com/stem) (4D-STEM, SPED, X-ray mapping, direct electron detection) to develop new research methods and tackle major challenges in clean energy and engineering alloys.
-* Project 2: Advance 3D electron microscopy using the automated 3D-MARVIN system. Help build robotic workflows for large-volume, multimodal materials analysis—enabling new insight into advanced alloys for transportation and infrastructure.
+You must be eligible for a Masters (MASc or MSc) or PhD in Materials Engineering at UBC. Check the entry requirements with the Faculty of Graduate and Postdoctoral Studies:
 
-### What we offer:
+- [MASc in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-materials-engineering), usually for applicants with an engineering degree.
+- [MSc in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-materials-engineering), usually for applicants with a science degree.
+- [PhD in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-materials-engineering), which normally requires a Masters degree.
 
-* Minimum guaranteed stipend: CAD $32,000/year for 4 years (GRA-funded) for these projects.
-* Additional student financial support (GSI, PAEI, International Tuition Award - depending on eligibility)
-* Dynamic, collaborative research environment with access to world-leading instrumentation
-* Opportunities for teaching experience and professional growth
-* Support to seek further funding, e.g. via the CGRS-D and other funding opportunities
+The Department of Materials Engineering describes its [programs and minimum funding](https://mtrl.ubc.ca/graduate/). Please get in touch with us before you [apply to UBC](https://www.grad.ubc.ca/prospective-students/application-admission/apply-online). Use a clear subject, such as "Interest in PhD position" or "Interest in MASc position".
 
-### Who should apply:
+<h2 id="undergraduate-students">Undergraduate students</h2>
 
-* Hold (or soon complete) a Master’s degree\* in Materials Engineering or a related field
-* Passion for innovation and advanced instrumentation
-* Interested in pushing the boundaries of materials analysis
+- **Honours thesis:** we typically offer one or two projects each year through the undergraduate honours thesis course in Materials Engineering (MTRL 499).
+- **Undergraduate Student Research Award (USRA):** we may support one student. See [research awards for UBC Engineering students](https://experience.apsc.ubc.ca/get-experience/research), including options for international students.
+- **Internships:** in exceptional circumstances we may take an intern during a semester. This is rare, and usually linked to the USRA scheme.
 
-### Learn more:
+<h2 id="before-you-write">Before you write</h2>
 
-Visit the [Department of Materials Graduate Website](https://mtrl.ubc.ca/graduate/) to find out more about our program.
+**We receive a high volume of applications. Those that look like they were written by generative AI or sent by mail merge tend to be rejected quickly.**
 
-Visit [UBC’s Faculty of Graduate and Postdoctoral Studies website](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-materials-engineering) for PhD admissions and eligibility details.
+Keep your message brief, write it in your own words, and include:
 
-Contact [Professor Ben Britton](https://mtrl.ubc.ca/ben-britton/) with an inquiry, following the guidance below.
+1. How your research interests fit our current work, naming the project or area that interests you.
+2. Your academic background: degrees, grades and institutions.
+3. Your funding situation: whether you need financial support or have secured your own.
 
-\*students with a track record of research may be admitted via the Master's program, complete the required courses and transfer to the PhD program after year one. This is a rarely used option within our program, and direct admission to the PhD following a Master's degree is preferred.
+Please read UBC's guidance on [using generative AI](https://www.grad.ubc.ca/current-students/student-responsibilities/use-generative-ai). Students and staff are supported by their own scholarships or by active research projects, and project funding is limited, so an interest listed here is not a guarantee of an open position.
 
-## Making an inquiry:
-
-When writing to Prof Britton about your potential for these opportunities, please keep your message brief and include the following:
-
-1. A clear explanation of how your research interests align with their group's current work (and cite the project(s) you are interested in).
-
-2. A summary of your academic background (degrees earned, grades, institutions).
-
-3. Information about funding—whether you require financial support or have secured it from your own sources.
-
-Please be aware that many faculty members are seeing an increase in emails generated by artificial intelligence tools (e.g., ChatGPT). These messages often lack specificity, fail to accurately reference our work, and use generic language. Emails like this do not help your application. Faculty members prefer to hear directly from applicants in their own words, showing that they have read and understood our research.
-
-For further guidance on the appropriate use of AI tools in the application process, please review UBC's policy here: <https://www.grad.ubc.ca/current-students/student-responsibilities/use-generative-ai>
-
-## General
-
-With a view towards supporting an equitable working environment, students and staff will either be supported by their own scholarship funding or funding from active research projects. At present, there is limited funding for project work, so these opportunities are included to frame current research interests and to support discussions for future work (e.g. via applying for a graduate scholarship from NSERC, or internal awards).
-
-## Post Doctoral Fellowships
-
-UBC hosts the [Killam Post Doctoral Fellowship](https://www.postdocs.ubc.ca/award/killam-postdoctoral-research-fellowship) and the [Banting Fellowships](https://www.postdocs.ubc.ca/award/banting-postdoctoral-fellowships-program). 
-
-There are also the [NSERC post doctoral fellowships](https://www.nserc-crsng.gc.ca/students-etudiants/pd-np/pdf-bp_eng.asp).
-
-## Graduate Programs
-
-PhD and Masters students will typically be enrolled on the [Materials Engineering (MTRL) graduate program](https://mtrl.ubc.ca/graduate/).  You should get in contact with Ben prior to applying via the [formal UBC application process](https://www.grad.ubc.ca/prospective-students/application-admission/apply-online).
-
-### PhD Studentships
-
-Typically this will be a 4-5 year program, and students will likely have already obtained a Master's (or equivalent) qualification in Engineering or Physics.
-
-### Masters in Applied Science and Science
-
-Typically this will be a 2 year program, and students will likely already have obtained a Bachelor's degree in Materials Engineering or a related discipline (e.g. manufacturing, chemical or mechanical engineering, or physics.)
-
-## Undergraduate Research
-
-Undergraduate students within the Materials Engineering and Manufacturing Engineering programs can conduct a honors thesis research project in their 4th year, via the MTRL 499 course.
-
-International students may be eligible for the International Work-Learn program:
-
-<https://facultystaff.students.ubc.ca/student-engagement/centre-student-involvement-careers/work-learn/work-learn-international-undergraduate-research-awards>
+{% include email.html who="ubc" label="Email Professor Britton" %}

@@ -303,3 +303,4 @@
 - Publications moved to _data/pubs.yml and shown as cards; author names standardised from DOI records; datasets and theses added.
 - News feed moved to /news/; home page summarises the newest Bluesky post.
 - Teaching page: improved online lecture summary and weekly view-count workflow.
+- Opportunities page rewritten (postdoctoral fellowships, graduate and undergraduate routes).
