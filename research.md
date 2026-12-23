@@ -43,7 +43,7 @@ Rocks, ores and meteorites are wonderfully complicated microstructures. We bring
 **Places to start**
 
 - Qaiser et al. (2026), [dislocation substructures in creep-deformed olivine](https://doi.org/10.1029/2026JB034771)
-- Wallis et al. (2019), HR-EBSD for lattice distortion in geological minerals
+- Wallis et al. (2019), [HR-EBSD for lattice distortion in geological minerals](https://doi.org/10.1029/2019JB017867)
 - Francolini et al. (2026), [a weathered Nantan meteorite fragment](https://doi.org/10.1111/jmi.70197)
 
 </article>
