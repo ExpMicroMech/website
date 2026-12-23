@@ -20,7 +20,7 @@ People who have studied, worked or visited with us, with their institution durin
 <p class="role">{{ p.role }}{% if p.years %} · {{ p.years }}{% endif %}</p>
 <p class="inst">{{ p.institution }}</p>
 {% if p.about %}<p>{{ p.about }}</p>{% endif %}
-{% if p.now or p.link %}<p class="now">{% if p.now %}<strong>{% if p.now contains "Continued" or p.now contains "Went on" %}Next:{% else %}Now:{% endif %}</strong> {{ p.now }}{% endif %}{% if p.link %} <a href="{% if p.link contains 'http' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}" aria-label="{{ p.label }}: {{ p.name }}">{{ p.label }}</a>{% endif %}</p>{% endif %}
+{% if p.now or p.link or p.thesis %}<p class="now">{% if p.now %}<strong>{% if p.now contains "Continued" or p.now contains "Went on" %}Next:{% else %}Now:{% endif %}</strong> {{ p.now }}{% endif %}{% if p.link %} <a href="{% if p.link contains 'http' %}{{ p.link }}{% else %}{{ p.link | relative_url }}{% endif %}" aria-label="{{ p.label }}: {{ p.name }}">{{ p.label }}</a>{% endif %}{% if p.thesis %} <a href="{{ p.thesis }}" aria-label="Thesis: {{ p.name }}">Thesis</a>{% endif %}</p>{% endif %}
 </article>
 {% endfor %}</div>
 {% endfor %}

@@ -81,12 +81,14 @@
     years: 2021–2026
     about: Direct electron detectors for SEM-based diffraction, including a custom stage and new analysis methods.
     now: Postdoctoral Fellow, Materials Engineering, UBC (with Professor Dixon)
+    thesis: https://doi.org/10.14288/1.0451709
   - name: Dr Shuheng Li
     role: PhD
     institution: UBC
     years: 2020–2026
     about: Deformation of Mg alloys using indentation and 3D EBSD. Co-supervised with Dr Warren Poole.
     now: Postdoctoral Fellow with Professor Warren Poole, Materials Engineering, UBC
+    thesis: https://doi.org/10.14288/1.0454189
   - name: Dr Yusen Wang
     role: PhD
     institution: Imperial College London
@@ -109,6 +111,7 @@
     about: Deformation of zirconium alloys, especially at high strain rates. Co-supervised with Dr Finn Giuliani.
     link: https://www.linkedin.com/in/ning-fang-b38482158/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/126472
   - name: Dr Ruth Birch
     role: PhD
     institution: Imperial College London
@@ -117,6 +120,7 @@
     now: Postdoctoral Fellow, Materials Engineering, UBC (in our group)
     link: /people/
     label: Current team
+    thesis: https://doi.org/10.25560/115972
   - name: Dr Max Emmanuel
     role: PhD
     institution: Imperial College London
@@ -125,6 +129,7 @@
     now: Materials engineer, UKAEA
     link: https://www.linkedin.com/in/max-emmanuel-2768b714b/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/111206
   - name: Dr Chris Bilsland
     role: PhD
     institution: Imperial College London
@@ -133,6 +138,7 @@
     now: Research Engineer, EDF (UK)
     link: https://www.linkedin.com/in/christopher-bilsland-7310bb133/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/122747
   - name: Dr Tom McAuliffe
     role: PhD
     institution: Imperial College London
@@ -141,6 +147,7 @@
     now: Quantitative finance
     link: https://www.linkedin.com/in/tom-mcauliffe-99a006115/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/91384
   - name: David Shepherd
     role: EngD research
     institution: Imperial College London
@@ -165,6 +172,7 @@
     now: Engineer in industry
     link: https://www.linkedin.com/in/alexander-foden-99940b102/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/104678
   - name: Dr Siyang Wang
     role: PhD
     institution: Imperial College London
@@ -173,6 +181,7 @@
     now: Imperial College Research Fellow
     link: https://profiles.imperial.ac.uk/siyang.wang15
     label: Imperial profile
+    thesis: https://doi.org/10.25560/95972
   - name: Dr Tianhong Gu
     role: PhD
     institution: Imperial College London
@@ -181,6 +190,7 @@
     now: Assistant Professor, Xi’an Jiaotong-Liverpool University
     link: https://scholar.xjtlu.edu.cn/en/persons/TianhongGu/
     label: University profile
+    thesis: https://doi.org/10.25560/87948
   - name: Dr James (Jim) Hickey
     role: PhD
     institution: Imperial College London
@@ -189,6 +199,7 @@
     now: CTO and co-founder, Ironic
     link: https://www.linkedin.com/in/jim-hickey-3132b744/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/89909
   - name: Dr William White
     role: PhD
     institution: Imperial College London
@@ -197,6 +208,7 @@
     link: https://www.linkedin.com/in/william-white-imperial/
     label: LinkedIn
     now: Engineering consultant
+    thesis: https://doi.org/10.25560/94903
   - name: Dr Simon Wyatt
     role: PhD
     institution: Imperial College London
@@ -205,6 +217,7 @@
     now: IT engineering
     link: https://www.linkedin.com/in/simonjwyatt/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/96474
   - name: Dr Suki Adande
     role: PhD
     institution: Imperial College London
@@ -213,6 +226,7 @@
     now: Management consultant, Capco, UK
     link: https://www.linkedin.com/in/suki-adande/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/87757
   - name: Dr Giorgio Sernicola
     role: PhD
     institution: Imperial College London
@@ -221,14 +235,14 @@
     now: Engineer in industry
     link: https://www.linkedin.com/in/giorgio-sernicola/
     label: LinkedIn
+    thesis: https://doi.org/10.25560/60647
   - name: Dr Vivian Tong
     role: PhD
     institution: Imperial College London
     years: 2013–2016
     about: EBSD characterisation of heterogeneous microstructures in zirconium alloys.
     now: Higher Research Scientist, National Physical Laboratory, UK
-    link: https://spiral.imperial.ac.uk/handle/10044/1/55106
-    label: Thesis
+    thesis: https://doi.org/10.25560/55106
 - title: Masters
   id: masters
   people:
