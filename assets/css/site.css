@@ -129,3 +129,4 @@ th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px 
 @media (max-width:500px){.pi-links{grid-template-columns:1fr;gap:.3rem}.pi-links dd{margin-bottom:.6rem}}
 button.contact{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 button.contact:hover{color:var(--accent-text)}
+.team-cards .num{color:var(--accent-text);margin-right:.15rem}
