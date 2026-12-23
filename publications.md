@@ -24,73 +24,73 @@ Eric V Woods, Christoph Wigge,  Yujun Zhao, Rene de Kloe,  Tim M Schwarz, Ben 
 
 ## 2027
 
-136\. Lukas Berners, Nisa Ulumuddin, Annika Baum, Silvia Richter, Khalil Rejiba, Joshua Spille, Siyuan Zhang, Ulrich Kerzel, Christina Scheu, Joachim Mayer, Benjamin Berkels, T. Ben Britton, Sandra Korte-Kerzel "EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ Phases" <https://arxiv.org/abs/2608.01210> and Ultramicroscopy (2027) [https://doi.org/10.1016/j.ultramic.2026.114463](https://doi.org/10.1016/j.ultramic.2026.114463) 
+137\. Lukas Berners, Nisa Ulumuddin, Annika Baum, Silvia Richter, Khalil Rejiba, Joshua Spille, Siyuan Zhang, Ulrich Kerzel, Christina Scheu, Joachim Mayer, Benjamin Berkels, T. Ben Britton, Sandra Korte-Kerzel "EBSD and Subtle Crystallographic Differences - A Study of Resolving Interlayer Spacings in Nb-Ni and Nb-Co μ Phases" <https://arxiv.org/abs/2608.01210> and Ultramicroscopy (2027) [https://doi.org/10.1016/j.ultramic.2026.114463](https://doi.org/10.1016/j.ultramic.2026.114463) 
 
 ## 2026
 
-135\. Graeme J. Francolini, Brendan V. Dyck, Paul Mack and Ben Britton "Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment" <https://arxiv.org/abs/2604.14187> and Journal of Microscopy (2027) <http://doi.org/10.1111/jmi.70197>  
+136\. Graeme J. Francolini, Brendan V. Dyck, Paul Mack and Ben Britton "Correlative Microstructural Analysis of a Weathered Nantan Meteorite Fragment" <https://arxiv.org/abs/2604.14187> and Journal of Microscopy (2027) <http://doi.org/10.1111/jmi.70197>  
 
-134\. Brendan V. Dyck, Xavier Chang, and Ben Britton "Supersaturation dynamics govern crystallographic orientation inheritance during mineral nucleation: insights from aqueous salt systems"  Contributions to Mineralogy and Petrology (2026) <https://link.springer.com/article/10.1007/s00410-026-02363-4> 
+135\. Brendan V. Dyck, Xavier Chang, and Ben Britton "Supersaturation dynamics govern crystallographic orientation inheritance during mineral nucleation: insights from aqueous salt systems"  Contributions to Mineralogy and Petrology (2026) <https://link.springer.com/article/10.1007/s00410-026-02363-4> 
 
-133\. M. Haroon Qaiser, Jessica White, David Wallis, and T. Ben Britton "Characterizing Dislocation Substructures in Creep-Deformed Olivine Using Electron Channeling Contrast Imaging" <https://arxiv.org/abs/2605.09398> and Journal of Geophysical Research - Solid Earth (2026) <https://doi.org/10.1029/2026JB034771> 
+134\. M. Haroon Qaiser, Jessica White, David Wallis, and T. Ben Britton "Characterizing Dislocation Substructures in Creep-Deformed Olivine Using Electron Channeling Contrast Imaging" <https://arxiv.org/abs/2605.09398> and Journal of Geophysical Research - Solid Earth (2026) <https://doi.org/10.1029/2026JB034771> 
 
-132\. P. Alexandre and T.B. Britton "The significance of an unknown Pd-Ni-Bi telluride mineral from the Gochager Lake Ni-Cu deposit (Saskatchewan, Canada)" Mineralogical Magazine (2026) <https://doi.org/10.1180/mgm.2026.10238> 
+133\. P. Alexandre and T.B. Britton "The significance of an unknown Pd-Ni-Bi telluride mineral from the Gochager Lake Ni-Cu deposit (Saskatchewan, Canada)" Mineralogical Magazine (2026) <https://doi.org/10.1180/mgm.2026.10238> 
 
-131\. Hai Xin, Tianhong Gu, Zebang Zheng, Finn Giuliani, T. Ben Britton and Yilun Xu "Discontinuous plasticity in Sn single crystals: a combined experiment and modelling study" Journal of Mechanics and Physics of Solids (2026) <http://doi.org/10.1016/j.jmps.2026.106714>   
+132\. Hai Xin, Tianhong Gu, Zebang Zheng, Finn Giuliani, T. Ben Britton and Yilun Xu "Discontinuous plasticity in Sn single crystals: a combined experiment and modelling study" Journal of Mechanics and Physics of Solids (2026) <http://doi.org/10.1016/j.jmps.2026.106714>   
 
-130\. Meet Upadhyay, Trevor Mcdonald, Tim Horn, T. Ben Britton, Chad Sinclair, Daan Maijer "Enhancing Backscatter Electron based Surface Height Reconstructions in Electron Beam Powder Bed Fusion and Exploring Correlations to Porosity" accepted for publication in Journal of Manufacturing Processes (2026) <https://www.sciencedirect.com/science/article/pii/S1526612526004950> and preprint <https://www.techrxiv.org/doi/full/10.36227/techrxiv.177205042.28773512>
+131\. Meet Upadhyay, Trevor Mcdonald, Tim Horn, T. Ben Britton, Chad Sinclair, Daan Maijer "Enhancing Backscatter Electron based Surface Height Reconstructions in Electron Beam Powder Bed Fusion and Exploring Correlations to Porosity" accepted for publication in Journal of Manufacturing Processes (2026) <https://www.sciencedirect.com/science/article/pii/S1526612526004950> and preprint <https://www.techrxiv.org/doi/full/10.36227/techrxiv.177205042.28773512>
 
-129\. Tianbi Zhang, Raynald Gauvin, Aimo Winkelmann, T. Ben Britton "Dynamical Simulation of On-axis Transmission Kikuchi and Spot Diffraction Patterns, Based on Accurate Diffraction Geometry Calibration" Journal of Microscopy (2026) <https://arxiv.org/abs/2603.22628> 
+130\. Tianbi Zhang, Raynald Gauvin, Aimo Winkelmann, T. Ben Britton "Dynamical Simulation of On-axis Transmission Kikuchi and Spot Diffraction Patterns, Based on Accurate Diffraction Geometry Calibration" Journal of Microscopy (2026) <https://arxiv.org/abs/2603.22628> 
 
-128\. T Ben Britton, M. Haroon Qaiser, Ruth M. Birch "Channeling-in channeling-out revisited: selected area electron channeling and electron backscatter diffraction" Ultramicroscopy (2026) <https://arxiv.org/abs/2603.27082> and <https://doi.org/10.1016/j.ultramic.2026.114384> 
+129\. T Ben Britton, M. Haroon Qaiser, Ruth M. Birch "Channeling-in channeling-out revisited: selected area electron channeling and electron backscatter diffraction" Ultramicroscopy (2026) <https://arxiv.org/abs/2603.27082> and <https://doi.org/10.1016/j.ultramic.2026.114384> 
 
-127\. M. Haroon Qaiser, Lukas Berners, Robin J. Scales, Tianbi Zhang, Martin Heller, Jiri Dluhos, Sandra Korte-Kerzel, T. Ben Britton "AstroECP: towards more practical Electron Channeling Contrast Imaging" Journal of Applied Crystallography (2026) <https://doi.org/10.1107/S1600576726000567> #OpenAccess, and preprint <https://arxiv.org/abs/2507.00354>   
+128\. M. Haroon Qaiser, Lukas Berners, Robin J. Scales, Tianbi Zhang, Martin Heller, Jiri Dluhos, Sandra Korte-Kerzel, T. Ben Britton "AstroECP: towards more practical Electron Channeling Contrast Imaging" Journal of Applied Crystallography (2026) <https://doi.org/10.1107/S1600576726000567> #OpenAccess, and preprint <https://arxiv.org/abs/2507.00354>   
 
-126\. Wei Peng, Aditya Singh, M. Haroon Qaiser, Philipp Fahler-Muenzer, Freya Watson, Liang Si, Yining Xie, Katarzyna E. Sopińska, Daniel A. Chaney, Ana M. Sanchez, T. Ben  Britton, Richard Beanland, Marios Hadjimichael, Marin Alexe "Electron channeling contrast imaging of ferroelastic domains" Advanced Materials (2026) <http://doi.org/10.1002/adma.202515762> #OpenAccess
+127\. Wei Peng, Aditya Singh, M. Haroon Qaiser, Philipp Fahler-Muenzer, Freya Watson, Liang Si, Yining Xie, Katarzyna E. Sopińska, Daniel A. Chaney, Ana M. Sanchez, T. Ben  Britton, Richard Beanland, Marios Hadjimichael, Marin Alexe "Electron channeling contrast imaging of ferroelastic domains" Advanced Materials (2026) <http://doi.org/10.1002/adma.202515762> #OpenAccess
 
-125\. Ruth Birch, Shuheng Li, Sharang Sharang, Warren J. Poole, Ben Britton "Large volume 'chunk' lift out for 3D tomographic analysis using analytical plasma focussed ion beam -- scanning electron microscopy" <https://arxiv.org/abs/2506.17534> and Micron (2026) <https://doi.org/10.1016/j.micron.2025.103986> 
+126\. Ruth Birch, Shuheng Li, Sharang Sharang, Warren J. Poole, Ben Britton "Large volume 'chunk' lift out for 3D tomographic analysis using analytical plasma focussed ion beam -- scanning electron microscopy" <https://arxiv.org/abs/2506.17534> and Micron (2026) <https://doi.org/10.1016/j.micron.2025.103986> 
 
-124\. Ben Britton and Tianbi Zhang "Angular Resolution Enhancement of Electron Backscatter Diffraction Patterns" <https://arxiv.org/abs/2509.23039> and accepted for publication in Ultramicroscopy <https://doi.org/10.1016/j.ultramic.2025.114304>  
+125\. Ben Britton and Tianbi Zhang "Angular Resolution Enhancement of Electron Backscatter Diffraction Patterns" <https://arxiv.org/abs/2509.23039> and accepted for publication in Ultramicroscopy <https://doi.org/10.1016/j.ultramic.2025.114304>  
 
 ## 2025
 
-123\. Tianbi Zhang, Jakub Holzer, Tomáš Vystavěl, Miroslav Kolíbal, Estácio Paiva de Araújo, Chris Stephens, T. Ben Britton "Characterization of WSe\_2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses" <https://arxiv.org/abs/2506.22575> and ACS Nano (2025) <https://doi.org/10.1021/acsnano.5c10753>
+124\. Tianbi Zhang, Jakub Holzer, Tomáš Vystavěl, Miroslav Kolíbal, Estácio Paiva de Araújo, Chris Stephens, T. Ben Britton "Characterization of WSe\_2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses" <https://arxiv.org/abs/2506.22575> and ACS Nano (2025) <https://doi.org/10.1021/acsnano.5c10753>
 
-122\. Tianbi Zhang, Ruth Birch, Graeme Francolini, Ebru Karakurt Uluscu, Ben Britton "Practical considerations for crystallographic and microstructure mapping with direct electron detector-based electron backscatter diffraction" <https://arxiv.org/abs/2504.11624> and Microscopy and Microanalysis (2025) <https://doi.org/10.1093/mam/ozaf076> 
+123\. Tianbi Zhang, Ruth Birch, Graeme Francolini, Ebru Karakurt Uluscu, Ben Britton "Practical considerations for crystallographic and microstructure mapping with direct electron detector-based electron backscatter diffraction" <https://arxiv.org/abs/2504.11624> and Microscopy and Microanalysis (2025) <https://doi.org/10.1093/mam/ozaf076> 
 
-121\. Long, Daniel and Dessolier, Thibaut and Ben Britton, T. and Pedrazzini, Stella and Dunne, Fionn P.E., "Zirconium Δ-Hydrides: Strain Localisation, Ratcheting, and Fatigue Crack Propagation" <http://dx.doi.org/10.2139/ssrn.4948870>  and International Journal of Plasticity (2025) <https://www.sciencedirect.com/science/article/pii/S0749641925001032> 
+122\. Long, Daniel and Dessolier, Thibaut and Ben Britton, T. and Pedrazzini, Stella and Dunne, Fionn P.E., "Zirconium Δ-Hydrides: Strain Localisation, Ratcheting, and Fatigue Crack Propagation" <http://dx.doi.org/10.2139/ssrn.4948870>  and International Journal of Plasticity (2025) <https://www.sciencedirect.com/science/article/pii/S0749641925001032> 
 
-120\. Tianbi Zhang, Lukas Berners, Jakub Holzer, T. Ben Britton "Comparison of Kikuchi Diffraction Geometries in Scanning Electron Microscope" <https://arxiv.org/abs/2411.13018> and Materials Characterization (2025) <https://www.sciencedirect.com/science/article/pii/S1044580325001421>. 
+121\. Tianbi Zhang, Lukas Berners, Jakub Holzer, T. Ben Britton "Comparison of Kikuchi Diffraction Geometries in Scanning Electron Microscope" <https://arxiv.org/abs/2411.13018> and Materials Characterization (2025) <https://www.sciencedirect.com/science/article/pii/S1044580325001421>. 
 
-119\. Graeme Francolini and Ben Britton "Microstructural characterization to reveal evidence of shock deformation in a Campo del Cielo meteorite fragment" <https://arxiv.org/abs/2408.16901> and Materials Characterization (2025) <https://doi.org/10.1016/j.matchar.2025.114838> .
+120\. Graeme Francolini and Ben Britton "Microstructural characterization to reveal evidence of shock deformation in a Campo del Cielo meteorite fragment" <https://arxiv.org/abs/2408.16901> and Materials Characterization (2025) <https://doi.org/10.1016/j.matchar.2025.114838> .
 
-118\. Max Emmanuel, Zhuoqi Lucas Li, Harry Heptinstall, Oriol Gavalda-Diaz, Rachid M'saoubi, Tomas Persson, Susanne Norgren, Thomas Benjamin Britton, Finn Giuliani, Katharina Marquardt "Effect of chromium doping on the grain boundary character of WC-Co" International Journal of Refractory Metals and Hard Materials (2025)  <https://www.sciencedirect.com/science/article/pii/S0263436824004025> 
+119\. Max Emmanuel, Zhuoqi Lucas Li, Harry Heptinstall, Oriol Gavalda-Diaz, Rachid M'saoubi, Tomas Persson, Susanne Norgren, Thomas Benjamin Britton, Finn Giuliani, Katharina Marquardt "Effect of chromium doping on the grain boundary character of WC-Co" International Journal of Refractory Metals and Hard Materials (2025)  <https://www.sciencedirect.com/science/article/pii/S0263436824004025> 
 
-117\. Ruth M Birch, T. Ben Britton, and Warren Poole "Improving parent-austenite twinned grain reconstruction using electron backscatter diffraction in low carbon austenite" <https://arxiv.org/abs/2408.16788> and Scripta Materialia (2025) <https://doi.org/10.1016/j.scriptamat.2024.116459>.
+118\. Ruth M Birch, T. Ben Britton, and Warren Poole "Improving parent-austenite twinned grain reconstruction using electron backscatter diffraction in low carbon austenite" <https://arxiv.org/abs/2408.16788> and Scripta Materialia (2025) <https://doi.org/10.1016/j.scriptamat.2024.116459>.
 
 ## 2024
 
-116\. Tianhong Gu, Yilun Xu, Christopher M Gourlay, Fionn P E Dunne, and T Ben Britton "Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders" in Materials Science and Engineering A (2024) <https://doi.org/10.1016/j.msea.2024.147429> 
+117\. Tianhong Gu, Yilun Xu, Christopher M Gourlay, Fionn P E Dunne, and T Ben Britton "Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders" in Materials Science and Engineering A (2024) <https://doi.org/10.1016/j.msea.2024.147429> 
 
-115\. Ning Fang, Yang Liu, Finn Giuliani, Ben Britton "Characterisation of the strain rate sensitivity of basal, prismatic and pyramidal slip in Zircaloy-4 using micropillar compression" <https://arxiv.org/abs/2303.09600> and published in Materials Science and Engineering A (2024) <https://doi.org/10.1016/j.msea.2024.146802> 
+116\. Ning Fang, Yang Liu, Finn Giuliani, Ben Britton "Characterisation of the strain rate sensitivity of basal, prismatic and pyramidal slip in Zircaloy-4 using micropillar compression" <https://arxiv.org/abs/2303.09600> and published in Materials Science and Engineering A (2024) <https://doi.org/10.1016/j.msea.2024.146802> 
 
-114\. Ruth Birch and Ben Britton "Improved understanding of the growth of blocky alpha in welded Zircaloy-4" Acta Materialia (2024) <https://doi.org/10.1016/j.actamat.2024.120151> and <https://arxiv.org/abs/2402.17093> 
+115\. Ruth Birch and Ben Britton "Improved understanding of the growth of blocky alpha in welded Zircaloy-4" Acta Materialia (2024) <https://doi.org/10.1016/j.actamat.2024.120151> and <https://arxiv.org/abs/2402.17093> 
 
-113\. Ning Fang, Ziyao Zhou, Ben Britton "The performance of different etchants on the microstructure and carbides of Ni600 & Ni625"  Metals (2024) <https://doi.org/10.3390/met14010091> 
+114\. Ning Fang, Ziyao Zhou, Ben Britton "The performance of different etchants on the microstructure and carbides of Ni600 & Ni625"  Metals (2024) <https://doi.org/10.3390/met14010091> 
 
-112\. Tianbi Zhang and Ben Britton "A simple, static and stage mounted direct electron detector based electron backscatter diffraction system" Micron (2024) <https://doi.org/10.1016/j.micron.2023.103582>  & preprint available <https://arxiv.org/abs/2311.14888>  
+113\. Tianbi Zhang and Ben Britton "A simple, static and stage mounted direct electron detector based electron backscatter diffraction system" Micron (2024) <https://doi.org/10.1016/j.micron.2023.103582>  & preprint available <https://arxiv.org/abs/2311.14888>  
 
-111\. Tianbi Zhang and Ben Britton "Multi-exposure diffraction pattern fusion applied to enable wider-angle transmission Kikuchi diffraction with direct electron detectors" Ultramicroscopy (2024) <https://doi.org/10.1016/j.ultramic.2023.113902>  & preprint available <https://arxiv.org/abs/2306.14167> 
+112\. Tianbi Zhang and Ben Britton "Multi-exposure diffraction pattern fusion applied to enable wider-angle transmission Kikuchi diffraction with direct electron detectors" Ultramicroscopy (2024) <https://doi.org/10.1016/j.ultramic.2023.113902>  & preprint available <https://arxiv.org/abs/2306.14167> 
 
 ## 2023
 
-110\. Sarah Hiew Sze Kei, Willem Maarten van Haaften, Ben Britton, Stella Pedrazzini “Review of Factors Contributing to Sulfide Stress Cracking in TMCP Seamless Pipeline Steels” – invited review in Advanced Engineering Materials (2023) <https://doi.org/10.1002/adem.202300406> 
+111\. Sarah Hiew Sze Kei, Willem Maarten van Haaften, Ben Britton, Stella Pedrazzini “Review of Factors Contributing to Sulfide Stress Cracking in TMCP Seamless Pipeline Steels” – invited review in Advanced Engineering Materials (2023) <https://doi.org/10.1002/adem.202300406> 
 
-109\. S. Pedrazzini, M. E. Pek, A. K. Ackerman, H. Ali, H. Ghadbeigi, K. Mumtaz, T. Dessolier, T.B. Britton, P. Bajaj, E. Jägle, B. Gault, A. J. London, E. Galindo-Nava "Influence of powder-bed temperature on the microstructure and mechanical properties of Ti-6Al-4V produced by selective laser melting" Metallurgical and Materials Transactions A (2023) <https://link.springer.com/article/10.1007/s11661-023-07070-4> and open access ArXiv preprint <https://arxiv.org/abs/2006.08288> 
+110\. S. Pedrazzini, M. E. Pek, A. K. Ackerman, H. Ali, H. Ghadbeigi, K. Mumtaz, T. Dessolier, T.B. Britton, P. Bajaj, E. Jägle, B. Gault, A. J. London, E. Galindo-Nava "Influence of powder-bed temperature on the microstructure and mechanical properties of Ti-6Al-4V produced by selective laser melting" Metallurgical and Materials Transactions A (2023) <https://link.springer.com/article/10.1007/s11661-023-07070-4> and open access ArXiv preprint <https://arxiv.org/abs/2006.08288> 
 
-108\. Ruth M. Birch, James O. Douglas, T. Ben Britton "Characterization of local deformation around hydrides in Zircaloy-4 using conventional and high angular resolution electron backscatter diffraction" <https://arxiv.org/abs/2303.08311> and Materials Characterization (2023) <https://doi.org/10.1016/j.matchar.2023.112988> 
+109\. Ruth M. Birch, James O. Douglas, T. Ben Britton "Characterization of local deformation around hydrides in Zircaloy-4 using conventional and high angular resolution electron backscatter diffraction" <https://arxiv.org/abs/2303.08311> and Materials Characterization (2023) <https://doi.org/10.1016/j.matchar.2023.112988> 
 
-107\. Baptiste Gault, Heena Khanchandani, T.S. Prithiv, Stoichko Antonov, T. Ben Britton "Transmission Kikuchi diffraction mapping induces structural damage in atom probe specimens" <https://arxiv.org/abs/2212.06362> and Microscopy and Microanalysis (2023) <https://doi.org/10.1093/micmic/ozad029> 
+108\. Baptiste Gault, Heena Khanchandani, T.S. Prithiv, Stoichko Antonov, T. Ben Britton "Transmission Kikuchi diffraction mapping induces structural damage in atom probe specimens" <https://arxiv.org/abs/2212.06362> and Microscopy and Microanalysis (2023) <https://doi.org/10.1093/micmic/ozad029> 
 
 ## 2022
 
