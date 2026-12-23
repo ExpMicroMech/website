@@ -1,0 +1,339 @@
+# Links shown on /resources/. Each section holds cards, and each card holds links.
+- id: edi
+  title: Equity, diversity and inclusion
+  intro: Science is better when everyone can take part.
+  cards:
+  - title: Understand the gaps
+    links:
+    - title: The Matilda Effect in science
+      url: http://journals.sagepub.com/doi/abs/10.1177/0306312711435830
+      note: Awards and prizes in the US, 1990s and 2000s
+    - title: Where are the women?
+      url: https://doi.org/10.1016/j.pmrj.2017.06.001
+      note: Recognition awards from medical specialty societies
+    - title: Stop asking “what about the men?”
+      url: https://victimfocus.wordpress.com/2018/01/03/stop-asking-me-what-about-men/
+      note: Why wider representation does not devalue anyone
+  - title: Voices and communities
+    links:
+    - title: Diversity in science and engineering
+      url: https://medium.com/@BMatB/diversity-in-science-and-engineering-ea9823ce3076
+      note: Ben’s blog post
+    - title: “No Sexuality Please, We’re Scientists”
+      url: https://www.youtube.com/watch?v=NEqfP1diyes&feature=youtu.be
+      note: Ben’s talk at Imperial College London, 2019
+    - title: 500 Queer Scientists
+      url: https://500queerscientists.com/
+    - title: Pride in STEM
+      url: https://prideinstem.org/
+  - title: Put it into practice
+    links:
+    - title: Our code of conduct
+      url: /people/code-of-conduct/
+    - title: UBC Equity and Inclusion Office
+      url: https://equity.ubc.ca/
+    - title: DORA
+      url: https://sfdora.org/
+      note: Fairer ways to assess research
+- id: life
+  title: Life in research
+  intro: Choosing a path, finding support and funding your ideas.
+  cards:
+  - title: Starting out
+    links:
+    - title: On picking a graduate supervisor
+      url: http://www.cell.com/neuron/abstract/S0896-6273%2813%2900907-0
+    - title: The importance of stupidity in research
+      url: http://jcs.biologists.org/content/121/11/1771.short
+      note: Why not knowing is part of the job
+    - title: Surviving and thriving in academia
+      url: http://www.raulpacheco.org/resources/surviving-and-thriving-in-academia/
+  - title: Grants
+    links:
+    - title: Adventures with grant proposals
+      url: https://medium.com/@BMatB/adventures-with-grant-proposals-7bd72c6bd4f7
+      note: Ben on the art of writing them
+    - title: A view from the other side
+      url: https://medium.com/@BMatB/grant-writing-tips-a-view-from-the-other-side-545018a6746a
+      note: Ben on reviewing them
+  - title: The publishing business
+    links:
+    - title: Publication charges and subscriptions
+      url: https://www.jisc.ac.uk/reports/apcs-and-subscriptions
+    - title: 101 Innovations in Scholarly Communication
+      url: https://101innovations.wordpress.com/
+    - title: Eigenfactor
+      url: http://www.eigenfactor.org/index.php
+      note: Publication metrics, their value and cost
+- id: writing
+  title: Writing papers and theses
+  intro: From a blank page to a published paper.
+  cards:
+  - title: Find your voice
+    links:
+    - title: Finding your academic voice
+      url: https://medium.com/@BMatB/thesis-writing-finding-your-voice-c36448449acd
+      note: Ben on thesis writing
+    - title: The science of scientific writing
+      url: https://www.americanscientist.org/issues/pub/the-science-of-scientific-writing/1
+      note: Gopen and Swan
+    - title: In praise of technique
+      url: https://www.youtube.com/watch?v=1pzjxYCwb08
+      note: Judy Swan at TEDxCMU
+    - title: The art of writing science
+      url: http://onlinelibrary.wiley.com/doi/10.1002/pro.514/full
+    - title: Academic Phrasebank
+      url: http://www.phrasebank.manchester.ac.uk/
+  - title: Draft and polish
+    links:
+    - title: Our manuscript checklist
+      url: https://docs.google.com/spreadsheets/d/1GWiVbvgGDJftvtBrnWIHT5TxoV-grIKbUBblAv_Sja4/edit?usp=sharing
+    - title: Five common writing mistakes
+      url: https://contemplativemammoth.com/2018/08/21/five-common-writing-mistakes-new-scientists-make/
+    - title: 30 tips on academic writing
+      url: http://blogs.lse.ac.uk/impactofsocialsciences/2012/11/28/lupton-30-tips-writing/
+    - title: Catch passive voice and weasel words
+      url: http://matt.might.net/articles/shell-scripts-for-passive-voice-weasel-words-duplicates/
+    - title: Edit checks before you publish
+      url: https://writingcooperative.com/10-unusual-but-critical-edit-checks-before-you-hit-publish-3de11cf2972b
+    - title: Surviving the writing grind
+      url: http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/
+    - title: Word or LaTeX?
+      url: https://mappingignorance.org/2015/04/06/word-or-latex-typesetting-which-one-is-more-productive-finally-scientifically-assessed/
+    - title: How to write a manuscript (archived)
+      url: http://web.archive.org/web/20220120100454/http://wegener.uni-graz.at/downloads/manman.pdf
+  - title: Submit and review
+    links:
+    - title: Publication tips from the Guardian
+      url: http://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors
+    - title: Cover letter tips
+      url: https://stuartcantrill.com/2013/11/02/10-quick-cover-letter-tips-for-submitting-scientific-papers/
+    - title: Accelerating manuscript publication
+      url: http://www.aje.com/en/author-resources/articles/12-tips-accelerating-manuscript-publication
+    - title: A publication strategy
+      url: http://www.smartsciencecareer.com/best-publication-strategy-in-science/
+    - title: 'Peer review: the nuts and bolts'
+      url: http://www.senseaboutscience.org/resources.php/99/peer-review-the-nuts-and-bolts
+    - title: 'Peer review: closer inspection'
+      url: https://doi.org/10.1038/nj7602-279a
+    - title: IOP Publishing author support
+      url: https://publishingsupport.iopscience.iop.org/
+    - title: Elsevier Researcher Academy
+      url: https://researcheracademy.elsevier.com/
+    - title: Wellcome science writing series (archived)
+      url: http://web.archive.org/web/20161119164802/https://blog.wellcome.ac.uk/science-writing-tips/
+- id: figures
+  title: Figures, colour and presentations
+  intro: Show your results clearly and honestly.
+  cards:
+  - title: Colour that tells the truth
+    links:
+    - title: The misuse of colour in science communication
+      url: https://www.nature.com/articles/s41467-020-19160-7
+    - title: Scientific colour maps
+      url: https://www.fabiocrameri.ch/colourmaps/
+      note: Perceptually uniform and colour-vision friendly
+    - title: ColorBrewer
+      url: http://colorbrewer2.org/
+      note: Choose colours for figures
+    - title: Colour blindness simulator
+      url: https://www.color-blindness.com/coblis-color-blindness-simulator/
+    - title: Why rainbow colour scales mislead
+      url: http://www.climate-lab-book.ac.uk/2016/why-rainbow-colour-scales-can-be-misleading/
+    - title: No more rainbows
+      url: https://agilescientific.com/blog/2017/12/14/no-more-rainbows
+  - title: Better graphs and tables
+    links:
+    - title: Ten simple rules for better figures
+      url: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833
+    - title: Graphical excellence
+      url: https://www3.nd.edu/~pkamat/pdf/graphs.pdf
+      note: For presentations and papers
+    - title: Tables and figures in research papers
+      url: http://www.editage.com/insights/tips-on-effective-use-of-tables-and-figures-in-research-papers
+    - title: The Visual Display of Quantitative Information
+      url: http://www.amazon.co.uk/The-Visual-Display-Quantitative-Information/dp/0961392142
+      note: Tufte’s book
+    - title: Visual algorithms
+      url: http://bost.ocks.org/mike/
+      note: Mike Bostock
+    - title: MATLAB plot gallery
+      url: https://uk.mathworks.com/products/matlab/plot-gallery.html?s_eid=PSM_ma&hootPostID=2ad821154d4e41d85f49f96ec1a51cee
+  - title: Talks and posters
+    links:
+    - title: Ten simple rules for short presentations
+      url: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005373
+    - title: Effective poster design
+      url: http://mkweb.bcgsc.ca/poster.design/
+- id: data
+  title: Data management and open science
+  intro: Plan for your data, then share it so others can build on it.
+  cards:
+  - title: Plan
+    links:
+    - title: FAIR principles
+      url: https://www.go-fair.org/fair-principles/
+      note: Findable, accessible, interoperable, reusable
+    - title: DMP Assistant
+      url: https://dmp-pgd.ca/
+      note: Canadian data management planning tool
+    - title: NSF data management guidance
+      url: https://nsf.gov/eng/general/ENG_DMP_Policy.pdf
+  - title: Share
+    links:
+    - title: Zenodo
+      url: http://zenodo.org/
+      note: CERN-operated repository that issues DOIs
+    - title: Federated Research Data Repository
+      url: https://www.frdr-dfdr.ca/
+      note: Canadian data repository
+    - title: Our published datasets
+      url: /publications/#data
+  - title: Recover data from figures
+    links:
+    - title: WebPlotDigitizer
+      url: https://automeris.io/
+    - title: DataThief
+      url: http://www.datathief.org/
+- id: code
+  title: Software development
+  intro: Write analysis code that others (and future you) can trust.
+  cards:
+  - title: Learn Git
+    links:
+    - title: GitHub Education
+      url: https://education.github.com/
+    - title: Pro Git book
+      url: https://git-scm.com/book/en/v2
+  - title: Good research software
+    links:
+    - title: Software Carpentry lessons
+      url: https://software-carpentry.org/lessons/
+    - title: The Turing Way
+      url: https://book.the-turing-way.org/
+      note: Reproducible, collaborative research
+    - title: Undocumented MATLAB
+      url: http://undocumentedmatlab.com/
+  - title: Open tools for microscopy
+    links:
+    - title: AstroEBSD
+      url: https://github.com/ExpMicroMech/AstroEBSD
+    - title: MTEX
+      url: https://mtex-toolbox.github.io/
+      note: Texture and EBSD analysis in MATLAB
+    - title: kikuchipy
+      url: https://kikuchipy.org/
+      note: EBSD pattern analysis in Python
+    - title: ExpMicroMech on GitHub
+      url: https://github.com/ExpMicroMech
+- id: microscopy
+  title: Microscopy and EBSD
+  intro: Lectures, notes and practice.
+  cards:
+  - title: Start here
+    links:
+    - title: Our online lectures
+      url: /teaching/#online-lectures
+      note: SEM, FIB, EDS and EBSD
+    - title: MyScope virtual microscope
+      url: https://myscope.training/
+    - title: EBSD on Wikipedia
+      url: https://en.wikipedia.org/wiki/Electron_backscatter_diffraction
+  - title: EBSD notes and reviews
+    links:
+    - title: Introduction to EBSD lecture notes
+      url: https://www.academia.edu/2532868/Introduction_to_EBSD
+      note: Ben Britton, Imperial College London
+    - title: Strains, planes and EBSD
+      url: http://www.sciencedirect.com/science/article/pii/S1369702112701633
+      note: Review by Wilkinson and Britton
+    - title: Tony Rollett’s texture and microstructure notes (archived)
+      url: http://web.archive.org/web/20181221141707/http://pajarito.materials.cmu.edu:80/rollett/27750/27750.html
+    - title: Oxford Instruments EBSD site
+      url: http://www.ebsd.com/
+    - title: Bruker webinars
+      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem.html
+    - title: 'Bruker: combined EBSD and EDS'
+      url: https://www.bruker.com/service/education-training/webinars/x-ray-microanalysis-and-ebsd/combined-ebsd-and-eds-analysis-on-sem.html
+    - title: 'Bruker: transmission Kikuchi diffraction'
+      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem/transmission-kikuchi-diffraction-in-the-sem.html
+    - title: 'Bruker: pattern simulations'
+      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem/advances-in-ebsd-analysis-using-novel-dynamical-pattern-simulation-software.html
+  - title: Crystallography and diffraction
+    links:
+    - title: IUCr teaching resources
+      url: http://www.iucr.org/education/teaching-resources
+    - title: Symmetry in crystals (PDF)
+      url: http://www.crystallography.fr/mathcryst/pdf/Gargnano/Mueller_Gargnano.pdf
+    - title: Visualizing quaternions
+      url: https://eater.net/quaternions
+    - title: Cool “mistakes” with dynamical diffraction
+      url: https://www.flickr.com/photos/aiaimo/sets/72157641183190355/with/14126572516/
+    - title: CrossCourt
+      url: http://www.vantagesoftwareinc.com/wp/products/blg-crosscourt/
+      note: Commercial HR-EBSD software
+- id: mechanics
+  title: Mechanics and materials
+  intro: How materials deform, break and are made.
+  cards:
+  - title: Mechanics of materials
+    links:
+    - title: Continuum mechanics
+      url: http://www.continuummechanics.org/
+    - title: The deformation gradient
+      url: http://www.continuummechanics.org/cm/deformationstrainintro.html
+    - title: Fracture mechanics
+      url: http://fracturemechanics.org/
+    - title: Dislocation images and videos
+      url: http://pwp.gatech.edu/kacherlab/tools-for-teaching/
+      note: From the Kacher lab
+  - title: Metallurgy
+    links:
+    - title: Phase diagrams (FactSage)
+      url: http://www.crct.polymtl.ca/fact/pdweb.php
+    - title: NIMS materials databases
+      url: https://mits.nims.go.jp/en/
+    - title: Metallics CDT videos
+      url: https://www.youtube.com/channel/UCEogSBRRgWgYSK3DMDfBAng
+    - title: “Useless” information about materials (archived)
+      url: http://web.archive.org/web/20170109181018/http://www.dierk-raabe.com:80/useless-information-about-materials/
+  - title: Engineering in action
+    links:
+    - title: How does a jet engine work?
+      url: http://www.eng-atoms.msm.cam.ac.uk/why/JetEng
+      note: As described by materials scientists
+    - title: What is an alloy?
+      url: https://www.youtube.com/watch?v=9LHDSB1n11k
+      note: Video
+- id: energy
+  title: Future energy and nuclear power
+  intro: Materials set the limits on tomorrow’s energy systems.
+  cards:
+  - title: The energy picture
+    links:
+    - title: 'Our World in Data: energy'
+      url: https://ourworldindata.org/energy
+    - title: Sustainable Energy – Without the Hot Air
+      url: https://www.withouthotair.com/
+      note: David MacKay’s free book
+    - title: Net Zero by 2050
+      url: https://www.iea.org/reports/net-zero-by-2050
+      note: International Energy Agency
+    - title: US DOE energy technology assessment
+      url: http://energy.gov/sites/prod/files/2015/09/f26/QTR2015-10-Integrated-Analysis.pdf
+    - title: Electricity numeracy primer (archived)
+      url: http://web.archive.org/web/20170125041502/https://actinideage.com/electrical-energy-literacy-numeracy-primer/
+  - title: Nuclear power today
+    links:
+    - title: World Nuclear Association library
+      url: https://world-nuclear.org/information-library
+    - title: IAEA reactor database (PRIS)
+      url: https://pris.iaea.org/
+    - title: IAEA nuclear glossary
+      url: https://www.iaea.org/PRIS/Glossary.aspx
+    - title: Canadian Nuclear Safety Commission
+      url: https://www.cnsc-ccsn.gc.ca/eng/
+  - title: Looking ahead
+    links:
+    - title: ITER fusion project
+      url: https://www.iter.org/
