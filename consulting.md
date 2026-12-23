@@ -11,4 +11,4 @@ Short term and commercially sensitive projects are run through [Imperial Consult
 
 Longer term collaborative work, suitable for the open literature, can be performed through support of active projects. This is often through financial support of graduate studentships within the group.
 
-Please discuss your needs with [Dr Ben Britton](mailto:b.britton@imperial.ac.uk).
+Please discuss your needs with {% include email.html who="imperial" label="Dr Ben Britton" %}.

@@ -42,7 +42,8 @@
       <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
       {{ content }}
     </main>
-    <footer>&copy; Dr Ben Britton {{ site.time | date: "%Y" }}. For further information please <a href="mailto:ben.britton@ubc.ca">contact us</a>.</footer>
+    <footer>&copy; Dr Ben Britton {{ site.time | date: "%Y" }}. For further information please {% include email.html who="ubc" label="contact us" %}.<noscript> Contact details are on Ben’s <a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a>.</noscript></footer>
   </div>
+  <script src="{{ '/assets/js/contact.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
