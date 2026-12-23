@@ -309,3 +309,4 @@
 - Canadian English spelling across the site (official titles and names unchanged).
 - Publications index limited to eight categories; added the Characterization@UBC facilities report.
 - Moved Mitra Ashrafi Golshan from alumni to the current team.
+- Rewrote the home page "What we do" section around three themes.

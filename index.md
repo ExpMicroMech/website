@@ -38,11 +38,13 @@ class: home
 
 ## What we do
 
-<p>Materials in aircraft engines, vehicles, pipelines and nuclear reactors have to survive demanding conditions. We combine experiments with high-fidelity models to find out how deformation and damage start, so that alloys can be better designed, manufactured and looked after. Our work spans aluminum, titanium and zirconium alloys, steels, nickel superalloys, solders, ceramics and functional materials.</p>
+<p>One question links our work: how does the internal structure of a material control the way it behaves? We develop new characterization techniques, combine experiments with high-fidelity models, and apply them across three connected themes.</p>
 
-<p>We also explore materials from the geological and earth sciences, supporting critical mineral discovery and helping to understand the rheology of planet Earth.</p>
-
-<p>We develop new techniques and apply them to materials such as functional materials for advancing computing and energy applications, including quantum materials.</p>
+<ul>
+<li><strong>Engineering alloys in demanding service:</strong> aircraft engines, vehicles, pipelines and nuclear reactors rely on materials that survive harsh conditions. We find out how deformation and damage start in aluminum, titanium and zirconium alloys, steels, nickel superalloys, solders and ceramics, so that they can be better designed, manufactured and looked after.</li>
+<li><strong>Earth and planetary materials:</strong> we bring the same tools to geological samples, supporting critical mineral discovery and helping to understand the rheology of planet Earth.</li>
+<li><strong>Functional and quantum materials:</strong> we explore the structure of materials, including quantum materials, that could advance computing and energy technologies.</li>
+</ul>
 
 <div class="cards">
 <article>
