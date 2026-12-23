@@ -323,3 +323,5 @@
 - Linked the UBC description of the Theodore E. Arnold Fellowship (award no. 4871).
 
 - News moved to "News and media": /news/ (preamble and three latest Bluesky posts), /news/all/ (ten posts and past news). Past news rewritten in a consistent voice; old archive address redirects.
+
+- People page: added a celebratory introduction, award highlights with a link to the awards page, and a note on the people and partners we work with.
