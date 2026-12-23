@@ -14,8 +14,8 @@ related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 <ul class="jump">
 <li><a href="#principal-investigator">Principal Investigator</a></li>
 {% for group in site.data.team %}<li><a href="#{{ group.id }}">{{ group.title }} ({{ group.people | size }})</a></li>
-{% if group.id == "masters" %}<li><a href="#principal-in-fetch-igator">Principal In-fetch-igator</a></li>
-{% endif %}{% endfor %}</ul>
+{% endfor %}<li><a href="#principal-in-fetch-igator">Principal In-fetch-igator</a></li>
+</ul>
 
 ## Principal Investigator
 
@@ -48,10 +48,8 @@ related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 {% if p.scholar or p.orcid or p.linkedin %}<p class="links">{% if p.scholar %}<a href="{{ p.scholar }}" aria-label="{{ p.name }} on Google Scholar">Google Scholar</a> {% endif %}{% if p.orcid %}<a href="https://orcid.org/{{ p.orcid }}" aria-label="{{ p.name }} on ORCID">ORCID</a> {% endif %}{% if p.linkedin %}<a href="{{ p.linkedin }}" aria-label="{{ p.name }} on LinkedIn">LinkedIn</a>{% endif %}</p>{% endif %}
 </article>
 {% endfor %}</div>
-{% if group.id == "masters" %}
-{% include waffles.html %}
-{% endif %}
 {% endfor %}
+{% include waffles.html %}
 ## Celebrating our people
 
 Team members bring expertise that ranges from 3D and 4D electron microscopy to micromechanical testing and data analysis, and it is a pleasure to see that work recognized. Recent highlights include:
