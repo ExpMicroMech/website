@@ -67,6 +67,10 @@ Shiqing is exploring the effect of microstructure on fracture in extruded Al all
 
 Sanjith is exploring the effect of processing conditions on the fracture of high strength wrought aluminium alloys, as part of the NSERC-Alliance Ford funded project. Sanjith is co-supervised by Dr Warren Poole, and is supported by an NSERC Alliance-Ford Motors project.
 
+### Yasmeena Akhter (Masters in Mechatronics Engineering, University of Debrecen, Hungary) University of British Columbia
+
+Yasmeena is working to develop and understand materials in 3D, including improving the reliability and throughput of the 3D-MARVIN system. She will develop new approaches to incorporate reflection Kikuchi diffraction (RKD) and other electron backscatter diffraction (EBSD) methods.
+
 ## Masters Researchers:
 
 ### Callum Abraham
