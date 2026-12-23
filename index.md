@@ -26,6 +26,16 @@ class: home
 <li><strong>UBC + Imperial</strong> <span>research links across Canada and the UK</span></li>
 </ul>
 
+## Latest news
+
+<div id="top-news" class="top-news">
+<p>Recent papers, awards and group activities are on our news page.</p>
+</div>
+
+<p><a class="button" href="{{ '/news/' | relative_url }}">All news</a></p>
+
+<script src="{{ '/assets/js/news.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+
 ## What we do
 
 <p>Materials in aircraft engines, vehicles, pipelines and nuclear reactors have to survive demanding conditions. We combine experiments with high-fidelity models to find out how deformation and damage start, so that alloys can be better designed, manufactured and looked after. Our work spans aluminium, titanium and zirconium alloys, steels, nickel superalloys, solders, ceramics and functional materials.</p>
@@ -127,20 +137,3 @@ class: home
 <li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/consulting/' | relative_url }}">consulting and longer-term projects</a>.</li>
 <li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
 </ul>
-
-## Latest news
-
-<p>Follow us on <a href="https://bsky.app/profile/expmicromech.com">Bluesky</a>, find @bmatb on <a rel="me" href="https://mastodon.social/@bmatb">Mastodon</a>, read the <a href="{{ '/blog/' | relative_url }}">blog</a> or browse the <a href="{{ '/news-archive/' | relative_url }}">news archive</a>.</p>
-
-<script src="https://cdn.jsdelivr.net/npm/bsky-embed@0.0.5/dist/bsky-embed.es.js" async></script>
-<div class="feed"><bsky-embed username="expmicromech.com" limit="3"></bsky-embed></div>
-<script>
-// Stop long post text from widening the Bluesky widget beyond the page.
-customElements.whenDefined('bsky-embed').then(function () {
-  var root = document.querySelector('bsky-embed').shadowRoot;
-  if (!root) return;
-  var style = document.createElement('style');
-  style.textContent = ':host{display:block} div,p,a{min-width:0;max-width:100%} p,a,span{overflow-wrap:anywhere} img{max-width:100%}';
-  root.appendChild(style);
-});
-</script>
