@@ -335,3 +335,5 @@
 - Public engagement page: added profiles and 2016–2026 interviews, talks, podcasts and coverage of Professor Ben Britton (UBC / Imperial).
 
 - All contact buttons now use Ben’s UBC email address; the Imperial address was removed. Addresses are still only revealed on click.
+
+- Removed the archived Opportunities page (/opportunities/). Current positions remain at /people/opportunities/.
