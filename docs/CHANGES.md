@@ -325,3 +325,5 @@
 - News moved to "News and media": /news/ (preamble and three latest Bluesky posts), /news/all/ (ten posts and past news). Past news rewritten in a consistent voice; old archive address redirects.
 
 - People page: added a celebratory introduction, award highlights with a link to the awards page, and a note on the people and partners we work with.
+
+- Added the supplied 4D-STEM diffraction pattern (converted to JPG) to a new 4D-STEM entry on the techniques page and to the home page 4D-STEM card.

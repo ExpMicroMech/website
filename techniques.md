@@ -6,9 +6,16 @@ permalink: /techniques/
 Our group use a wide range of experimental techniques, and a few that we have been developing within the team are listed here.
 
 ## Developing research techniques
-![Nickel EBSD pattern]({{ "/assets/images/techniques/ni-ebsd-pattern.png" | relative_url }}){: .float}
+### Four-dimensional scanning transmission electron microscopy (4D-STEM)
+{: #4d-stem}
+
+![4D-STEM spot diffraction pattern]({{ "/assets/images/techniques/4d-stem.jpg" | relative_url }}){: .float}
+
+4D-STEM records a diffraction pattern at each point as the electron beam scans across a sample. We are developing 4D-STEM in the SEM, using a Timepix detector on our MIRA, and we use the TESCAN TENSOR, a dedicated 100 kV STEM, to explore materials at the atomic scale.
 
 ### [High angular resolution electron backscatter diffraction (HR-EBSD)]({{ "/techniques/hr-ebsd/" | relative_url }})
+
+![Nickel EBSD pattern]({{ "/assets/images/techniques/ni-ebsd-pattern.png" | relative_url }}){: .float}
 
 Conventional EBSD compares diffraction patterns with a look up table (LUT), through some clever analysis routines, to extract crystal orientation with very good precision (0.5 degrees). This is routinely used worldwide to extract maps of crystal orientation, grain morphology and texture in a wide range of material systems.
 
@@ -23,9 +30,9 @@ Slides from the MTEX 2018 workshop [available here](https://www-user.tu-chemnitz
 Notes from RMS EBSD 2016 workshop are now [available](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=drive_link&resourcekey=0-gOPTo66Nd2Zl586V4qr5UA). 
 
 If you are interested in EBSD & orientations - check out our open access [EBSD tutorial paper](http://dx.doi.org/10.1016/j.matchar.2016.04.008) & associated [MATLAB + Python codes](https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc)
-![Strain map showing slip bands in nickel]({{ "/assets/images/techniques/dic-slip-bands.jpg" | relative_url }}){: .float}
-
 ### High spatial resolution digital image correlation (HR-DIC)
+
+![Strain map showing slip bands in nickel]({{ "/assets/images/techniques/dic-slip-bands.jpg" | relative_url }}){: .float}
 
 Digital image correlation involves comparison of a series of video images from deforming samples. These images are compared using sophisticated software algorithms to extract the total (surface) deformation gradient tensor.
 
@@ -36,9 +43,9 @@ We have an in-house set of software codes developed by our team within MATLAB. T
 Image of slip bands in Ni - from Jiang, J., Zhang, T., Dunne, F.P.E., and Britton T.B. Deformation compatibility in a single crystalline Ni superalloy Proceedings of the Royal Society A (2016)
 
 <http://dx.doi.org/10.1098/rspa.2015.0690>
-![Indenter above an array of micropillars]({{ "/assets/images/techniques/pillars-indenter.png" | relative_url }}){: .float}
-
 ### In situ micromechanical testing
+
+![Indenter above an array of micropillars]({{ "/assets/images/techniques/pillars-indenter.png" | relative_url }}){: .float}
 
 We have been utilizing an Alemnis micro- / nano- indenter housed within a very high performance scanning electron microscope (Zeiss Auriga-40) to enable localized testing of material performance combined with real-time observation of the deformation mechanisms. 
 
