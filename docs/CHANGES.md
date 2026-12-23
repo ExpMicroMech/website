@@ -315,3 +315,4 @@
 - Added an introduction to the Publications page.
 - Added the 2026 Microscopy and Microanalysis abstract to Conference Publications.
 - Added Ben Britton’s Oxford MEng to the People page.
+- Added degree details for Haroon Qaiser and Graeme Francolini on the People page.
