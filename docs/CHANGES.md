@@ -20,7 +20,7 @@
 - The news archive is grouped by year.
 - Tutorial thumbnails link to current Drive notes, as some old Google Sites attachments no longer preview.
 - The dead www2.expmicromech.com link now points to the HR-EBSD page.
-- The Medium embed on the Blog page is replaced by a quote and link.
+- The Medium embed on the Blog page is replaced by a list of posts from the Medium RSS feed.
 - YouTube videos use the youtube-nocookie domain.
 - The footer "contact us" link now emails ben.britton@ubc.ca.
 

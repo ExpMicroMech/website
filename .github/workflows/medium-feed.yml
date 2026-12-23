@@ -1,0 +1,40 @@
+name: Update blog from Medium
+
+on:
+  schedule:
+    - cron: "17 14 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_medium.py
+      - .github/workflows/medium-feed.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: medium-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_medium.py
+      - name: Commit new posts and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/medium.json; then
+            echo "No new posts"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Medium posts" _data/medium.json
+          git push
+          # Commits made by this workflow do not rebuild Pages on their own.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
