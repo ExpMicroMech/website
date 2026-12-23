@@ -5,7 +5,7 @@ permalink: /media/
 
 The group is passionate about sharing science. Here are interviews, talks, comment and coverage involving Professor Ben Britton (UBC Materials Engineering and Imperial College London) and members of the group.
 
-If you are keen to work with any of the team on public engagement, media, or advocacy please {% include email.html who="imperial" label="get in touch" %}.
+If you are keen to work with any of the team on public engagement, media, or advocacy please {% include email.html who="ubc" label="get in touch" %}.
 
 ## Profiles and features
 
