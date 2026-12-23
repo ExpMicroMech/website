@@ -1,0 +1,42 @@
+name: Add Bluesky posts to Past news
+
+on:
+  schedule:
+    - cron: "47 14 * * 1" # weekly, Mondays
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_past_news.py
+      - .github/workflows/past-news.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: past-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 scripts/update_past_news.py
+      - name: Commit new entries and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- news-all.md _data/past_news_state.json; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add new Bluesky posts to Past news" news-all.md _data/past_news_state.json
+          git pull --rebase
+          git push
+          # Commits made by this workflow do not rebuild Pages on their own.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

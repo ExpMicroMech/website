@@ -44,3 +44,7 @@ See [docs/CHANGES.md](docs/CHANGES.md) for the corrections made and items still 
 ## Lecture view counts
 
 The totals on the Teaching page come from `_data/youtube.json`. They are a December 2026 snapshot; edit that file to refresh them.
+
+## Past news from Bluesky
+
+A GitHub Action (`.github/workflows/past-news.yml`) runs every Monday. It adds new posts from @expmicromech.com (no replies or reposts) to Past news in `news-all.md`, as dated, text-only lines with a "Read more" link. You can edit or delete those lines; they are not added again. `_data/past_news_state.json` records the latest post already handled. To run it straight away, open Actions > "Add Bluesky posts to Past news" > Run workflow.
