@@ -9,6 +9,7 @@
     - { title: Techniques, url: /techniques/ }
     - { title: HR-EBSD, url: /techniques/hr-ebsd/ }
     - { title: 3D Data, url: /techniques/3d-data/ }
+    - { title: Gallery, url: /gallery/ }
     - { title: Equipment, url: /equipment/ }
     - { title: Software, url: /software-tools/ }
     - { title: Collaborations, url: /collaborations/ }
@@ -27,11 +28,11 @@
     - { title: Blog, url: /blog/ }
     - { title: News Archive, url: /news-archive/ }
     - { title: Public Engagement & Media, url: /media/ }
-    - { title: Gallery, url: /gallery/ }
 - title: Teaching
   url: /teaching/
   children:
-    - { title: Teaching, url: /teaching/ }
+    - { title: Courses & Supervision, url: /teaching/ }
+    - { title: Student Q&A, url: /teaching/questions/ }
     - { title: External Resources, url: /resources/ }
 - title: Join Us
   url: /people/opportunities/

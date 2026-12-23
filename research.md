@@ -48,5 +48,6 @@ permalink: /research/
 <article><h3><a href="{{ '/software-tools/' | relative_url }}">Software</a></h3><p>Analysis tools we use and develop.</p></article>
 <article><h3><a href="{{ '/collaborations/' | relative_url }}">Collaborations</a></h3><p>The people and organisations we work with.</p></article>
 <article><h3><a href="{{ '/consulting/' | relative_url }}">Consulting</a></h3><p>How industry can work with us.</p></article>
+<article><h3><a href="{{ '/gallery/' | relative_url }}">Gallery</a></h3><p>Images from our microscopes and simulations.</p></article>
 <article><h3><a href="{{ '/publications/' | relative_url }}">Publications</a></h3><p>Read the results of our work.</p></article>
 </div>

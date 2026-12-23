@@ -242,3 +242,10 @@
 - Split People into the current team (`people.md`) and alumni (`people/alumni.md`). Past undergraduates moved to alumni; Dr White, Dr Jun and Dr Jiang moved from "Academic Visitors" to their correct groups.
 - Added jump links to long pages (add `* TOC` / `{:toc}` to a page to get them).
 - New publication years need a heading such as `## 2028 {#y2028}`.
+
+## Publications check, Gallery and Teaching (December 2026)
+
+- Checked publication entries against Crossref: added missing co-authors, fixed "Rounthwaite" and "Cheng Huang", used published titles where they differed, added journal names and DOIs, updated papers that had been "accepted for publication".
+- Removed the repeated article entry and the empty "In Press" heading.
+- Moved Gallery under Research.
+- Rebuilt Teaching from the CV (courses, supervision, online lectures, training). The Q&A moved to `teaching/questions.md`.
