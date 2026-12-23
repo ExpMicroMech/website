@@ -36,6 +36,7 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 ## Principal Investigator
 
 <article class="pi">
+{% include mugshot.html name="Dr Ben Britton" placeholder="man" %}
 <h3>Dr Ben Britton</h3>
 <p class="role">MEng, DPhil (Oxford), CSci, CEng, FIMMM</p>
 <p class="position">Professor and Associate Head (Graduates), UBC Materials Engineering<br><a href="https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs">Tier 1 Canada Research Chair</a><br>Visiting Reader in Metallurgy and Microscopy, Imperial College London</p>
@@ -55,11 +56,12 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 <h2 id="{{ group.id }}">{{ group.title }} ({{ group.people | size }})</h2>
 <div class="cards team-cards">
 {% for p in group.people %}<article>
+{% include mugshot.html name=p.name placeholder=p.placeholder %}
 <h3>{{ p.name }}</h3>
 {% if p.background %}<p class="role">{{ p.background }}</p>{% endif %}
 <p>{{ p.about }}</p>
 {% if p.support %}<p class="support">{{ p.support }}</p>{% endif %}
-{% if p.scholar or p.orcid %}<p class="links">{% if p.scholar %}<a href="{{ p.scholar }}" aria-label="{{ p.name }} on Google Scholar">Google Scholar</a> {% endif %}{% if p.orcid %}<a href="https://orcid.org/{{ p.orcid }}" aria-label="{{ p.name }} on ORCID">ORCID</a>{% endif %}</p>{% endif %}
+{% if p.scholar or p.orcid or p.linkedin %}<p class="links">{% if p.scholar %}<a href="{{ p.scholar }}" aria-label="{{ p.name }} on Google Scholar">Google Scholar</a> {% endif %}{% if p.orcid %}<a href="https://orcid.org/{{ p.orcid }}" aria-label="{{ p.name }} on ORCID">ORCID</a> {% endif %}{% if p.linkedin %}<a href="{{ p.linkedin }}" aria-label="{{ p.name }} on LinkedIn">LinkedIn</a>{% endif %}</p>{% endif %}
 </article>
 {% endfor %}</div>
 {% endfor %}
@@ -72,5 +74,7 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 ## Honourable Mentions
 
 ### Waffles
+
+<img class="waffles" src="{{ '/assets/images/people/mugshots/waffles.jpg' | relative_url }}" alt="Waffles the dog sitting on a colourful crocheted blanket with a toy" width="600" height="600" loading="lazy" decoding="async">
 
 Waffles (the 🐕) keeps us entertained, and will often be found joining group activities & around UBC.
