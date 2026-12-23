@@ -1,9 +1,17 @@
 ---
-title: "Research resources"
 permalink: /research/resources/
+title: "Microscopy equipment and research resources"
+heading: "Equipment and research resources"
+description: "SEM, plasma FIB-SEM, STEM, XRD and computing resources available to the group at UBC, with lecture series and notes on SEM, FIB, EBSD and EDS."
+related: ["/research/", "/collaborations/", "/teaching/"]
 ---
 
 Here is what we have to work with. If something here would help your research, please ask.
+
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
 
 ## Experimental capabilities
 
@@ -39,6 +47,8 @@ Sample preparation includes sectioning, mechanical and vibratory polishing, elec
 - [FIB lecture series](https://www.youtube.com/playlist?list=PLo_ZiAxtCLkq8aTrEu622S82UmWSDJpEX)
 - [EDS lecture](https://youtu.be/vBu9Xzc1TgE)
 - [4D-STEM in SEM webinar with TESCAN](https://www.tescan.com/events-and-webinars/4d-stem_ben_britton)
+
+For one-to-one training and courses for companies, see [electron microscopy training]({{ '/teaching/#electron-microscopy-training' | relative_url }}).
 
 ## Lecture notes and outlines
 
@@ -99,5 +109,3 @@ The lecture slides can be found [here as a PDF](https://drive.google.com/file/d/
 * SEM vs (S)TEM
 * Resolution limits
 * Tips & tricks
-
-[All research themes]({{ '/research/' | relative_url }})

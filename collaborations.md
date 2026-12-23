@@ -1,18 +1,64 @@
 ---
-title: "Working with us"
 permalink: /collaborations/
+title: "Collaborate with us"
+heading: "Working with us"
+description: "Work with our microscopy group at UBC: research collaboration, industry characterization, NSERC Alliance and Mitacs projects, training courses and consulting."
+related: ["/research/", "/research/resources/", "/teaching/"]
 ---
 
 Good materials research is a team sport. Here is how to work with us.
 
-- Researchers in related areas: share with us the question you are stuck on. We enjoy collaborations where a new measurement changes what is possible. Resources are always tricky, so we are especially open to collaborative opportunities that lead to new funding opportunities.
-- Prospective students and postdocs: if you like microscopes, code, materials, or ideally all three, have a look at our [opportunities]({{ '/people/opportunities/' | relative_url }}).
-- Industry and funders: we turn method development into answers about real materials, and we train people to do the same. Get in touch.
-- Reviewers: our [publications]({{ '/publications/' | relative_url }}) and [research resources]({{ '/research/resources/' | relative_url }}) show what we have done and what we can do.
+{::options toc_levels="2" /}
+
+* TOC
+{:toc}
+
+<div class="cards text work" markdown="1">
+<article markdown="1">
+
+### Researchers
+
+Share with us the question you are stuck on. We enjoy collaborations where a new measurement changes what is possible. Resources are always tricky, so we are especially open to collaborative opportunities that lead to new funding opportunities.
+
+[Our research]({{ '/research/' | relative_url }}){: .go}
+
+</article>
+<article markdown="1">
+
+### Students and postdocs
+
+If you like microscopes, code, materials, or ideally all three, have a look at our opportunities.
+
+[See opportunities]({{ '/people/opportunities/' | relative_url }}){: .go}
+
+</article>
+<article markdown="1">
+
+### Industry and funders
+
+We turn method development into answers about real materials, and we train people to do the same.
+
+[Funding a project together](#funding-a-project-together){: .go}
+
+</article>
+<article markdown="1">
+
+### Reviewers
+
+Our publications and resources show what we have done and what we can do.
+
+[Publications]({{ '/publications/' | relative_url }}) and [equipment]({{ '/research/resources/' | relative_url }}){: .go}
+
+</article>
+</div>
 
 ## Industry and longer-term projects
 
 Industry and commercial characterization work is available through the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/industry-commercial-access/). Longer-term collaborative work, suitable for the open literature, is often supported through graduate studentships in the group.
+
+## Training and courses
+
+We offer one-to-one training in the EM Lab and custom courses for companies, including a two-day EBSD course. See [electron microscopy training]({{ '/teaching/#electron-microscopy-training' | relative_url }}).
 
 ## Funding a project together
 

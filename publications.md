@@ -1,16 +1,18 @@
 ---
-title: "Publications"
 permalink: /publications/
 class: publications
+description: "Peer-reviewed papers, preprints, theses, data and software on EBSD, electron microscopy and micromechanics from Ben Britton and the group."
+related: ["/research/", "/research/modelling/", "/news/"]
+title: "Publications"
 ---
 
 <p class="lead">This page brings together our publications and a range of other outputs, including data, software, reports and theses. Science and engineering rely on communicating our ideas, so that others can test them, use them and build on them.</p>
 
 We share what we can for that reason. We also hold private and commercially sensitive intellectual property and tools, which we cannot release into the public domain.
 
-Further links to publications can be found via: [google scholar](https://scholar.google.co.uk/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](http://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](http://orcid.org/0000-0001-5343-9365).
+Further links to publications can be found via: [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](https://orcid.org/0000-0001-5343-9365).
 
-The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](http://www.arxiv.org) links below often provide free (author's versions) of each manuscript.
+The [Spiral](https://spiral.imperial.ac.uk/) and [ArXiv](https://arxiv.org) links below often provide free (author's versions) of each manuscript.
 
 <p>Names of group trainees are shown in <strong>bold</strong>.</p>
 

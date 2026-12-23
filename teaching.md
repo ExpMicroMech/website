@@ -1,6 +1,9 @@
 ---
-title: "Teaching"
 permalink: /teaching/
+title: "Teaching and microscopy training"
+heading: "Teaching and training"
+description: "One-to-one electron microscopy training at the UBC EM Lab, custom EBSD courses for companies, university courses and free online lectures on SEM, FIB, EBSD and EDS."
+related: ["/teaching/questions/", "/research/resources/", "/collaborations/"]
 ---
 
 <p class="lead">Teaching spans advanced manufacturing, clean energy and sustainability, and materials characterization, combining hands-on learning with real-world case studies.</p>
@@ -9,6 +12,22 @@ permalink: /teaching/
 
 * TOC
 {:toc}
+
+## Electron microscopy training
+
+### One-to-one training in the EM Lab
+
+We provide one-to-one teaching for the [UBC Electron Microscopy (EM) Laboratory](https://emlab.mtrl.ubc.ca/), combining our Canvas course with in-person, hands-on teaching. Many members of the team deliver it, including Dr Ben Britton, Dr Ruth Birch, Dr Simon Tsianikas, Dr Allison Mis, Haroon Qaiser and Graeme Francolini.
+
+To take this training, send an access request to the EM Lab. Start at the [EM Lab website](https://emlab.mtrl.ubc.ca/), or see [who to contact](https://emlab.mtrl.ubc.ca/contact-us/).
+
+### Custom courses for companies
+
+We also deliver custom courses for corporate clients, with hands-on sessions where appropriate. For example, we have a two-day [EBSD]({{ '/research/ebsd/' | relative_url }}) course that we can customize to help people understand the technique, how to prepare samples, how to conduct experiments and how to analyze data.
+
+Get in touch to find out what a course would look like for your team, and what it would cost to develop and deliver.
+
+{% include email.html who="ubc" label="Ask about a course for your team" %}
 
 ## Current Teaching
 
@@ -89,4 +108,4 @@ Our free online lectures explain how modern electron microscopes work and how to
 
 All series are on [Ben’s YouTube playlists](https://www.youtube.com/@benbritton1389/playlists).
 
-Lecture notes are on the [techniques page]({{ "/research/resources/" | relative_url }}#learn-with-us), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
+Lecture notes are on the [equipment and resources page]({{ "/research/resources/" | relative_url }}#learn-with-us), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).

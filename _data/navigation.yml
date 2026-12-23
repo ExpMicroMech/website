@@ -12,9 +12,7 @@
     - { title: ECCI, url: /research/ecci/ }
     - { title: DIC, url: /research/dic/ }
     - { title: Modelling, url: /research/modelling/ }
-    - { title: Resources, url: /research/resources/ }
-    - { title: Gallery, url: /gallery/ }
-    - { title: Working with us, url: /collaborations/ }
+    - { title: Equipment, url: /research/resources/ }
 - title: Publications
   url: /publications/
 - title: People
@@ -39,5 +37,7 @@
     - { title: Courses, url: /teaching/ }
     - { title: Student Q&A, url: /teaching/questions/ }
     - { title: External Resources, url: /resources/ }
+- title: Collaborate
+  url: /collaborations/
 - title: Join Us
   url: /people/opportunities/

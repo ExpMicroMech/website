@@ -1,6 +1,8 @@
 ---
-title: "Research"
 permalink: /research/
+title: "Materials characterization research"
+heading: "Research"
+description: "Electron microscopy and micromechanics research at UBC and Imperial: EBSD, 3D FIB-SEM, 4D-STEM, ECCI, DIC and modelling for alloys, geological and functional materials."
 ---
 
 ## Seeing how materials really work
@@ -71,7 +73,16 @@ In thin oxide films, tiny domains and boundaries can decide what a material does
 ## How we look
 {: #how}
 
-Choose a technique to find out more.
+Choose a technique to find out more, or start from what you want to know.
+
+| If you want to know | Start with |
+|---|---|
+| Grain orientations, texture and phases | [EBSD]({{ '/research/ebsd/' | relative_url }}) |
+| Elastic strain and dislocation density | [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' | relative_url }}) |
+| The shape and connectivity of features in 3D | [3D microscopy]({{ '/research/3d-microscopy/' | relative_url }}) |
+| Nanoscale structure from diffraction | [4D-STEM]({{ '/research/4d-stem/' | relative_url }}) |
+| Individual defects and domains in bulk samples | [ECCI]({{ '/research/ecci/' | relative_url }}) |
+| Where strain localizes during deformation | [Digital image correlation]({{ '/research/dic/' | relative_url }}) |
 
 <div class="cards linked">
 <article>

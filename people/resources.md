@@ -2,6 +2,8 @@
 title: "Resources"
 heading: "Group Resources"
 permalink: /people/resources/
+description: "Downloadable research data storage and management guide and manuscript checklist."
+related: ["/people/code-of-conduct/", "/research/resources/"]
 ---
 
 <p class="lead">Working documents for members of the group. You are welcome to adapt them for your own research.</p>

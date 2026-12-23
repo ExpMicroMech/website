@@ -1,0 +1,44 @@
+<footer>
+  <nav class="sitemap" aria-label="Site map">
+    {% for item in site.data.navigation %}{% if item.children %}
+    <div>
+      <h2><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h2>
+      <ul>
+      {% for child in item.children %}<li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>
+      {% endfor %}{% if item.title == "Research" %}<li><a href="{{ '/gallery/' | relative_url }}">Gallery</a></li>{% endif %}
+      </ul>
+    </div>
+    {% endif %}{% endfor %}
+    <div>
+      <h2>Get involved</h2>
+      <ul>
+        <li><a href="{{ '/people/opportunities/' | relative_url }}">Join Us</a></li>
+        <li><a href="{{ '/collaborations/' | relative_url }}">Collaborate</a></li>
+        <li><a href="{{ '/teaching/' | relative_url }}#electron-microscopy-training">Microscopy training</a></li>
+        <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>UBC and Imperial</h2>
+      <ul>
+        <li><a href="https://mtrl.ubc.ca/">UBC Materials Engineering</a></li>
+        <li><a href="https://emlab.mtrl.ubc.ca/">UBC Electron Microscopy Lab</a></li>
+        <li><a href="https://characterization.ubc.ca/">Characterization@UBC</a></li>
+        <li><a href="https://www.imperial.ac.uk/materials/">Imperial Materials</a></li>
+        <li><a href="https://www.imperial.ac.uk/engineering-alloys/">Imperial Engineering Alloys</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Follow</h2>
+      <ul>
+        <li><a href="https://bsky.app/profile/expmicromech.com">Bluesky</a></li>
+        <li><a href="https://www.linkedin.com/in/prof-ben-britton/">LinkedIn</a></li>
+        <li><a href="https://github.com/ExpMicroMech">GitHub</a></li>
+        <li><a href="https://www.youtube.com/@benbritton1389/playlists">YouTube</a></li>
+        <li><a href="https://bmatb.medium.com/">Medium</a></li>
+      </ul>
+    </div>
+  </nav>
+  <p><a href="#content">Back to top</a></p>
+  <p>&copy; Dr Ben Britton {{ site.time | date: "%Y" }}. For further information please {% include email.html who="ubc" label="contact us" %}.<noscript> Contact details are on Ben’s <a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a>.</noscript></p>
+</footer>

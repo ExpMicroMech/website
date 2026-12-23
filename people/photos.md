@@ -1,6 +1,8 @@
 ---
 title: "Group Photos"
 permalink: /people/photos/
+description: "Group photos from Vancouver and London."
+related: ["/people/", "/people/alumni/"]
 ---
 
 <p class="lead">Moments from the group’s history, in Vancouver and London. Select a photo to see it full size.</p>

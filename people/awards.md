@@ -2,6 +2,8 @@
 title: "Awards"
 heading: "Group Members and Awards"
 permalink: /people/awards/
+description: "Awards, scholarships and fellowships received by current and former group members."
+related: ["/people/", "/news/", "/people/alumni/"]
 ---
 
 Awards, scholarships and fellowships received by current and former members of the group. See also the [current team]({{ "/people/" | relative_url }}) and [alumni]({{ "/people/alumni/" | relative_url }}).

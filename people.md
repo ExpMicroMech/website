@@ -3,6 +3,8 @@ title: "People"
 heading: "Our Team"
 permalink: /people/
 class: team
+description: "Meet Professor Ben Britton and the students and postdocs in our materials characterization group at UBC and Imperial College London."
+related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 ---
 
 <p class="lead">Our people are what make this group. We are curious, skilled materials scientists and engineers, led by Dr Ben Britton and based at UBC in Vancouver, who build new ways to see how materials deform and fail, and who help one another do excellent work.</p>
@@ -43,7 +45,7 @@ If you would like to join us, please see our [current opportunities]({{ "/people
 <dt>Research</dt>
 <dd class="links"><a href="https://scholar.google.com/citations?user=Py3Jx9sAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-5343-9365">ORCID</a></dd>
 <dt>Profiles</dt>
-<dd class="links"><a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC</a> <a href="https://www.imperial.ac.uk/people/b.britton">Imperial College London</a> <a href="https://bsky.app/profile/bmatb.expmicromech.com">Bluesky</a> <a href="https://www.linkedin.com/in/prof-ben-britton/">LinkedIn</a></dd>
+<dd class="links"><a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC</a> <a href="https://profiles.imperial.ac.uk/b.britton">Imperial College London</a> <a href="https://www.grad.ubc.ca/researcher/20362-britton">UBC Graduate School</a> <a href="https://emlab.mtrl.ubc.ca/contact-us/">EM Lab</a> <a href="https://bsky.app/profile/bmatb.expmicromech.com">Bluesky</a> <a href="https://www.linkedin.com/in/prof-ben-britton/">LinkedIn</a></dd>
 <dt>Email</dt>
 <dd>{% include email.html who="ubc" %}</dd>
 </dl>

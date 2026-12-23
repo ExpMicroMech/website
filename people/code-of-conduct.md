@@ -2,6 +2,7 @@
 title: "Code of Conduct"
 permalink: /people/code-of-conduct/
 class: coc
+description: "Our group code of conduct: values, expectations, wellbeing, safety, data, authorship and raising concerns."
 ---
 
 <p class="version">Version 2026.12.23 (23 December 2026) · <a href="#download">Download as PDF</a></p>
@@ -495,7 +496,7 @@ New members confirm that they have read this Code of Conduct by signing the PDF 
 
 ## Acknowledgements and licence {#acknowledgements-and-licence}
 
-This Code of Conduct borrows from and adapts several others: [BasinsIC](https://docs.google.com/document/d/10y7TP48ik1rcQBPA5Do8mZM7DJ5EbF0hyWP-csgb1QE/edit), [BahlaiLab](https://github.com/BahlaiLab/Policies/blob/master/Code_of_conduct.md), [WhitakerLab](https://github.com/WhitakerLab/Onboarding/blob/master/CODE_OF_CONDUCT.md) and [Hill Lab](https://hillenvmodelling.github.io/coc.html). Newer sections draw ideas from the UBC [Supervisory Framework](https://www.grad.ubc.ca/sites/default/files/doc/pane/Supervisory_Framework.pdf), the [SANAD Lab guidelines](https://sanadlab.org/guidelines/), the [Mason Lab handbook](https://mason-lab.org/labhandbook) and the [Lowe-Power Lab handbook](http://lowepowerlab.ucdavis.edu/lab_handbook/).
+This Code of Conduct borrows from and adapts several others: [BasinsIC](https://docs.google.com/document/d/10y7TP48ik1rcQBPA5Do8mZM7DJ5EbF0hyWP-csgb1QE/edit), [BahlaiLab](https://github.com/BahlaiLab/Policies/blob/master/Code_of_conduct.md), [WhitakerLab](https://github.com/WhitakerLab/Onboarding/blob/master/CODE_OF_CONDUCT.md) and Hill Lab. Newer sections draw ideas from the UBC [Supervisory Framework](https://www.grad.ubc.ca/sites/default/files/doc/pane/Supervisory_Framework.pdf), the [SANAD Lab guidelines](https://sanadlab.org/guidelines/), the [Mason Lab handbook](https://mason-lab.org/labhandbook) and the [Lowe-Power Lab handbook](http://lowepowerlab.ucdavis.edu/lab_handbook/).
 
 This Code of Conduct is released under a [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/).
 
