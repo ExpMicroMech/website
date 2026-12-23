@@ -5,6 +5,13 @@ heading: "Research"
 description: "Electron microscopy and micromechanics research at UBC and Imperial: EBSD, 3D FIB-SEM, 4D-STEM, ECCI, DIC and modelling for alloys, geological and functional materials."
 ---
 
+<nav class="page-index" aria-label="On this page">
+<a href="#how">How we look</a>
+<a href="#where">Where we apply it</a>
+<a href="#bigger">Bigger picture</a>
+<a href="#work">Work with us</a>
+</nav>
+
 ## Seeing how materials really work
 {: .no_toc}
 
@@ -16,13 +23,6 @@ We develop methods (detectors, diffraction analysis, 3D workflows, open code) an
 <a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }}" srcset="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }} 900w, {{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }} 1800w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar"></a>
 <figcaption>Electron backscatter diffraction map, revealing the grain structure and crystal orientations of a polycrystalline nickel sample. Micrograph by Ben Britton (Department of Materials Engineering, UBC Vancouver) on the APREO.</figcaption>
 </figure>
-
-<nav class="jump" aria-label="On this page">
-<a href="#how">How we look</a>
-<a href="#where">Where we apply it</a>
-<a href="#bigger">Part of something bigger</a>
-<a href="#work">Work with us</a>
-</nav>
 
 ## How we look
 {: #how}

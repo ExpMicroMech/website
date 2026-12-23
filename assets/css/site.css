@@ -144,11 +144,6 @@ button.contact:hover{color:var(--accent-text)}
 .res ul{list-style:none;margin:0;padding:0 1rem .4rem}
 .res li{margin:0 0 .6rem;overflow-wrap:anywhere}
 .res li span{display:block;font-size:.85rem;opacity:.75}
-.pub-index ul{list-style:none;margin:1.25rem 0 2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem}
-.pub-index li{margin:0;display:flex}
-.pub-index a{flex:1;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1rem;border:1px solid var(--line);border-left:4px solid var(--accent);text-decoration:none;font-weight:600}
-.pub-index a:hover,.pub-index a:focus-visible{text-decoration:underline}
-.pub-index .count{font-weight:400;font-size:.9rem;color:var(--accent-text)}
 .years{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.95rem}
 /* Code of conduct: contents sidebar */
 .version{color:var(--muted);font-size:.95rem;margin-top:-.5rem}
@@ -284,10 +279,10 @@ footer .sitemap li a:hover{text-decoration:underline}
 .cards.team-cards article>h3{grid-column:2;grid-row:1;align-self:end}
 .cards.team-cards article>.role{grid-column:2;grid-row:2;align-self:start}
 .cards.team-cards article:not(:has(.role))>h3{grid-row:1/span 2;align-self:center}
-.page-index{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;column-gap:.5rem}
+.team .page-index{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;column-gap:.5rem}
 .collab li{margin-bottom:.4rem}
 .collab a{display:flex;align-items:flex-end;min-height:44px}
 button.contact{min-height:44px}
 .team-cards .support a{padding:.8rem 0}
 }
-@media (max-width:360px){.page-index{grid-template-columns:repeat(3,auto)}}
+@media (max-width:360px){.team .page-index{grid-template-columns:repeat(3,auto)}}

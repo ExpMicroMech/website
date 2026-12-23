@@ -6,6 +6,16 @@ title: "Microscopy and micromechanics research at UBC and Imperial"
 description: "The Experimental Micromechanical Characterization Research Group, led by Professor Ben Britton at UBC with links to Imperial College London, uses EBSD, 3D FIB-SEM, 4D-STEM and more to understand how materials deform and fail."
 ---
 
+<nav class="page-index" aria-label="On this page">
+<a href="#latest-news">News</a>
+<a href="#what-we-do">What we do</a>
+<a href="#look-inside-a-steel">3D steel</a>
+<a href="#recent-research">Recent research</a>
+<a href="#a-place-to-train-and-grow">Training</a>
+<a href="#where-we-work">Where we work</a>
+<a href="#work-with-us">Work with us</a>
+</nav>
+
 <p class="lead">We are the Experimental Micromechanical Characterization Research Group. We develop new ways to see, measure and understand how the microstructure of engineering materials controls their strength, damage and failure.</p>
 
 <p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
