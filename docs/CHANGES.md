@@ -345,3 +345,5 @@
 - Added People > Resources (/people/resources/) with the data storage guide and a site-hosted copy of the manuscript checklist (typos corrected); checklist links now point to it.
 
 - Code of Conduct replaced with the UBC version 2026.12.23: contents sidebar and downloadable PDF (assets/files/ExpMicroMech-Code-of-Conduct-v2026.12.23.pdf).
+
+- Removed the three bracketed editing notes from the data storage guide.
