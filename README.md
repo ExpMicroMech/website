@@ -1,0 +1,29 @@
+# Experimental Micromechanical Characterisation Research Group
+
+Website of the group, built with Jekyll and served by GitHub Pages.
+Live at https://expmicromech.github.io/website/
+
+## Editing
+
+- **Change a page:** edit its `.md` file (for example `people.md` or `publications.md`). You can do this in the GitHub web editor; the site rebuilds after you commit to `main`.
+- **Add a page:** create a `.md` file with the header below, then add it to `_data/navigation.yml`.
+
+      ---
+      title: "My Page"
+      permalink: /my-page/
+      ---
+
+- **Link to another page:** `[People]({{ "/people/" | relative_url }})`
+- **Add an image:** put it in `assets/images/`, then use `![Description]({{ "/assets/images/name.jpg" | relative_url }})`
+- **Add a YouTube video:** `{% include youtube.html id="VIDEO_ID" title="Description" %}`
+- **Change the look:** `assets/css/site.css` and `_layouts/default.html`
+
+## Preview locally
+
+    bundle install
+    bundle exec jekyll serve
+
+## History
+
+Ported from https://sites.google.com/site/expmicromechandchar/ in December 2026.
+See [docs/CHANGES.md](docs/CHANGES.md) for the corrections made and items still to check.
