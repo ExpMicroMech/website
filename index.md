@@ -58,8 +58,8 @@ class: home
 <p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/ni-ebsd-pattern.png' | relative_url }}" alt="Electron diffraction pattern from nickel" loading="lazy">
-<h3><a href="{{ '/people/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
+<img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
+<h3><a href="{{ '/techniques/' | relative_url }}#4d-stem">4D-STEM and advanced detectors</a></h3>
 <p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
 </article>
 <article>
