@@ -1,0 +1,41 @@
+name: Update lecture view counts
+
+on:
+  schedule:
+    - cron: "17 15 * * 1" # weekly, Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: youtube-views
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 scripts/update_youtube_views.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Commit changes and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add _data/youtube.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update lecture view counts"
+          git pull --rebase
+          git push
+          # Commits made by this workflow do not rebuild Pages on their own.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

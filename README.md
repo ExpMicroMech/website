@@ -40,3 +40,7 @@ Each new entry needs a number and full stop, a title in "quotes" and a link.
 
 Ported from https://sites.google.com/site/expmicromechandchar/ in December 2026.
 See [docs/CHANGES.md](docs/CHANGES.md) for the corrections made and items still to check.
+
+## Lecture view counts
+
+`.github/workflows/youtube-views.yml` totals the views of the lecture playlists each Monday. It needs a free YouTube Data API v3 key, saved as the repository secret `YOUTUBE_API_KEY` (Settings → Secrets and variables → Actions). Without the key the workflow does nothing.
