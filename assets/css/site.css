@@ -88,3 +88,11 @@ figcaption{font-size:.95rem;color:var(--muted);margin-top:.35rem}
 .cards.text article h3{margin-top:.8rem}
 table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:1rem;line-height:1.4}
 th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+.cards.people{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.cards.people article{padding:.75rem .9rem;background:#fff}
+.cards.people h3{margin:0;font-size:1.05rem}
+.cards.people p{margin:.3rem 0 0;font-size:.95rem;line-height:1.4}
+.cards.people .role{font-size:.9rem}
+.cards.people .inst{font-size:.85rem;font-weight:600;color:var(--accent-text)}
+.cards.people .now{margin-top:.5rem;padding-top:.4rem;border-top:1px solid var(--line)}
+@media (max-width:800px){table{font-size:.85rem;overflow-wrap:anywhere}th,td{padding:.35rem .25rem}}

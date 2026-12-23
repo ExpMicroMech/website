@@ -3,41 +3,36 @@ title: "Teaching"
 permalink: /teaching/
 ---
 
-<p class="lead">Teaching spans advanced manufacturing, clean energy and sustainability, and materials characterization. It combines hands-on and peer learning, simulations and real-world case studies, often drawn from Canadian industry, with professional skills such as teamwork and communication.</p>
+<p class="lead">Teaching spans advanced manufacturing, clean energy and sustainability, and materials characterization, combining hands-on learning with real-world case studies.</p>
 
 {::options toc_levels="2" /}
 
 * TOC
 {:toc}
 
-## Undergraduate
+## Current Teaching
 
-### Courses at UBC
+### Undergraduate
 
-| Course | Title | Years taught |
-|---|---|---|
-| MANU 400A | Special Topics in Manufacturing: Manufacturing for Clean Energy | 2022 |
-| MANU 458 | Manufacturing for Clean Energy | 2023 to 2025 |
-| MANU 480 | Advanced Manufacturing Processes II | 2021 to 2025 |
-| MANU 481 | Advanced Manufacturing Processes III | 2021 |
+**MANU 480: Advanced Manufacturing Processes II**, University of British Columbia.
 
-We also deliver an equity, diversity and inclusion (EDI) onboarding seminar for second-year manufacturing engineering students, and guest lectures on EDI in MECH 222.
+### Graduate
 
-### Undergraduate research
+Informal teaching through the **Characterization @ UBC** Fall and Summer Schools and Clinics. This includes co-organising a three-day fall school that trained 80 delegates in materials characterization.
 
-Students can join the group through undergraduate honours theses and summer research awards. See [current opportunities]({{ "/people/opportunities/" | relative_url }}).
+## Past Teaching
 
-## Graduate
-
-### Research supervision
-
-We supervise MASc and PhD students at UBC, and have supervised doctoral and masters researchers at Imperial College London. Across these, 36 masters theses and 12 PhD students (as primary supervisor) have been completed. We also host visiting PhD students.
-
-Meet the [current team]({{ "/people/" | relative_url }}) and our [alumni]({{ "/people/alumni/" | relative_url }}).
-
-### Leadership in graduate education
-
-Ben is Associate Head (Graduates), working to embed a trainee-centred approach that supports both excellence and wellbeing.
+| Course or role | Institution | Level | Years |
+|---|---|---|---|
+| MANU 458: Manufacturing for Clean Energy | UBC | Undergraduate | 2023 to 2025 |
+| MANU 400A: Special Topics, Manufacturing for Clean Energy | UBC | Undergraduate | 2022 |
+| MANU 481: Advanced Manufacturing Processes III | UBC | Undergraduate | 2021 |
+| MECH 222: guest lectures on equity, diversity and inclusion | UBC | Undergraduate | |
+| MSE 104 | Imperial College London | Undergraduate | |
+| MSE 307 | Imperial College London | Undergraduate | |
+| Electron microscopy lecture course | Imperial College London | Postgraduate | |
+| Senior Demonstrator, third-year Materials Characterisation module | University of Oxford | Undergraduate | 2011 to 2012 |
+| College Lecturer, St Catherine’s College | University of Oxford | Undergraduate | 2010 to 2011 |
 
 ## Online Lectures
 
@@ -48,12 +43,4 @@ Our online lectures have had more than 87,000 views across 20 videos (July 2026)
 - [Scanning electron microscopy (SEM) lecture](https://youtu.be/h3Z2RTAlZSU)
 - [Energy dispersive X-ray spectroscopy (EDS) lecture](https://youtu.be/vBu9Xzc1TgE)
 
-Lecture notes and slides are on the [techniques page]({{ "/techniques/" | relative_url }}#tutorial-lectures).
-
-## Training Schools
-
-As part of the Characterization @ UBC research cluster, we co-organised a three-day fall school that trained 80 delegates in materials characterization.
-
-## Student Questions
-
-Answers to questions from past courses are collected in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
+Lecture notes are on the [techniques page]({{ "/techniques/" | relative_url }}#tutorial-lectures), and answers to past course questions are in the [student Q&A]({{ "/teaching/questions/" | relative_url }}).
