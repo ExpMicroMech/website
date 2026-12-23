@@ -314,3 +314,4 @@
 - Added a Software section to Publications and the MTEX workshop to Teaching.
 - Added an introduction to the Publications page.
 - Added the 2026 Microscopy and Microanalysis abstract to Conference Publications.
+- Added Ben Britton’s Oxford MEng to the People page.
