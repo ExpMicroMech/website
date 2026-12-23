@@ -16,7 +16,7 @@ permalink: /people/opportunities/
 
 We are potentially interested in postdoctoral fellows (PDFs) who will advance microscopy and our understanding of materials, including through externally funded fellowships such as the Tri-Council (CIHR, NSERC and SSHRC) awards.
 
-Areas of interest include 4D-STEM, diffraction and ptychography; analytical and 3D FIB-SEM; robot-enabled and automated SEM; and XPS. These methods apply to a wide range of materials and engineering challenges, including structural metals and ceramics, functional materials, and materials for transportation, clean energy and net zero. See our [equipment]({{ "/equipment/" | relative_url }}).
+Areas of interest include 4D-STEM, diffraction and ptychography; analytical and 3D FIB-SEM; robot-enabled and automated SEM; and XPS. These methods apply to a wide range of materials and engineering challenges, including structural metals and ceramics, functional materials, and materials for transportation, clean energy and net zero. See our [equipment]({{ "/research/resources/" | relative_url }}).
 
 ### Fellowship schemes
 
@@ -42,7 +42,7 @@ We tend to recruit **one or two graduate students each year**. Current interests
 
 - Advancing our understanding of aluminum alloys for automotive applications.
 - Developing 4D-STEM methods.
-- Developing electron channeling contrast imaging (ECCI) for minerals and oxide heterostructures.
+- Developing electron channelling contrast imaging (ECCI) for minerals and oxide heterostructures.
 
 ### Eligibility
 

@@ -17,6 +17,7 @@ If you are keen to work with any of the team on public engagement, media, or adv
 ## 2026
 
 - [Fieldtrip: UBC Electron Microscopy Laboratory](https://www.animatematerials.org/workshops/fieldtrip-ubc-electron-microscopy-laboratory/): Ben hosts the Animate Materials Workshop from Emily Carr University of Art + Design for a tour and live SEM demonstration, linking materials science and animation (summer).
+- [4D-STEM in SEM: event-based nanoscale materials characterization](https://www.tescan.com/events-and-webinars/4d-stem_ben_britton): on-demand webinar with Ben and TESCAN (registration form).
 - [Turning diffraction into earlier decisions](https://www.tescan.com/news/4d-stem-in-sem-diffraction-characterization): TESCAN interviews Ben about 4D-STEM in the SEM (December).
 - [Ben is named a Tier 1 Canada Research Chair](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs) in Multiscale Correlative Electron Microscopy (UBC Applied Science; also [UBC Materials Engineering](https://mtrl.ubc.ca/2026/05/two-materials-engineering-faculty-named-canada-research-chairs/)).
 

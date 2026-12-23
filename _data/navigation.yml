@@ -6,14 +6,15 @@
   url: /research/
   children:
     - { title: Overview, url: /research/ }
-    - { title: Techniques, url: /techniques/ }
-    - { title: HR-EBSD, url: /techniques/hr-ebsd/ }
-    - { title: 3D Data, url: /techniques/3d-data/ }
+    - { title: EBSD, url: /research/ebsd/ }
+    - { title: 3D Microscopy, url: /research/3d-microscopy/ }
+    - { title: 4D-STEM, url: /research/4d-stem/ }
+    - { title: ECCI, url: /research/ecci/ }
+    - { title: DIC, url: /research/dic/ }
+    - { title: Modelling, url: /research/modelling/ }
+    - { title: Resources, url: /research/resources/ }
     - { title: Gallery, url: /gallery/ }
-    - { title: Equipment, url: /equipment/ }
-    - { title: Software, url: /software-tools/ }
-    - { title: Collaborations, url: /collaborations/ }
-    - { title: Consulting, url: /consulting/ }
+    - { title: Working with us, url: /collaborations/ }
 - title: Publications
   url: /publications/
 - title: People

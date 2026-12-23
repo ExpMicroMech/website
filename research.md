@@ -3,51 +3,80 @@ title: "Research"
 permalink: /research/
 ---
 
-<p class="lead">We develop new ways to see, measure and understand materials, from structural alloys to functional, quantum and geological materials.</p>
+## Seeing how materials really work
 
-## What we use
+Every material has an internal story: grains, defects, strain, chemistry. We like to characterize it to gain understanding, and this helps us develop new materials or unlock natural resources more effectively. Our group builds new ways to see and measure that structure, mostly with electrons, and then uses what we find to explain how materials behave and how we might make them better.
+
+We work on both halves of the problem. We develop the methods (detectors, new analysis methods, diffraction analysis, 3D workflows, open code), and we apply them to questions that matter to us and our collaborators. If you have a material that you’d like to know about, or you are struggling to understand, we would probably like to hear about it.
+
+## Where we apply it
+
+### Aluminum for automotive and next-generation electric vehicles
+
+Lighter vehicles go further on the same battery, and aluminum alloys are a big part of that. With Professors Warren Poole, Chad Sinclair, and Jacqueline Noder, we study how processing sets the microstructure of extruded and wrought alloys, and how that microstructure controls deformation and fracture. This work includes NSERC Alliance projects with Rio Tinto Aluminium and with Ford Motor Company.
+
+A place to start: Ebrahimpourghandi et al. (2026), [precipitate free zones along grain boundaries in an Al-Si-Mg-Cu extrusion alloy](https://ssrn.com/abstract=7434920) (preprint).
+
+### Geological and planetary materials
+
+Rocks, ores and meteorites are wonderfully complicated microstructures. We bring the same tools to them: imaging dislocations in olivine (which helps us understand how Earth’s upper mantle flows), reading the history recorded in meteorites, and supporting the characterization of critical mineral deposits.
+
+Places to start: Qaiser et al. (2026), [dislocation substructures in creep-deformed olivine](https://doi.org/10.1029/2026JB034771); Wallis et al. (2019), HR-EBSD for lattice distortion in geological minerals; Francolini et al. (2026), [a weathered Nantan meteorite fragment](https://doi.org/10.1111/jmi.70197).
+
+### Ferroelectrics and oxide heterostructures
+
+In thin oxide films, tiny domains and boundaries can decide what a material does electrically and magnetically. We are showing that electron channelling contrast in the SEM can map these features quickly and without destroying the sample, and we connect that to atomic-resolution microscopy with our collaborators, including Dr Shelly Conroy’s team at Imperial College London.
+
+Places to start: Peng et al. (2026), [channelling contrast imaging of ferroelastic domains](https://doi.org/10.1002/adma.202515762); Haria et al. (2026), [polar topologies in a ferroelastic metal membrane](https://arxiv.org/abs/2604.28120) (preprint).
+
+### And more besides
+
+While we have core expertise in structural materials, our methods travel well. We have a long history of applying them to a range of important materials, and for example, we have applied them to titanium and zirconium alloys for aerospace and nuclear applications, as well as working on steels, nickel superalloys, solders and hard metals.
+
+## How we look
 
 <div class="cards">
 <article>
 <img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
-<h3><a href="{{ '/techniques/hr-ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
-<p>Advanced analysis, including high angular resolution EBSD, of microstructures, elastic strain and defects.</p>
+<h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
+<p>Crystal orientation, phases, elastic strain and defects, including high angular resolution EBSD.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
-<h3><a href="{{ '/techniques/3d-data/' | relative_url }}">3D microscopy</a></h3>
-<p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
+<h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
+<p>Plasma and gallium FIB tomography, 3D EBSD and EDS, and robot-enhanced serial sectioning.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/ni-ebsd-pattern.png' | relative_url }}" alt="Electron diffraction pattern from nickel" loading="lazy">
-<h3><a href="{{ '/people/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
-<p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
+<img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
+<h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
+<p>Direct electron detectors, 4D-STEM in the SEM, and 100 kV STEM (currently being installed).</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channeling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
-<h3><a href="{{ '/publications/' | relative_url }}">Electron channeling contrast</a></h3>
-<p>Electron channeling contrast imaging (ECCI) to look at defects in materials.</p>
+<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
+<h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast imaging</a></h3>
+<p>Characterizing dislocations and domains in bulk samples.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
-<h3><a href="{{ '/techniques/' | relative_url }}">Digital image correlation</a></h3>
-<p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
+<h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
+<p>Understanding strain patterning and the role of advanced hierarchical microstructures.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
-<h3><a href="{{ '/software-tools/' | relative_url }}">Modelling and software</a></h3>
-<p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a> toolkit.</p>
+<h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
+<p>Pattern simulation, image analysis, EBSD analysis workflows, crystal plasticity and open tools such as AstroEBSD.</p>
 </article>
 </div>
 
-## Explore further
+## Part of something bigger
 
-<div class="cards text">
-<article><h3><a href="{{ '/techniques/' | relative_url }}">Techniques</a></h3><p>Our experimental methods and tutorial lectures.</p></article>
-<article><h3><a href="{{ '/equipment/' | relative_url }}">Equipment</a></h3><p>Instruments that support our research.</p></article>
-<article><h3><a href="{{ '/software-tools/' | relative_url }}">Software</a></h3><p>Analysis tools we use and develop.</p></article>
-<article><h3><a href="{{ '/collaborations/' | relative_url }}">Collaborations</a></h3><p>The people and organizations we work with.</p></article>
-<article><h3><a href="{{ '/consulting/' | relative_url }}">Consulting</a></h3><p>How industry can work with us.</p></article>
-<article><h3><a href="{{ '/gallery/' | relative_url }}">Gallery</a></h3><p>Images from our microscopes and simulations.</p></article>
-<article><h3><a href="{{ '/publications/' | relative_url }}">Publications</a></h3><p>Read the results of our work.</p></article>
-</div>
+Good materials research is a team sport. At UBC, Ben leads the [Characterization@UBC research cluster](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc), which connects characterization facilities and expertise across the university, and is Academic Lead for the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/) in Materials Engineering. He also co-leads the CFI-IF/BCKDF project [Materials for Net-Zero](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc). Our instruments are supported by UBC, the Canada Foundation for Innovation and the BC Knowledge Development Fund, and they are there for researchers across Canada and beyond, from academia and industry. Additional funding includes support via his Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025-2032), and via his NSERC Discovery Grant in Advances in Data Driven Quantitative Materials Characterization (2022-2027).
+
+## Come and work with us
+
+- Researchers in related areas: share with us the question you are stuck on. We enjoy collaborations where a new measurement changes what is possible. Resources are always tricky, so we are especially open to collaborative opportunities that lead to new funding opportunities.
+- Prospective students and postdocs: if you like microscopes, code, materials, or ideally all three, have a look at our [opportunities]({{ '/people/opportunities/' | relative_url }}).
+- Industry and funders: we turn method development into answers about real materials, and we train people to do the same. Get in touch.
+- Reviewers: our [publications]({{ '/publications/' | relative_url }}) and [research resources]({{ '/research/resources/' | relative_url }}) show what we have done and what we can do.
+
+More: [research resources]({{ '/research/resources/' | relative_url }}), [image gallery]({{ '/gallery/' | relative_url }}) and [working with us]({{ '/collaborations/' | relative_url }}).
