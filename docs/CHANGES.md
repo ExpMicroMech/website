@@ -305,3 +305,4 @@
 - Teaching page: improved online lecture summary and weekly view-count workflow.
 - Opportunities page rewritten (postdoctoral fellowships, graduate and undergraduate routes).
 - Alumni cards link to PhD theses.
+- Resources page regrouped by theme (_data/resources.yml); dead links replaced, archived or removed.

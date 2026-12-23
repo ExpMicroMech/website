@@ -136,3 +136,8 @@ button.contact:hover{color:var(--accent-text)}
 .pub .refs{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.4rem;font-size:.9rem;overflow-wrap:anywhere}
 .pub .refs a{min-width:0;overflow-wrap:anywhere}
 .top-news{border-left:4px solid var(--accent);padding:.1rem 1rem;margin:0 0 1rem;overflow-wrap:anywhere}
+/* Resource link groups */
+.res h3{margin-bottom:.6rem}
+.res ul{list-style:none;margin:0;padding:0 1rem .4rem}
+.res li{margin:0 0 .6rem;overflow-wrap:anywhere}
+.res li span{display:block;font-size:.85rem;opacity:.75}
