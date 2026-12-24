@@ -4,7 +4,7 @@ lang: en-CA
 markdown: kramdown
 theme: null
 # Visitor statistics (Ometra). Paste the site ID from your tracking snippet; leave empty to switch off.
-ometra_id: ""
+ometra_id: "2b72517e-ea5b-4042-ad97-8f19abd64415"
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
