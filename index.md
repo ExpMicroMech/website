@@ -1,5 +1,5 @@
 ---
-heading: "Look small. Think big. Build better."
+heading: "Look\u00a0small. Think\u00a0big. Build\u00a0better."
 permalink: /
 class: home
 title: "Microscopy and micromechanics research at UBC and Imperial"
@@ -11,10 +11,10 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <nav class="page-index" aria-label="On this page">
 <a href="#latest-news">News</a>
 <a href="#what-we-do">What we do</a>
-<a href="#look-inside-a-steel">An example of our work</a>
-<a href="#recent-publications">Recent publications</a>
-<a href="#a-place-to-train-and-grow">Training</a>
-<a href="#where-we-work">Where we work</a>
+<a class="wide-only" href="#look-inside-a-steel">An example of our work</a>
+<a class="wide-only" href="#recent-publications">Recent publications</a>
+<a class="wide-only" href="#a-place-to-train-and-grow">Training</a>
+<a class="wide-only" href="#where-we-work">Where we work</a>
 <a href="#work-with-us">Work with us</a>
 </nav>
 

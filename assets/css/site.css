@@ -341,3 +341,18 @@ button.contact{min-height:44px}
 .explore a{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;border:1px solid var(--line);border-radius:4px;background:var(--side);text-decoration:none}
 .explore a:hover{border-color:var(--accent)}
 @media (max-width:900px){footer{padding-bottom:4.5rem}}
+/* Phone first screen: headline, image and main actions before the longer text */
+@media (max-width:600px){
+  .home .lead{text-wrap:balance}
+  main.home{display:flex;flex-direction:column}
+  main.home>*{order:1;min-width:0}
+  main.home>.page-title,main.home>.lead{order:0}
+  main.home>.page-title{margin-bottom:.8rem}
+  main.home>.lead{margin:0 0 .8rem}
+  main.home>figure.hero:first-of-type{order:0;margin:0 0 .8rem}
+  main.home>.actions{order:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:0 0 .8rem}
+  main.home>.actions .button{justify-content:center;text-align:center;padding:.3rem .4rem;font-size:.92rem;line-height:1.25}
+  main.home>.page-index{order:1;display:grid;grid-template-columns:repeat(3,auto);margin:0 0 .5rem}
+  main.home>.page-index a{justify-content:center}
+  main.home>.page-index a.wide-only{display:none}
+}
