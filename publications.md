@@ -30,6 +30,7 @@ The [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca
 {% endunless %}<h3 id="{{ s.id }}">{{ s.title }}</h3>
 {% else %}<h2 id="{{ s.id }}">{{ s.title }}</h2>
 {% endif %}{% if s.note %}<p>{{ s.note }}</p>{% endif %}
+{% if s.id == "data" %}<p>See the <a href="{{ '/data/' | relative_url }}">data page</a> for example datasets to try and notes on reuse.</p>{% elsif s.id == "software" %}<p>See the <a href="{{ '/software/' | relative_url }}">software page</a> for what each tool does and how to cite it.</p>{% endif %}
 {% if s.numbering == "own" %}{% assign own = s.items.size %}{% endif %}
 <ul class="pubs">
 {% for p in s.items %}<li class="pub">

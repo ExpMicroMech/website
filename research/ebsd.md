@@ -36,6 +36,9 @@ More recently, we have been working on new indexing algorithms, pattern matching
 - Zhang et al. (2025), [comparing Kikuchi diffraction geometries in the SEM](https://doi.org/10.1016/j.matchar.2025.114853), with [data](https://doi.org/10.5281/zenodo.14111773)
 
 ## Software and data
+{: #software-and-data}
+
+See our [software]({{ '/software/' | relative_url }}) and [data]({{ '/data/' | relative_url }}) pages for the full picture.
 
 - [AstroEBSD](https://github.com/ExpMicroMech/AstroEBSD), our open pattern analysis toolbox
 - [MTEX workshop scripts and example data](https://github.com/ExpMicroMech/MTEX_Workshop), for use with [MTEX](https://mtex-toolbox.github.io/)
