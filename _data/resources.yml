@@ -113,7 +113,8 @@
     - title: A publication strategy
       url: http://www.smartsciencecareer.com/best-publication-strategy-in-science/
     - title: 'Peer review: the nuts and bolts'
-      url: http://www.senseaboutscience.org/resources.php/99/peer-review-the-nuts-and-bolts
+      url: http://web.archive.org/web/20160817063648/http://www.senseaboutscience.org/resources.php/99/peer-review-the-nuts-and-bolts
+      note: Archived copy
     - title: 'Peer review: closer inspection'
       url: https://doi.org/10.1038/nj7602-279a
     - title: IOP Publishing author support
@@ -252,13 +253,8 @@
     - title: Oxford Instruments EBSD site
       url: http://www.ebsd.com/
     - title: Bruker webinars
-      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem.html
-    - title: 'Bruker: combined EBSD and EDS'
-      url: https://www.bruker.com/service/education-training/webinars/x-ray-microanalysis-and-ebsd/combined-ebsd-and-eds-analysis-on-sem.html
-    - title: 'Bruker: transmission Kikuchi diffraction'
-      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem/transmission-kikuchi-diffraction-in-the-sem.html
-    - title: 'Bruker: pattern simulations'
-      url: https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem/advances-in-ebsd-analysis-using-novel-dynamical-pattern-simulation-software.html
+      url: http://web.archive.org/web/20170715164423/https://www.bruker.com/service/education-training/webinars/eds-ebsd-and-micro-ct-for-sem.html
+      note: Archived copy
   - title: Crystallography and diffraction
     links:
     - title: IUCr teaching resources
@@ -270,8 +266,8 @@
     - title: Cool “mistakes” with dynamical diffraction
       url: https://www.flickr.com/photos/aiaimo/sets/72157641183190355/with/14126572516/
     - title: CrossCourt
-      url: http://www.vantagesoftwareinc.com/wp/products/blg-crosscourt/
-      note: Commercial HR-EBSD software
+      url: http://web.archive.org/web/20170908193101/http://www.vantagesoftwareinc.com:80/wp/products/blg-crosscourt/
+      note: Commercial HR-EBSD software (archived copy)
 - id: mechanics
   title: Mechanics and materials
   intro: How materials deform, break and are made.
