@@ -14,6 +14,7 @@ sitemap: false
 <pagefind-summary></pagefind-summary>
 <pagefind-results hide-images></pagefind-results>
 </div>
+<p class="caption">Search is provided by <a href="https://pagefind.app/">Pagefind</a>, an open-source tool that indexes this site each time it is published. It runs in your browser, so your search terms are not sent to a search service.</p>
 <noscript><p>Search needs JavaScript. You can also browse using the menu above.</p></noscript>
 <script>
 window.addEventListener('DOMContentLoaded', function () {
