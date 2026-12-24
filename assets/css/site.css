@@ -30,10 +30,10 @@ main h2,main h3{clear:both}
 .split>*{min-width:0}
 .caption{font-size:.95rem;color:var(--muted);margin-top:.25rem}
 .figures{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem;align-items:start}
-.bsky{max-width:640px;overflow-wrap:anywhere}
+.bsky{width:100%;overflow-wrap:anywhere}
 .bsky article{border-bottom:1px solid var(--line);padding:0 0 1rem;margin:0 0 1rem}
 .bsky .post-text{white-space:pre-line}
-.bsky img{display:block;max-width:min(100%,420px);max-height:360px;height:auto;width:auto}
+.bsky img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#f4f4f4}
 .thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:1rem 0 2rem}
 .thumbs a{text-decoration:none;text-align:center}
 .thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
