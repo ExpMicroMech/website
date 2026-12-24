@@ -1,7 +1,7 @@
 # Experimental Micromechanical Characterization Research Group
 
 Website of the group, built with Jekyll and served by GitHub Pages.
-Live at https://expmicromech.github.io/website/
+Live at https://www.expmicromech.com/
 
 ## Editing
 
