@@ -49,7 +49,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 ## What we do
 
-<p>How does a material’s internal structure control the way it behaves? We pair new microscopy with high-fidelity models to find out, across three themes.</p>
+<p>How does a material’s internal structure control the way it behaves? We pair new microscopy with high-fidelity models to find out, across three themes. New to the jargon? See our <a href="{{ '/glossary/' | relative_url }}">glossary of acronyms</a>.</p>
 
 <div class="places trio">
 <div>
