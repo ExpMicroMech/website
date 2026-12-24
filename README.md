@@ -1,6 +1,6 @@
 # Experimental Micromechanical Characterization Research Group
 
-Website of the group, built with Jekyll and served by GitHub Pages.
+Website of the group, built with Jekyll and served by GitHub Pages. The `Publish site` workflow (.github/workflows/pages.yml) builds the site and the [Pagefind](https://pagefind.app/) search index on every push to main.
 Live at https://www.expmicromech.com/
 
 ## Editing

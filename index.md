@@ -21,8 +21,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
 
 <figure class="hero">
-<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }}" srcset="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }} 900w, {{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }} 1800w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar"></a>
-<figcaption>Electron backscatter diffraction map, revealing the grain structure and crystal orientations of a polycrystalline nickel sample. Micrograph by Ben Britton (Department of Materials Engineering, UBC Vancouver) on the APREO.</figcaption>
+<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }} 900w, {{ '/assets/images/home/opt/ni-ebsd-hero-1600.webp' | relative_url }} 1600w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar" fetchpriority="high">
 </figure>
 
 <p class="actions">
@@ -60,32 +59,32 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 <div class="cards">
 <article>
-<img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
+<img src="{{ '/assets/images/home/opt/ebsd-zr-twins-600.webp' | relative_url }}" alt="EBSD map of zirconium with deformation twins" width="600" height="450" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
 <p>Advanced analysis, including high angular resolution EBSD, of microstructures, elastic strain and defects.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
+<img src="{{ '/assets/images/home/opt/3d-ebsd-steel-600.webp' | relative_url }}" alt="Three-dimensional orientation map of a steel" width="600" height="338" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
 <p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
+<img src="{{ '/assets/images/home/opt/4d-stem-404.webp' | relative_url }}" alt="4D-STEM spot diffraction pattern" width="404" height="404" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
 <p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
+<img src="{{ '/assets/images/home/opt/ecci-defects-600.webp' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" width="600" height="400" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast</a></h3>
 <p>Electron channelling contrast imaging (ECCI) to look at defects in materials.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/dic-slip-bands-card.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
+<img src="{{ '/assets/images/home/opt/dic-slip-bands-card-420.webp' | relative_url }}" alt="Strain map showing slip bands in nickel" width="420" height="280" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
 <p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
+<img src="{{ '/assets/images/home/opt/zr-diffraction-pattern-600.webp' | relative_url }}" alt="Simulated zirconium diffraction pattern" width="600" height="600" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
 <p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a> toolkit.</p>
 </article>
@@ -110,7 +109,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 ## A place to train and grow
 
 <figure class="hero">
-<img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
+<img src="{{ '/assets/images/home/opt/group-bowling-2026-900.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-bowling-2026-900.webp' | relative_url }} 900w, {{ '/assets/images/home/opt/group-bowling-2026-1600.webp' | relative_url }} 1600w" sizes="(max-width: 900px) 100vw, 900px" alt="Nine members of the group standing together at a bowling alley" width="900" height="428" loading="lazy" decoding="async">
 <figcaption>Group bowling night, 10 December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Away: Bita, Matt and Allison.</figcaption>
 </figure>
 
@@ -125,11 +124,11 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 <div class="photo-pair">
 <figure>
-<img src="{{ '/assets/images/home/group-ubc-2024.jpg' | relative_url }}" alt="Group meal in Vancouver" loading="lazy">
+<img src="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-ubc-2024-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="Group meal in Vancouver" width="600" height="476" loading="lazy" decoding="async">
 <figcaption>At UBC, 2024</figcaption>
 </figure>
 <figure>
-<img src="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" alt="Group meal in London" loading="lazy">
+<img src="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-imperial-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="Group meal in London" width="600" height="476" loading="lazy" decoding="async">
 <figcaption>With the Imperial team, 20 June 2019</figcaption>
 </figure>
 </div>

@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-  pages: write
+  actions: write
 
 concurrency:
   group: medium-feed
@@ -36,5 +36,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update Medium posts" _data/medium.json
           git push
-          # Commits made by this workflow do not rebuild Pages on their own.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          # Commits made by this workflow do not publish the site on their own.
+          gh workflow run pages.yml --ref main
