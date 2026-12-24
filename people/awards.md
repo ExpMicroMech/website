@@ -37,7 +37,7 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2023
 
 - **Haroon Qaiser**: [PEEF International Scholarship](https://zenodo.org/records/15778499), Pakistan
-- **Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
+- **Dr Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
 - **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://www.sciencedirect.com/journal/acta-materialia/about/awards/benjamin-britton-2023-acta-materialia-mary-fortunate-global-diversity-metal), Acta Materialia
 
 ## 2022
@@ -47,7 +47,7 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2021
 
 - **Ning Fang**: [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/), Department of Materials Postgraduate Research Day, Imperial College London
-- **Thibaut Dessolier**: [Poster Prize, RMS EBSD meeting](https://www.rms.org.uk/rms-event-calendar/2021-events/ebsd-2021.html)
+- **Dr Thibaut Dessolier**: [Poster Prize, RMS EBSD meeting](https://www.rms.org.uk/rms-event-calendar/2021-events/ebsd-2021.html)
 - **Dr Ben Britton**: TMS Frank Crossley Award
 
 ## 2020
@@ -61,18 +61,18 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2017
 
 - **Maximilian Schleupen**: [Otto Junker Award](https://www.rwth-aachen.de/cms/root/wir/aktuell/pressemitteilungen/november-2017/~owkx/rwth-verleiht-otto-junker-preise/?lidx=1), RWTH Aachen. His thesis, on crystal plasticity using spectral methods, was co-supervised with Imperial College London.
-- **Vivian Tong**: Prize for the best PhD in Materials Characterisation, Department of Materials, Imperial College London
+- **Dr Vivian Tong**: Prize for the best PhD in Materials Characterisation, Department of Materials, Imperial College London
 - **Dr Ben Britton**: Imperial College President’s Award and Medal for Outstanding Early Career Researcher
 - **Team award**: Imperial College President’s Award for Outstanding Research Team, Engineering Alloys
 
 ## 2016
 
-- **Tea-Sung (Terry) Jun**: [First poster prize, International Workshop on Mechanistic Behaviour of HCP Alloys](https://www.imperial.ac.uk/news/172176/international-workshop-mechanistic-behaviour-hcp-alloys), Oxford
+- **Dr Tea-Sung (Terry) Jun**: [First poster prize, International Workshop on Mechanistic Behaviour of HCP Alloys](https://www.imperial.ac.uk/news/172176/international-workshop-mechanistic-behaviour-hcp-alloys), Oxford
 - **Dr Ben Britton**: [Royal Academy of Engineering, Engineers Trust Young Engineer of the Year](https://www.imperial.ac.uk/news/173195/early-career-materials-researcher-honoured/)
 
 ## 2015
 
-- **Tea-Sung (Terry) Jun**: [Second poster prize, RMS EBSD conference](https://sites.google.com/view/ammclab/people/p-i), Glasgow
+- **Dr Tea-Sung (Terry) Jun**: [Second poster prize, RMS EBSD conference](https://sites.google.com/view/ammclab/people/p-i), Glasgow
 
 ## 2014
 
