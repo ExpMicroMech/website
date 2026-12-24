@@ -61,7 +61,7 @@
       {% include breadcrumbs.html section=section %}
       <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
       {% if page.summary %}<p class="summary"><strong>In brief:</strong> {{ page.summary }}</p>{% endif %}
-      {{ content }}
+      {{ content | replace: '<td> </td>', '<td></td>' }}
       <div data-pagefind-ignore>{% if page.article and page.section == "Research" %}{% include explore.html %}{% endif %}{% include related.html %}{% include pager.html section=section %}</div>
     </main>
     {% include footer.html %}
