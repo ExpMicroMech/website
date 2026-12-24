@@ -15,4 +15,4 @@ defaults:
         width: 1200
         height: 630
         alt: "EBSD orientation map of nickel with the ExpMicroMech group name"
-exclude: [README.md, docs, scripts, Gemfile, Gemfile.lock, vendor]
+exclude: [README.md, link-report.md, docs, scripts, Gemfile, Gemfile.lock, vendor]
