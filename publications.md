@@ -16,7 +16,7 @@ title: "Publications"
 
 We share what we can for that reason. We also hold private and commercially sensitive intellectual property and tools, which we cannot release into the public domain.
 
-Further links to publications can be found via: [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](https://orcid.org/0000-0001-5343-9365).
+Further links to publications can be found via: [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](https://orcid.org/0000-0001-5343-9365); [OpenAlex](https://openalex.org/authors/A5045775938).
 
 The [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below often provide free (author's) versions of each manuscript.
 

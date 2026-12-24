@@ -31,7 +31,7 @@ related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 <p>Ben is an active member of the UBC Senate and the UBC Faculty Association, and serves as 2nd Vice-President of the Microscopy Society of Canada.</p>
 <dl class="pi-links">
 <dt>Research</dt>
-<dd class="links"><a href="https://scholar.google.com/citations?user=Py3Jx9sAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-5343-9365">ORCID</a></dd>
+<dd class="links"><a href="https://scholar.google.com/citations?user=Py3Jx9sAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-5343-9365">ORCID</a> <a href="https://openalex.org/authors/A5045775938">OpenAlex</a></dd>
 <dt>Profiles</dt>
 <dd class="links"><a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC</a> <a href="https://profiles.imperial.ac.uk/b.britton">Imperial College London</a> <a href="https://www.grad.ubc.ca/researcher/20362-britton">UBC Graduate School</a> <a href="https://emlab.mtrl.ubc.ca/contact-us/">EM Lab</a> <a href="https://bsky.app/profile/bmatb.expmicromech.com">Bluesky</a> <a href="https://www.linkedin.com/in/prof-ben-britton/">LinkedIn</a></dd>
 <dt>Email</dt>
