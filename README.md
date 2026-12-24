@@ -15,7 +15,7 @@ Live at https://www.expmicromech.com/
 
 - **Link to another page:** `[People]({{ "/people/" | relative_url }})`
 - **Add an image:** put it in `assets/images/`, then use `![Description]({{ "/assets/images/name.jpg" | relative_url }})`
-- **Add a YouTube video:** `{% include youtube.html id="VIDEO_ID" title="Description" %}`
+- **Add a YouTube video:** `{% include youtube.html id="VIDEO_ID" title="Description" %}` and save a 960×540 still as `assets/images/video/VIDEO_ID.webp`
 - **Change the look:** `assets/css/site.css` and `_layouts/default.html`
 
 ## Blog
