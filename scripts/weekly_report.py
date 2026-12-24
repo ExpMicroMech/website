@@ -286,7 +286,7 @@ def open_issue(today, head, body):
 def send_email(today, head, body):
     server, user, password = (os.environ.get(k) for k in ("SMTP_SERVER", "SMTP_USERNAME", "SMTP_PASSWORD"))
     if not (server and user and password):
-        print("::warning::Email not sent: SMTP secrets are not set. See docs/MAINTENANCE.md.")
+        print("::warning::Email not sent: SMTP secrets are not set. See "Weekly site report" in README.md.")
         return
     msg = EmailMessage()
     msg["Subject"] = f"ExpMicroMech weekly report, {today.isoformat()}: {head}"
