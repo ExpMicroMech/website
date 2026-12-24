@@ -47,7 +47,7 @@ We turn method development into answers about real materials, and we train peopl
 
 ### Reviewers
 
-Our publications and resources show what we have done and what we can do.
+Our [publications]({{ '/publications/' | relative_url }}) and [resources]({{ '/research/resources/' | relative_url }}) show what we have done and what we can do.
 
 [Publications]({{ '/publications/' | relative_url }}) and [equipment]({{ '/research/resources/' | relative_url }}){: .go}
 

@@ -25,7 +25,7 @@ In the SEM, electrons scattering from a tilted crystal form a pattern of bands t
 
 We have been working with EBSD for almost twenty years. It is part of our everyday toolkit for quantitative analysis of microstructure and texture, and we take it further: into 3D through [serial sectioning]({{ '/research/3d-microscopy/' | relative_url }}), and alongside energy dispersive X-ray spectroscopy (EDS) to connect crystal structure with chemistry.
 
-We also like to build new methods. A particular strength is cross-correlation-based high angular resolution EBSD (HR-EBSD), developed together with Professor Angus Wilkinson and his team. It measures elastic strain and subtle variations in lattice rotation in real materials, with a precision of about 1×10<sup>-4</sup> (in strain, and in radians of rotation), giving access to stresses and geometrically necessary dislocation densities.
+We also like to build new methods. A particular strength is cross-correlation-based [high angular resolution EBSD (HR-EBSD)]({{ '/research/ebsd/hr-ebsd/' | relative_url }}), developed together with Professor Angus Wilkinson and his team. It measures elastic strain and subtle variations in lattice rotation in real materials, with a precision of about 1×10<sup>-4</sup> (in strain, and in radians of rotation), giving access to stresses and geometrically necessary dislocation densities.
 
 More recently, we have been working on new indexing algorithms, pattern matching (both spherical and non-spherical approaches), pattern simulation, [direct electron detectors]({{ '/research/4d-stem/' | relative_url }}) and advanced diffraction-based imaging.
 

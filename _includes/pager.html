@@ -1,0 +1,5 @@
+{% if include.section.children %}{% assign at = -1 %}{% for child in include.section.children %}{% if child.url == page.url %}{% assign at = forloop.index0 %}{% endif %}{% endfor %}{% if at >= 0 %}{% assign p = at | minus: 1 %}{% assign n = at | plus: 1 %}
+<nav class="pager" aria-label="More in {{ include.section.title }}">
+  {% if p >= 0 %}<a class="prev" href="{{ include.section.children[p].url | relative_url }}"><span>&larr; Previous</span>{{ include.section.children[p].title }}</a>{% endif %}
+  {% if include.section.children[n] %}<a class="next" href="{{ include.section.children[n].url | relative_url }}"><span>Next &rarr;</span>{{ include.section.children[n].title }}</a>{% endif %}
+</nav>{% endif %}{% endif %}

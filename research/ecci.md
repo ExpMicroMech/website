@@ -23,7 +23,7 @@ How strongly a crystal backscatters electrons depends on the angle between the b
 
 ## What we bring
 
-The tricky part of ECCI is knowing exactly where the beam is relative to the crystal. We use calibrated electron channelling patterns and [EBSD]({{ '/research/ebsd/' | relative_url }}) to get there, so that defect imaging becomes more routine and more quantitative. It is a lovely bridge between SEM and TEM, and it is earning its keep on metals, minerals and oxide films.
+The tricky part of ECCI is knowing exactly where the beam is relative to the crystal. We use calibrated electron channelling patterns and [EBSD]({{ '/research/ebsd/' | relative_url }}) to get there, so that defect imaging becomes more routine and more quantitative. It is a lovely bridge between SEM and TEM, and it is earning its keep on metals, [minerals and oxide films]({{ '/research/#where' | relative_url }}).
 
 ## Read
 

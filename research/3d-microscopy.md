@@ -31,7 +31,7 @@ We use [gallium and xenon plasma FIB-SEMs]({{ '/research/resources/' | relative_
 
 ## Software
 
-Custom MATLAB and MTEX scripts, Python workflows and Dragonfly for reconstruction, including a ‘2.5D’ parent orientation code.
+Custom MATLAB and MTEX scripts (see our [software]({{ '/software/' | relative_url }})), Python workflows and Dragonfly for reconstruction, including a ‘2.5D’ parent orientation code.
 
 ## Watch
 
