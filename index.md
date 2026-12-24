@@ -32,7 +32,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 </p>
 
 <ul class="facts">
-<li><a href="{{ '/publications/' | relative_url }}"><strong>{{ site.data.publications.journal_papers | default: "130+" }}</strong> <span>papers published to date. Read our work to find out more</span></a></li>
+<li><a href="{{ '/publications/' | relative_url }}"><strong>{{ site.data.publications.journal_papers | default: "130+" }}</strong> <span>Peer reviewed papers published to date.<br>Read our work to find out more.</span></a></li>
 <li><a href="https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs"><strong>Tier 1</strong> <span>Canada Research Chair leading the group. Read the UBC news story</span></a></li>
 <li><strong>UBC + Imperial</strong> <span>research links across Canada and the UK</span></li>
 </ul>
