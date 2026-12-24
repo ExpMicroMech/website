@@ -17,7 +17,7 @@ Awards, scholarships and fellowships received by current and former members of t
 
 - **Dr Ben Britton**: [Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs), UBC
 - **Haroon Qaiser**: Theodore E. Arnold Fellowship, UBC Affiliated Fellowship ([UBC award description](https://tools.students.ubc.ca/award-search/), award no. 4871)
-- **Tianbi Zhang**: [Dean’s Graduate Academic Excellence Award](https://apsc.ubc.ca/students/awards), UBC Faculty of Applied Science
+- **Dr Tianbi Zhang**: [Dean’s Graduate Academic Excellence Award](https://apsc.ubc.ca/students/awards), UBC Faculty of Applied Science
 - **Channing Chen**: [NSERC Undergraduate Student Research Award](https://mtrl.ubc.ca/2026/09/transforming-undergraduate-research-through-nserc-usra/)
 
 ## 2025
