@@ -15,12 +15,12 @@ description: "Electron microscopy and micromechanics research at UBC and Imperia
 ## Seeing how materials really work
 {: .no_toc}
 
-Grains, defects, strain and chemistry shape how a material behaves. We build new ways to see and measure them, mostly with electrons, then use what we learn to make materials better. Stuck on understanding a material? We would like to hear about it.
+From engineering alloys to meteorites, we use microscopy and modelling to work out what shapes how materials behave. Grains, defects, strain and chemistry all play a part. We build new ways to see and measure them, mostly with electrons, then use what we learn to make materials better. Stuck on understanding a material? We would like to hear about it.
 
 ## How we look
 {: #how}
 
-We start with the simplest method that will answer the question, then combine techniques (a correlative approach) to get the full picture. We also push those techniques further with new hardware, software and machine learning.
+We start with the simplest method that will answer the question, then combine techniques (a correlative approach) to get the full picture. We also push them further with new hardware, software and machine learning.
 
 <div class="cards linked">
 <article>
@@ -66,7 +66,7 @@ For stress and dislocation density, see [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' |
 ### Aluminum for lighter vehicles
 
 
-Lighter vehicles go further on a charge. We link processing to microstructure, deformation and fracture, with Professors Warren Poole, Chad Sinclair and Jacqueline Noder, including NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
+Lighter vehicles go further on a charge. With Professors Warren Poole, Chad Sinclair and Jacqueline Noder, we link processing to microstructure, deformation and fracture, including NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
 
 **A place to start**
 
@@ -104,9 +104,9 @@ Tiny domains in thin films can control electrical and magnetic behaviour. We map
 
 <div class="callout" markdown="1">
 
-**And more besides.** Our methods travel well, to titanium, zirconium, steels, nickel superalloys, solders and hard metals.
+**And more besides.** Our methods travel well: titanium, zirconium, steels, nickel superalloys, solders and hard metals.
 
-For more case studies and examples of our work, [check out our publications]({{ '/publications/' | relative_url }}).
+For more case studies and examples, [read our publications]({{ '/publications/' | relative_url }}).
 
 </div>
 
@@ -125,14 +125,14 @@ Ben leads the [Characterization@UBC research cluster](https://characterization.u
 
 ### Shared instruments
 
-Supported by UBC, CFI and the BC Knowledge Development Fund, our instruments are open to academic and industry researchers.
+Our instruments are open to academic and industry researchers, with support from UBC, CFI and the BC Knowledge Development Fund.
 
 </div>
 <div markdown="1">
 
 ### Research funding
 
-Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and NSERC Discovery Grant in data-driven materials characterization (2022–2027).
+Ben holds a Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and an NSERC Discovery Grant in data-driven materials characterization (2022–2027).
 
 </div>
 </div>
@@ -145,7 +145,7 @@ Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microsco
 
 ### Researchers and industry
 
-Bring us the question you are stuck on. We especially enjoy work where a new measurement changes what is possible.
+Stuck on a question? Bring it to us. We especially enjoy work where a new measurement changes what is possible.
 
 [Ways to work together]({{ '/collaborations/' | relative_url }}){: .go}
 
@@ -163,11 +163,11 @@ Like microscopes, code or materials? Ideally all three? Come and join us.
 
 ### Funders and reviewers
 
-See what we have done and the tools we do it with.
+Explore what we have done, and the tools we do it with.
 
 [Publications]({{ '/publications/' | relative_url }}) · [Funding a project together]({{ '/collaborations/#funding-a-project-together' | relative_url }}){: .go}
 
 </article>
 </div>
 
-More: [image gallery]({{ '/gallery/' | relative_url }})
+**See more:** browse our [images and 3D microscopy videos]({{ '/gallery/' | relative_url }}).

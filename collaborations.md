@@ -13,14 +13,14 @@ related: ["/research/", "/research/resources/", "/teaching/"]
 <a href="#consulting">Consulting</a>
 </nav>
 
-Good materials research is a team sport. Here is how to join ours.
+Good materials research is a team sport. Find out how to get started with us.
 
 <div class="cards text work" markdown="1">
 <article markdown="1">
 
 ### Researchers
 
-Stuck on a question? Let's work out a better way to measure it, and look for funding to do it together.
+Stuck on a question? Let's work out a better way to measure it, and find funding to do it together.
 
 [See our research]({{ '/research/' | relative_url }}){: .go}
 
@@ -29,7 +29,7 @@ Stuck on a question? Let's work out a better way to measure it, and look for fun
 
 ### Students and postdocs
 
-Do you enjoy microscopes, code or materials? Even better if it's all three. Come and see what's open.
+Enjoy microscopes, code or materials? Even better if it's all three. See how to get in touch.
 
 [See opportunities]({{ '/people/opportunities/' | relative_url }}){: .go}
 
@@ -47,7 +47,7 @@ We develop new methods, use them to answer questions about real materials, and t
 
 ### Reviewers
 
-Checking our track record? Our papers show what we have done, and our equipment shows what we can do.
+Checking our track record? Read our papers to see what we have done, and browse our equipment to see what we can do.
 
 [Publications]({{ '/publications/' | relative_url }}){: .go} and [equipment]({{ '/research/resources/' | relative_url }}){: .go}
 
@@ -57,7 +57,7 @@ Checking our track record? Our papers show what we have done, and our equipment 
 ## Industry and longer-term projects
 
 - **Commercial characterization:** book through the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/industry-commercial-access/).
-- **Longer-term research:** for work that can be published, we often support it through a graduate studentship in our group.
+- **Longer-term research:** if the work can be published, we often support it through a graduate studentship.
 
 ## Training and courses
 
@@ -65,7 +65,7 @@ We offer one-to-one training in the EM Lab and custom courses for companies, inc
 
 ## Funding a project together
 
-Two common routes can stretch a partner's investment. You can [combine them](https://nserc-crsng.canada.ca/en/funding-opportunity/nserc-alliance-mitacs-accelerate-grants).
+Two common routes can stretch your investment, and you can [combine them](https://nserc-crsng.canada.ca/en/funding-opportunity/nserc-alliance-mitacs-accelerate-grants).
 
 ### NSERC Alliance
 
@@ -85,4 +85,4 @@ These details are summarized as of December 2026. Please check the linked pages 
 
 ## Consulting
 
-Have a materials challenge? We offer one-off and ongoing advice. Please {% include email.html who="ubc" label="get in touch" %} to find out more.
+Have a materials challenge? We offer one-off and ongoing advice, so {% include email.html who="ubc" label="get in touch" %}.
