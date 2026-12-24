@@ -20,4 +20,6 @@
 ## People and outputs
 - [Our Team](https://www.expmicromech.com/people/): Meet Professor Ben Britton and the students and postdocs in our materials characterization group at UBC and Imperial College London.
 - [Publications](https://www.expmicromech.com/publications/): Peer-reviewed papers, preprints, theses, data and software on EBSD, electron microscopy and micromechanics from Ben Britton and the group.
+- [Data](https://www.expmicromech.com/data/): Open research datasets on Zenodo, with example data to try.
+- [Software](https://www.expmicromech.com/software/): AstroEBSD, AstroECP, ParentBOR, MTEX workshop scripts and related tools.
 - [Opportunities](https://www.expmicromech.com/people/opportunities/): Postdoctoral, PhD, Master’s and undergraduate opportunities in electron microscopy and materials engineering at UBC.

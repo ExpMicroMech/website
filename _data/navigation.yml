@@ -15,6 +15,10 @@
     - { title: Equipment, url: /research/resources/ }
 - title: Publications
   url: /publications/
+  children:
+    - { title: Papers, url: /publications/ }
+    - { title: Data, url: /data/ }
+    - { title: Software, url: /software/ }
 - title: People
   url: /people/
   children:

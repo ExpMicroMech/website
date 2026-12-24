@@ -21,8 +21,8 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
 
 <figure class="hero">
-<img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
-<figcaption>Group bowling night, 10 December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Away: Bita, Matt and Allison.</figcaption>
+<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }}" srcset="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }} 900w, {{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }} 1800w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar"></a>
+<figcaption>Electron backscatter diffraction map, revealing the grain structure and crystal orientations of a polycrystalline nickel sample. Micrograph by Ben Britton (Department of Materials Engineering, UBC Vancouver) on the APREO.</figcaption>
 </figure>
 
 <p class="actions">
@@ -108,6 +108,11 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <p><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
 
 ## A place to train and grow
+
+<figure class="hero">
+<img src="{{ '/assets/images/home/group-bowling-2026.jpg' | relative_url }}" alt="Nine members of the group standing together at a bowling alley" width="2000" height="952">
+<figcaption>Group bowling night, 10 December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Away: Bita, Matt and Allison.</figcaption>
+</figure>
 
 <p>Our community brings together postdoctoral researchers, PhD and Master’s students and undergraduates, often co-supervised with colleagues in other research groups. Members learn to run advanced instruments, write their own analysis code and communicate their work.</p>
 

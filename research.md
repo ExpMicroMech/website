@@ -19,11 +19,6 @@ Every material has an internal story: grains, defects, strain, chemistry. Readin
 
 We develop methods (detectors, diffraction analysis, 3D workflows, open code) and apply them to questions that matter to us and our collaborators. If you are struggling to understand a material, we would probably like to hear about it.
 
-<figure class="hero">
-<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }}" srcset="{{ '/assets/images/techniques/ni-ebsd-hero-900.jpg' | relative_url }} 900w, {{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }} 1800w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar"></a>
-<figcaption>Electron backscatter diffraction map, revealing the grain structure and crystal orientations of a polycrystalline nickel sample. Micrograph by Ben Britton (Department of Materials Engineering, UBC Vancouver) on the APREO.</figcaption>
-</figure>
-
 ## How we look
 {: #how}
 
