@@ -36,7 +36,9 @@ RECIPIENT = os.environ.get("REPORT_TO") or "@".join(("ben.britton", "ubc.ca"))
 JOBS = {"pages.yml": None, "medium-feed.yml": 2, "paper-count.yml": 8,
         "past-news.yml": 8, "link-check.yml": 8}
 # DOIs that Crossref lists for this ORCID but that should not be on the site.
-IGNORE_DOIS = set()
+IGNORE_DOIS = {
+    "10.1002/admi.202400515",  # not Ben's paper, although Crossref lists his ORCID
+}
 AGENT = "ExpMicroMech-report/1.0 (+" + SITE + "/)"
 
 
