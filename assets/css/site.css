@@ -286,3 +286,5 @@ button.contact{min-height:44px}
 .team-cards .support a{padding:.8rem 0}
 }
 @media (max-width:360px){.team .page-index{grid-template-columns:repeat(3,auto)}}
+#search{--pf-font:inherit;--pf-text:var(--text);--pf-border-focus:var(--accent-text);--pf-outline-focus:var(--accent-text)}
+#search ol,#search ul{padding-left:0;list-style:none}

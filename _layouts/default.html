@@ -53,12 +53,12 @@
   if(cur){row.scrollLeft+=cur.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+cur.offsetWidth/2;}})();
   </script>
   <div class="page">
-    <main id="content" class="{{ page.class }}">
+    <main id="content" class="{{ page.class }}"{% unless page.url == "/search/" or page.url == "/404.html" %} data-pagefind-body{% endunless %}>
       {% include breadcrumbs.html section=section %}
       <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
       {% if page.summary %}<p class="summary"><strong>In brief:</strong> {{ page.summary }}</p>{% endif %}
       {{ content }}
-      {% include related.html %}
+      <div data-pagefind-ignore>{% include related.html %}</div>
     </main>
     {% include footer.html %}
   </div>

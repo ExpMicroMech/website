@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-  pages: write
+  actions: write
 
 concurrency:
   group: past-news
@@ -38,5 +38,5 @@ jobs:
           git commit -m "Add new Bluesky posts to Past news" news-all.md _data/past_news_state.json
           git pull --rebase
           git push
-          # Commits made by this workflow do not rebuild Pages on their own.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          # Commits made by this workflow do not publish the site on their own.
+          gh workflow run pages.yml --ref main
