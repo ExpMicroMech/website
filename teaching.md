@@ -40,8 +40,6 @@ Get in touch to find out what a course would look like for your team, and what i
 
 This 3-credit course has three modules: additive manufacturing (3D printing), bulk metal forming, and winter sports goods manufacturing (skis and other hardgoods).
 
-**MANU 481: Advanced Manufacturing Processes III**, University of British Columbia (2021 to present).
-
 **MECH 222**: guest lectures on equity, diversity and inclusion (2023 to present), University of British Columbia.
 
 ### Graduate
@@ -56,6 +54,7 @@ Informal teaching through the **Characterization@UBC** Fall and Summer Schools a
 |---|---|---|
 | MANU 458: Manufacturing for Clean Energy | Undergraduate | 2023 to 2025 |
 | MANU 400A: Special Topics, Manufacturing for Clean Energy | Undergraduate | 2022 |
+| MANU 481: Advanced Manufacturing Processes III | Undergraduate | 2021 |
 {: .courses}
 
 ### Imperial College London
