@@ -1,10 +1,12 @@
 ---
-heading: "Seeing how materials perform"
+heading: "Why do materials break?"
 permalink: /
 class: home
 title: "Microscopy and micromechanics research at UBC and Imperial"
 description: "The Experimental Micromechanical Characterization Research Group, led by Professor Ben Britton at UBC with links to Imperial College London, uses EBSD, 3D FIB-SEM, 4D-STEM and more to understand how materials deform and fail."
 ---
+
+<p class="lead">The answer is often hiding in features too small to see by eye. We find new ways to reveal them, from engineering alloys to meteorites, and turn what we see into materials that last.</p>
 
 <nav class="page-index" aria-label="On this page">
 <a href="#latest-news">News</a>
@@ -15,8 +17,6 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <a href="#where-we-work">Where we work</a>
 <a href="#work-with-us">Work with us</a>
 </nav>
-
-<p class="lead">We find new ways to see how materials deform and fail, so they can be designed to do better.</p>
 
 <p>We are the Experimental Micromechanical Characterization Research Group, led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a> at <a href="https://mtrl.ubc.ca/">UBC Materials Engineering</a>, with links to <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
 
