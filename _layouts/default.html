@@ -27,9 +27,11 @@
       <a class="site-title" href="{{ '/' | relative_url }}" title="{{ site.title }}">ExpMicroMech <span>UBC &middot; Imperial</span></a>
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-menu">Menu</button>
       <nav id="main-menu" aria-label="Main">
-        <ul>
+        <ul class="menu">
         {% for item in site.data.navigation %}
-          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif section.title == item.title %} aria-current="true"{% endif %}>{{ item.title }}</a></li>
+          <li{% if item.children %} class="has-sub{% if section.title == item.title %} expanded{% endif %}"{% endif %}><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif section.title == item.title %} aria-current="true"{% endif %}>{{ item.title }}</a>
+          {% if item.children %}<button type="button" class="sub-btn" aria-expanded="{% if section.title == item.title %}true{% else %}false{% endif %}" aria-label="{{ item.title }} pages"></button>
+            <ul class="drop">{% for child in item.children %}<li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>{% endfor %}</ul>{% endif %}</li>
         {% endfor %}
         </ul>
       </nav>
@@ -49,6 +51,7 @@
   function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';}
   b.addEventListener('click',function(){set(!h.classList.contains('open'));});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+  h.querySelectorAll('.sub-btn').forEach(function(s){s.addEventListener('click',function(){s.setAttribute('aria-expanded',s.parentNode.classList.toggle('expanded'));});});
   var row=h.querySelector('.subnav ul'),cur=row&&row.querySelector('[aria-current]');
   if(cur){row.scrollLeft+=cur.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+cur.offsetWidth/2;}})();
   </script>
@@ -58,10 +61,12 @@
       <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
       {% if page.summary %}<p class="summary"><strong>In brief:</strong> {{ page.summary }}</p>{% endif %}
       {{ content }}
-      <div data-pagefind-ignore>{% include related.html %}</div>
+      <div data-pagefind-ignore>{% if page.article and page.section == "Research" %}{% include explore.html %}{% endif %}{% include related.html %}{% include pager.html section=section %}</div>
     </main>
     {% include footer.html %}
   </div>
+  <a class="up" href="#content" hidden>&uarr; Top</a>
+  <script>(function(){var u=document.querySelector('.up');addEventListener('scroll',function(){u.hidden=scrollY<900;},{passive:true});})();</script>
   <script src="{{ '/assets/js/contact.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

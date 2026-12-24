@@ -1,4 +1,5 @@
-# Top menu. "children" appear in the second row when you are inside that section.
+# Menus, site map and previous/next links are all built from this file. "children" appear
+# in the drop-down menus and in the second row when you are inside that section.
 # A page can also join a section with "section: <title>" in its front matter.
 - title: Home
   url: /
@@ -7,12 +8,14 @@
   children:
     - { title: Overview, url: /research/ }
     - { title: EBSD, url: /research/ebsd/ }
+    - { title: HR-EBSD, url: /research/ebsd/hr-ebsd/ }
     - { title: 3D Microscopy, url: /research/3d-microscopy/ }
     - { title: 4D-STEM, url: /research/4d-stem/ }
     - { title: ECCI, url: /research/ecci/ }
     - { title: DIC, url: /research/dic/ }
     - { title: Modelling, url: /research/modelling/ }
     - { title: Equipment, url: /research/resources/ }
+    - { title: Gallery, url: /gallery/ }
 - title: Publications
   url: /publications/
   children:
@@ -27,19 +30,19 @@
     - { title: Awards, url: /people/awards/ }
     - { title: Group Photos, url: /people/photos/ }
     - { title: Code of Conduct, url: /people/code-of-conduct/ }
-    - { title: Resources, url: /people/resources/ }
+    - { title: Group Resources, url: /people/resources/ }
 - title: News & Media
   url: /news/
   children:
-    - { title: News, url: /news/ }
-    - { title: Posts & Past News, url: /news/all/ }
+    - { title: Latest, url: /news/ }
+    - { title: Past News, url: /news/all/ }
     - { title: Blog, url: /blog/ }
-    - { title: Public Engagement & Media, url: /media/ }
+    - { title: Media, url: /media/ }
 - title: Teaching
   url: /teaching/
   children:
-    - { title: Courses, url: /teaching/ }
-    - { title: External Resources, url: /resources/ }
+    - { title: Courses & Training, url: /teaching/ }
+    - { title: Useful Links, url: /resources/ }
 - title: Collaborate
   url: /collaborations/
 - title: Join Us

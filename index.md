@@ -119,7 +119,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <li><strong>Research from the start:</strong> undergraduates join through summer awards, thesis projects and volunteering.</li>
 <li><strong>Shared training:</strong> lecture materials on <a href="{{ '/research/resources/' | relative_url }}#learn-with-us">SEM, FIB, EBSD and EDS</a>.</li>
 <li><strong>A respectful culture:</strong> everyone signs up to our <a href="{{ '/people/code-of-conduct/' | relative_url }}">code of conduct</a>, covering inclusion, mental health, working hours and authorship.</li>
-<li><strong>Where people go:</strong> <a href="{{ '/people/' | relative_url }}">alumni</a> have moved into universities, national laboratories, the energy sector, instrument companies and start-ups.</li>
+<li><strong>Where people go:</strong> <a href="{{ '/people/alumni/' | relative_url }}">alumni</a> have moved into universities, national laboratories, the energy sector, instrument companies and start-ups.</li>
 </ul>
 
 <div class="photo-pair">
@@ -156,5 +156,6 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <li><strong>Visitors:</strong> we accept visiting students, typically via our collaborators, to study and work with us at UBC for a short duration.</li>
 <li><strong>Training:</strong> we offer <a href="{{ '/teaching/' | relative_url }}#electron-microscopy-training">one-to-one microscopy training and custom courses for companies</a>.</li>
 <li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/collaborations/' | relative_url }}">commercial and longer-term projects</a>.</li>
+<li><strong>Open science:</strong> use our <a href="{{ '/data/' | relative_url }}">data</a> and <a href="{{ '/software/' | relative_url }}">software</a>, or browse the <a href="{{ '/gallery/' | relative_url }}">image gallery</a>.</li>
 <li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
 </ul>

@@ -1,5 +1,6 @@
 ---
-title: "External Resources"
+title: "Useful links"
+heading: "Useful links"
 permalink: /resources/
 description: "Useful external links on doing research well, sharing it, and materials and energy."
 related: ["/teaching/", "/research/resources/"]

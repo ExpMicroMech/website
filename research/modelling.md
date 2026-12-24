@@ -23,7 +23,7 @@ Measurements are much more useful when you can predict what you should see. We s
 
 ## What we bring
 
-Open tools that others can check, reuse and improve; dynamical pattern simulation; statistical and machine learning methods for large, correlative datasets; and crystal plasticity and dislocation-based modelling, often with collaborators.
+Open tools that others can check, reuse and improve; [dynamical pattern simulation]({{ '/gallery/' | relative_url }}); statistical and machine learning methods for large, [correlative datasets]({{ '/data/' | relative_url }}); and [crystal plasticity]({{ '/research/dic/' | relative_url }}) and dislocation-based modelling, often with collaborators.
 
 ## Read
 
