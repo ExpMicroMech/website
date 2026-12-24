@@ -42,5 +42,6 @@
   <p><a href="{{ '/site-map/' | relative_url }}">All pages</a></p>
   <p><a href="{{ '/search/' | relative_url }}">Search</a></p>
   <p><a href="#content">Back to top</a></p>
+  {% if site.ometra_id and site.ometra_id != "" %}<p>We count visits with Ometra, without cookies. <a href="https://ometra.io/data-policy">What is collected</a>.</p>{% endif %}
   <p>&copy; Dr Ben Britton {{ site.time | date: "%Y" }}. For further information please {% include email.html who="ubc" label="contact us" %}.<noscript> Contact details are on Ben’s <a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a>.</noscript></p>
 </footer>
