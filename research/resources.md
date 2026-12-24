@@ -56,10 +56,10 @@ For one-to-one training and courses for companies, see [electron microscopy trai
 These notes and outlines come from the postgraduate electron microscopy lecture course at Imperial College London.
 
 <div class="thumbs">
-<a href="https://drive.google.com/file/d/14sCAtsT-0BfmoxCG-2O308wDei7ZG11J/view"><img src="{{ "/assets/images/techniques/tutorial-sem.png" | relative_url }}" alt="SEM lecture notes" loading="lazy"><span>SEM notes</span></a>
-<a href="https://drive.google.com/file/d/1ihQel5wNKCxk2-R7Q4rO5dYOBLvnjchl/view"><img src="{{ "/assets/images/techniques/tutorial-fib.png" | relative_url }}" alt="FIB lecture notes" loading="lazy"><span>FIB notes</span></a>
-<a href="https://drive.google.com/file/d/1_ifgAadOCVADSe_vI1UZ7-gNVkZKw6IB/view"><img src="{{ "/assets/images/techniques/tutorial-ebsd.png" | relative_url }}" alt="EBSD lecture notes" loading="lazy"><span>EBSD notes</span></a>
-<a href="https://drive.google.com/file/d/1wIX5bII9aLO-kMNvXIdgpI7j3JzCH_lt/view"><img src="{{ "/assets/images/techniques/tutorial-eds.png" | relative_url }}" alt="EDS lecture notes" loading="lazy"><span>EDS notes</span></a>
+<a href="https://drive.google.com/file/d/14sCAtsT-0BfmoxCG-2O308wDei7ZG11J/view"><img src="{{ "/assets/images/techniques/tutorial-sem.png" | relative_url }}" alt="Cover of the lecture notes on scanning electron microscopy (SEM)" loading="lazy"><span>SEM notes</span></a>
+<a href="https://drive.google.com/file/d/1ihQel5wNKCxk2-R7Q4rO5dYOBLvnjchl/view"><img src="{{ "/assets/images/techniques/tutorial-fib.png" | relative_url }}" alt="Cover of the lecture notes on focused ion beam (FIB)" loading="lazy"><span>FIB notes</span></a>
+<a href="https://drive.google.com/file/d/1_ifgAadOCVADSe_vI1UZ7-gNVkZKw6IB/view"><img src="{{ "/assets/images/techniques/tutorial-ebsd.png" | relative_url }}" alt="Cover of the lecture notes on electron backscatter diffraction (EBSD)" loading="lazy"><span>EBSD notes</span></a>
+<a href="https://drive.google.com/file/d/1wIX5bII9aLO-kMNvXIdgpI7j3JzCH_lt/view"><img src="{{ "/assets/images/techniques/tutorial-eds.png" | relative_url }}" alt="Cover of the lecture notes on energy dispersive X-ray spectroscopy (EDS)" loading="lazy"><span>EDS notes</span></a>
 </div>
 
 ### [EBSD lecture notes (2021)](https://drive.google.com/file/d/1_ifgAadOCVADSe_vI1UZ7-gNVkZKw6IB/view?usp=sharing) - [video series](https://www.youtube.com/watch?v=OILBV83d0FQ&list=PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT)

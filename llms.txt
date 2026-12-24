@@ -2,12 +2,16 @@
 
 > Materials characterization and micromechanics research led by Professor Ben Britton at the University of British Columbia (Vancouver), with links to Imperial College London.
 
+## Graduate study and collaboration
+- [PhD, Master’s, postdoctoral and undergraduate opportunities](https://www.expmicromech.com/people/opportunities/): how to express interest in joining the group at UBC Materials Engineering.
+- [Research collaboration and industry projects](https://www.expmicromech.com/collaborations/): joint research, characterization, funded partnerships, training and consulting.
+
 ## Techniques
 - [Electron backscatter diffraction](https://www.expmicromech.com/research/ebsd/): EBSD maps the crystal orientation and phases of a material in the scanning electron microscope. Our group, at UBC with links to Imperial College London, uses it in 2D and 3D and develops new analysis methods, including high angular resolution EBSD (HR-EBSD) for elastic strain and dislocation density.
 - [High angular resolution EBSD (HR-EBSD)](https://www.expmicromech.com/research/ebsd/hr-ebsd/): HR-EBSD compares diffraction patterns by cross-correlation to measure small changes in elastic strain and lattice rotation, from which stress and geometrically necessary dislocation density can be estimated. This page explains the method, its history and its limits.
-- [3D microscopy](https://www.expmicromech.com/research/3d-microscopy/): 3D microscopy builds a volume of a material slice by slice. We use [gallium and xenon plasma FIB-SEMs]({{ '/research/resources/' | relative_url }}) for 3D [EBSD]({{ '/research/ebsd/' | relative_url }}), EDS and backscattered electron imaging at UBC, and are developing robotic serial sectioning.
+- [3D microscopy](https://www.expmicromech.com/research/3d-microscopy/): 3D microscopy builds a volume of a material slice by slice. We use [gallium and xenon plasma FIB-SEMs](https://www.expmicromech.com/research/resources/) for 3D [EBSD](https://www.expmicromech.com/research/ebsd/), EDS and backscattered electron imaging at UBC, and are developing robotic serial sectioning.
 - [4D-STEM and advanced detectors](https://www.expmicromech.com/research/4d-stem/): 4D-STEM records a full diffraction pattern at every point the electron beam visits. We develop direct electron detector methods and run 4D-STEM in the SEM at UBC, and our TESCAN TENSOR 100 kV STEM is being installed.
-- [Electron channelling contrast imaging](https://www.expmicromech.com/research/ecci/): ECCI images dislocations, stacking faults and domain boundaries in bulk samples in the scanning electron microscope, without a thin foil. We use calibrated electron channelling patterns and [EBSD]({{ '/research/ebsd/' | relative_url }}) to make it more routine and quantitative.
+- [Electron channelling contrast imaging](https://www.expmicromech.com/research/ecci/): ECCI images dislocations, stacking faults and domain boundaries in bulk samples in the scanning electron microscope, without a thin foil. We use calibrated electron channelling patterns and [EBSD](https://www.expmicromech.com/research/ebsd/) to make it more routine and quantitative.
 - [Digital image correlation](https://www.expmicromech.com/research/dic/): Digital image correlation tracks a surface pattern before and after deformation to map displacement and strain. We use it at high resolution in the SEM to see slip bands and strain near grain boundaries, alongside HR-EBSD and crystal plasticity modelling.
 - [Modelling and software](https://www.expmicromech.com/research/modelling/): We simulate diffraction patterns, write open analysis code and connect experiments to crystal plasticity and dislocation models, so that others can check, reuse and improve the work.
 

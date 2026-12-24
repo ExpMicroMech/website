@@ -2,7 +2,7 @@
 title: "News summary"
 permalink: /news/all/
 section: News & Media
-description: "A short year-by-year summary of group news, 2014 onwards, with links."
+description: "Year-by-year summary of ExpMicroMech research group news since 2014: papers, awards, theses and events, with links."
 related: ["/news/", "/publications/", "/people/awards/"]
 ---
 

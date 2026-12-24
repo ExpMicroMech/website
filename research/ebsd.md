@@ -17,7 +17,7 @@ section: "Research"
 
 ## What is EBSD?
 
-![EBSD map of zirconium with deformation twins]({{ "/assets/images/home/ebsd-zr-twins.png" | relative_url }}){: .float}
+![EBSD map of zirconium with deformation twins]({{ "/assets/images/home/opt/ebsd-zr-twins-full.webp" | relative_url }}){: .float}
 
 In the SEM, electrons scattering from a tilted crystal form a pattern of bands that works like a fingerprint of the lattice. Scan the beam and you get a map of grains, orientations and phases.
 
@@ -51,7 +51,7 @@ See our [software]({{ '/software/' | relative_url }}) and [data]({{ '/data/' | r
 
 Our HR-EBSD code is private and not publicly available, due to commercial sensitivity. If HR-EBSD could help with your research, please get in touch.
 
-![Flow diagram of the HR-EBSD method in steps]({{ "/assets/images/techniques/hr-ebsd-method.png" | relative_url }}){: .narrow}
+![Flow diagram of the HR-EBSD method in steps]({{ "/assets/images/home/opt/hr-ebsd-method-full.webp" | relative_url }}){: .narrow}
 
 ## Background reading
 

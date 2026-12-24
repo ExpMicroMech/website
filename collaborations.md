@@ -15,6 +15,8 @@ related: ["/research/", "/research/resources/", "/teaching/"]
 
 Good materials research is a team sport. Find out how to get started with us.
 
+## Ways to work with us
+
 <div class="cards text work" markdown="1">
 <article markdown="1">
 

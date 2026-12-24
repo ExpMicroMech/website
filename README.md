@@ -60,3 +60,13 @@ A GitHub Action (`.github/workflows/link-check.yml`) runs every Wednesday using 
 ## Visitor statistics
 
 Put the Ometra site ID (the part before `.js` in the tracking snippet) in `ometra_id` in `_config.yml`. This adds the script and a short footer note to every page. Review the numbers by signing in at ometra.io.
+
+## Weekly site report
+
+`.github/workflows/weekly-report.yml` runs `scripts/weekly_report.py` at midday (Vancouver time) every Monday. It checks every page on the live site, internal links, titles, descriptions, alt text, `llms.txt`, the security certificate, the other scheduled jobs, new publications listed under Ben's ORCID and content that is going out of date. The report is saved to `docs/status/latest.md` and posted as a GitHub issue assigned to the site owner (last week's issue is closed). GitHub may start scheduled jobs a little late.
+
+To run it at any time: Actions, then "Weekly site report", then "Run workflow".
+
+### Email delivery
+
+GitHub sends the issue notification to the address in the owner's GitHub notification settings. To have the report sent directly to the UBC address as well, add these under Settings, Secrets and variables, Actions: `SMTP_SERVER`, `SMTP_USERNAME`, `SMTP_PASSWORD` and, if needed, `SMTP_PORT` (default 587), `SMTP_FROM` and `REPORT_TO`. Use an app password for a mail account set up for sending, and never put a password in a file.

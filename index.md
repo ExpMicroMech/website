@@ -3,7 +3,7 @@ heading: "Look\u00a0small. Think\u00a0big. Build\u00a0better."
 permalink: /
 class: home
 title: "Microscopy and micromechanics research at UBC and Imperial"
-description: "The Experimental Micromechanical Characterization Research Group, led by Professor Ben Britton at UBC with links to Imperial College London, uses EBSD, 3D FIB-SEM, 4D-STEM and more to understand how materials deform and fail."
+description: "Professor Ben Britton’s microscopy and micromechanics group at UBC: EBSD, 3D FIB-SEM, 4D-STEM and more. PhD, Master’s and postdoc opportunities, and research collaboration."
 ---
 
 <p class="lead">From engineering alloys to meteorites, we reveal what shapes how materials behave.</p>
@@ -103,7 +103,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 {% include youtube.html id="DjVIjENf8Q4" title="3D EBSD dataset of a steel" %}
 
-<p class="caption">3D EBSD of a steel, 150×150×100 μm³, collected by Dr Ruth Birch at UBC (advised by Dr Ben Britton and Dr Warren Poole). <a href="{{ '/research/3d-microscopy/' | relative_url }}">See more 3D datasets</a>.</p>
+<p class="caption">3D EBSD of a steel, 150×150×100 μm³, collected by Dr Ruth Birch at UBC (advised by Professor Ben Britton and Professor Warren Poole). <a href="{{ '/research/3d-microscopy/' | relative_url }}">See more 3D datasets</a>.</p>
 
 ## Recent publications
 
@@ -133,11 +133,11 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 <div class="photo-pair">
 <figure>
-<img src="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-ubc-2024-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="Group meal in Vancouver" width="600" height="476" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-ubc-2024-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-ubc-2024-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="The UBC group seated around a long restaurant table in Vancouver" width="600" height="476" loading="lazy" decoding="async">
 <figcaption>At UBC, 2024</figcaption>
 </figure>
 <figure>
-<img src="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-imperial-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="Group meal in London" width="600" height="476" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/group-imperial-600.webp' | relative_url }} 600w, {{ '/assets/images/home/opt/group-imperial-900.webp' | relative_url }} 900w" sizes="(max-width: 700px) 100vw, 450px" alt="The Imperial group seated around a long restaurant table in London" width="600" height="476" loading="lazy" decoding="async">
 <figcaption>With the Imperial team, 20 June 2019</figcaption>
 </figure>
 </div>

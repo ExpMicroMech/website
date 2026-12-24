@@ -1,0 +1,43 @@
+name: Weekly site report
+
+on:
+  schedule:
+    - cron: "0 12 * * 1" # midday every Monday
+      timezone: "America/Vancouver"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: weekly-report
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the site and send the report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+        run: python3 scripts/weekly_report.py
+      - name: Keep a copy in the repository
+        if: always()
+        run: |
+          [ -f docs/status/latest.md ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/status/latest.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly site report"
+          git pull --rebase
+          git push
