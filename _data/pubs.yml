@@ -2096,7 +2096,7 @@
     - Jun Jiang
 - id: limbo
   title: Pre-prints (in limbo)
-  note: These preprints are usually orphaned, either because we have moved on, something wasn't quite right, or the review process was too annoying to deal with.
+  note: We haven't published these, because we moved on, something wasn't quite right, or peer review wasn't worth the hassle.
   items:
   - authors:
     - Wenjun Lu

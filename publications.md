@@ -12,15 +12,15 @@ title: "Publications"
 {% assign listed = true %}{% endunless %}{% elsif s.id != "limbo" %}<a href="#{{ s.id }}">{% case s.id %}{% when "under-review" %}Under review{% when "conference" %}Conference{% else %}{{ s.title }}{% endcase %} ({{ s.items.size }})</a>
 {% endif %}{% endfor %}</nav>
 
-<p class="lead">This page brings together our publications and a range of other outputs, including data, software, reports and theses. Science and engineering rely on communicating our ideas, so that others can test them, use them and build on them.</p>
+<p class="lead">Our papers, data, software, reports and theses. We share our work so that others can test it, use it and build on it.</p>
 
-We share what we can for that reason. We also hold private and commercially sensitive intellectual property and tools, which we cannot release into the public domain.
+Some of our tools and intellectual property are private or commercially sensitive, so we can't release them.
 
-Further links to publications can be found via: [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en); [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100); [ORCID](https://orcid.org/0000-0001-5343-9365); [OpenAlex](https://openalex.org/authors/A5045775938).
+**Find free copies:** look for the [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below. These are often the authors' versions.
 
-The [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below often provide free (author's) versions of each manuscript.
+**More listings:** [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en), [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100), [ORCID](https://orcid.org/0000-0001-5343-9365) and [OpenAlex](https://openalex.org/authors/A5045775938).
 
-<p>Names of group trainees are shown in <strong>bold</strong>.</p>
+<p>Group trainees are shown in <strong>bold</strong>.</p>
 
 {% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
 {% for s in site.data.pubs %}
