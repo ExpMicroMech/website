@@ -1,13 +1,13 @@
 ---
 title: "Opportunities"
 permalink: /people/opportunities/
-description: "Postdoctoral, PhD, Masters and undergraduate opportunities in electron microscopy and materials engineering at UBC."
+description: "Postdoctoral, PhD, Master’s and undergraduate opportunities in electron microscopy and materials engineering at UBC."
 related: ["/research/", "/people/", "/people/code-of-conduct/"]
 ---
 
 <nav class="page-index" aria-label="On this page">
 <a href="#postdoctoral-fellows">Postdocs</a>
-<a href="#phd-and-masters-students">PhD &amp; Masters</a>
+<a href="#phd-and-masters-students">PhD &amp; Master’s</a>
 <a href="#undergraduate-students">Undergrads</a>
 <a href="#before-you-write">Before you write</a>
 </nav>
@@ -38,7 +38,7 @@ Please contact us well before the funder's deadline. Use the email subject **"In
 
 {% include email.html who="ubc" label="Email Professor Britton" %}
 
-<h2 id="phd-and-masters-students">PhD and Masters students</h2>
+<h2 id="phd-and-masters-students">PhD and Master’s students</h2>
 
 We tend to recruit **one or two graduate students each year**. Current interests include:
 
@@ -48,11 +48,11 @@ We tend to recruit **one or two graduate students each year**. Current interests
 
 ### Eligibility
 
-You must be eligible for a Masters (MASc or MSc) or PhD in Materials Engineering at UBC. Check the entry requirements with the Faculty of Graduate and Postdoctoral Studies:
+You must be eligible for a Master’s (MASc or MSc) or PhD in Materials Engineering at UBC. Check the entry requirements with the Faculty of Graduate and Postdoctoral Studies:
 
 - [MASc in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-materials-engineering), usually for applicants with an engineering degree.
 - [MSc in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-materials-engineering), usually for applicants with a science degree.
-- [PhD in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-materials-engineering), which normally requires a Masters degree.
+- [PhD in Materials Engineering](https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-materials-engineering), which normally requires a Master’s degree.
 
 The Department of Materials Engineering describes its [programs and minimum funding](https://mtrl.ubc.ca/graduate/). Please get in touch with us before you [apply to UBC](https://www.grad.ubc.ca/prospective-students/application-admission/apply-online). Use a clear subject, such as "Interest in PhD position" or "Interest in MASc position".
 

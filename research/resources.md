@@ -62,7 +62,7 @@ These notes and outlines come from the postgraduate electron microscopy lecture 
 <a href="https://drive.google.com/file/d/1wIX5bII9aLO-kMNvXIdgpI7j3JzCH_lt/view"><img src="{{ "/assets/images/techniques/tutorial-eds.png" | relative_url }}" alt="EDS lecture notes" loading="lazy"><span>EDS notes</span></a>
 </div>
 
-### [EBSD (2021 Notes)](https://drive.google.com/file/d/1_ifgAadOCVADSe_vI1UZ7-gNVkZKw6IB/view?usp=sharing) - [YouTube Video Series (NEW for 2021)](https://www.youtube.com/watch?v=OILBV83d0FQ&list=PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT)
+### [EBSD lecture notes (2021)](https://drive.google.com/file/d/1_ifgAadOCVADSe_vI1UZ7-gNVkZKw6IB/view?usp=sharing) - [video series](https://www.youtube.com/watch?v=OILBV83d0FQ&list=PLo_ZiAxtCLkqaujdC4pnAF7_rmQ0bPiqT)
 
 * What can EBSD tell you?
 * EBSD & Crystal Orientations (ft. basic crystallography)
@@ -75,7 +75,7 @@ These notes and outlines come from the postgraduate electron microscopy lecture 
 
 [EBSD lecture for Microscopy Society of Canada / McGill Training School](https://drive.google.com/file/d/1kHRUnydqIcmlHVbgnNA_pp60-AcspJIc/view?usp=sharing)
 
-### [SEM (2020 notes)](https://drive.google.com/file/d/14sCAtsT-0BfmoxCG-2O308wDei7ZG11J/view?usp=sharing) - [YouTube for Recording](https://youtu.be/h3Z2RTAlZSU)
+### [SEM lecture notes (2020)](https://drive.google.com/file/d/14sCAtsT-0BfmoxCG-2O308wDei7ZG11J/view?usp=sharing) - [recording](https://youtu.be/h3Z2RTAlZSU)
 
 * Resolution limits
 * Electron interactions
@@ -85,7 +85,7 @@ These notes and outlines come from the postgraduate electron microscopy lecture 
 * Alignment
 * Sample preparation
 
-### Focused Ion Beam (FIB) - (2026)
+### Focused ion beam (FIB) (2026)
 
 The lectures are broken into 7 sections:
 
@@ -101,7 +101,7 @@ The lecture videos can be found [here on YouTube](https://www.youtube.com/playli
 
 The lecture slides can be found [here as a PDF](https://drive.google.com/file/d/1ihQel5wNKCxk2-R7Q4rO5dYOBLvnjchl/view).
 
-### [EDS/EDX (2020 Notes)](https://drive.google.com/file/d/1wIX5bII9aLO-kMNvXIdgpI7j3JzCH_lt/view?usp=sharing) - [YouTube for Recording](https://youtu.be/vBu9Xzc1TgE)
+### [EDS/EDX lecture notes (2020)](https://drive.google.com/file/d/1wIX5bII9aLO-kMNvXIdgpI7j3JzCH_lt/view?usp=sharing) - [recording](https://youtu.be/vBu9Xzc1TgE)
 
 * EDX fundamentals
 * Formation of K, L and M lines

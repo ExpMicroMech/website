@@ -60,7 +60,7 @@
     role: Research associate
     institution: Imperial College London
     years: 2014–2016
-    about: Strain rate sensitivity in titanium alloys, using micropillar compression. Co-supervised with Prof Fionn Dunne.
+    about: Strain rate sensitivity in titanium alloys, using micropillar compression. Co-supervised with Professor Fionn Dunne.
     now: Professor, Incheon National University
     link: https://sites.google.com/view/ammclab
     label: Research group
@@ -68,7 +68,7 @@
     role: Research associate
     institution: Imperial College London
     years: 2013–2015
-    about: Fatigue crack initiation and high-resolution digital image correlation. Co-supervised with Prof Fionn Dunne.
+    about: Fatigue crack initiation and high-resolution digital image correlation. Co-supervised with Professor Fionn Dunne.
     now: Senior Lecturer (Associate Professor), Imperial College London
     link: https://profiles.imperial.ac.uk/jun.jiang
     label: Imperial profile
@@ -238,7 +238,7 @@
     about: EBSD characterization of heterogeneous microstructures in zirconium alloys.
     now: Higher Research Scientist, National Physical Laboratory, UK
     thesis: https://doi.org/10.25560/55106
-- title: Masters
+- title: Master’s
   id: masters
   people:
   - name: Ebru Karakurt Uluscu
@@ -359,7 +359,7 @@
     link: https://www.linkedin.com/in/grace-l-1a9633153/
     label: LinkedIn
   - name: Jiahui Dong
-    role: Masters
+    role: Master’s
     institution: Imperial College London
     years: '2017'
     about: DIC methods for high-resolution strain analysis.
@@ -526,7 +526,7 @@
     institution: UBC
     years: 2025–2026
     about: Machine learning for microstructural analysis using ECCI.
-    now: Masters researcher with our group
+    now: Master’s researcher with our group
     link: /people/
     label: Current team
   - name: Adam Weatherhog
