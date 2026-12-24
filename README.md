@@ -52,3 +52,7 @@ A GitHub Action (`.github/workflows/past-news.yml`) runs every Monday. It adds n
 ## People photos
 
 Add a square picture (about 400 × 400 pixels, JPG) to `assets/images/people/mugshots/`, named after the person, for example `ruth-birch.jpg`. It replaces the generic image automatically. Names and links are in `_data/team.yml`.
+
+## Weekly link check
+
+A GitHub Action (`.github/workflows/link-check.yml`) runs every Wednesday using `scripts/check_links.py`. A link that returns 404/410, or whose domain no longer exists, on two checks a week apart is replaced with the newest copy in the Internet Archive's Wayback Machine. DOI links are never replaced. Anything replaced, or needing a person, is reported in a GitHub issue called "Link check report"; the full list for each run is on the run's summary page in Actions. Generated data such as the publication list is not edited.
