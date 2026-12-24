@@ -3,6 +3,8 @@ description: Experimental micromechanics and materials characterization research
 lang: en-CA
 markdown: kramdown
 theme: null
+# Visitor statistics (Ometra). Paste the site ID from your tracking snippet; leave empty to switch off.
+ometra_id: ""
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
