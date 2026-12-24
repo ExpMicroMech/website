@@ -47,7 +47,7 @@ The totals on the Teaching page come from `_data/youtube.json`. They are a Decem
 
 ## Past news from Bluesky
 
-A GitHub Action (`.github/workflows/past-news.yml`) runs every Monday. It adds new posts from @expmicromech.com (no replies or reposts) to Past news in `news-all.md`, as dated, text-only lines with a "Read more" link. You can edit or delete those lines; they are not added again. `_data/past_news_state.json` records the latest post already handled. To run it straight away, open Actions > "Add Bluesky posts to Past news" > Run workflow.
+A GitHub Action (`.github/workflows/past-news.yml`) runs every Monday. It adds new posts from @expmicromech.com (no replies or reposts) to the year lists on the News summary page (`news-all.md`), as dated, text-only lines with a "Read more" link. Trim or fold them into the summary from time to time. You can edit or delete those lines; they are not added again. `_data/past_news_state.json` records the latest post already handled. To run it straight away, open Actions > "Add Bluesky posts to Past news" > Run workflow.
 
 ## People photos
 

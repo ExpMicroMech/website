@@ -35,7 +35,7 @@
   url: /news/
   children:
     - { title: Latest, url: /news/ }
-    - { title: Past News, url: /news/all/ }
+    - { title: News Summary, url: /news/all/ }
     - { title: Blog, url: /blog/ }
     - { title: Media, url: /media/ }
 - title: Teaching

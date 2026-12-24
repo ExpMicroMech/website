@@ -8,7 +8,7 @@ related: ["/publications/", "/media/", "/blog/"]
 
 <nav class="page-index" aria-label="On this page">
 <a href="#latest-posts">Latest posts</a>
-<a href="{{ '/news/all/' | relative_url }}#past-news">Past news</a>
+<a href="{{ '/news/all/' | relative_url }}#past-news">News summary</a>
 <a href="{{ '/blog/' | relative_url }}">Blog</a>
 <a href="{{ '/media/' | relative_url }}">Media</a>
 </nav>
@@ -23,6 +23,6 @@ related: ["/publications/", "/media/", "/blog/"]
 <p>See our latest posts on <a href="https://bsky.app/profile/expmicromech.com">Bluesky</a>.</p>
 </div>
 
-<p><a class="button" href="{{ '/news/all/' | relative_url }}">More posts and past news</a></p>
+<p><a class="button" href="{{ '/news/all/' | relative_url }}">Summary of past news</a></p>
 
 <script src="{{ '/assets/js/feed.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
