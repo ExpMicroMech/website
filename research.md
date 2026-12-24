@@ -106,6 +106,8 @@ Tiny domains in thin films can control electrical and magnetic behaviour. We map
 
 **And more besides.** Our methods travel well, to titanium, zirconium, steels, nickel superalloys, solders and hard metals.
 
+For more case studies and examples of our work, [check out our publications]({{ '/publications/' | relative_url }}).
+
 </div>
 
 ## Part of something bigger
