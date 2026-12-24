@@ -363,6 +363,21 @@
   numbering: journal
   items:
   - authors:
+    - Andre Klinger
+    - Oscar Strobl
+    - Hannes Michaels
+    - Michael Kress
+    - Nemanja Martic
+    - Anna Maltenberger
+    - Ben Britton
+    - Andrew Belletti
+    - Rüdiger-A. Eichel
+    - Guenter Schmid
+    title: Transport of Hydrogen Through Anion Exchange Membranes in Water Electrolysis
+    journal: Advanced Materials Interfaces
+    doi: 10.1002/admi.202400515
+    year: 2024
+  - authors:
     - Tianhong Gu
     - Yilun Xu
     - Christopher M. Gourlay
@@ -1007,7 +1022,7 @@
     - Siyang Wang
     - Vivian Tong
     - Ben Britton
-    title: 'Short Communication: The effect of cooling rate and grain size on hydride formation in Zircaloy-4'
+    title: 'Short Communication: The effect of cooling rate and grain size on hydride microstructure in Zircaloy-4'
     journal: Journal of Nuclear Materials
     preprint: https://arxiv.org/abs/1807.11927
     doi: 10.1016/j.jnucmat.2018.11.011

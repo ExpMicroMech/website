@@ -29,7 +29,7 @@ SKIP_DIRS = {".git", ".github", "docs", "scripts", "vendor", "_site", "assets", 
 # Rebuilt by other jobs, so edits here would be overwritten.
 GENERATED = {"publications.json", "medium.json", "youtube.json",
              "past_news_state.json", "link_check_state.json"}
-SKIP_HOSTS = ("expmicromech.com", "web.archive.org", "fonts.googleapis.com",
+SKIP_HOSTS = ("expmicromech.com", "ometra.io", "web.archive.org", "fonts.googleapis.com",
               "fonts.gstatic.com", "schema.org", "localhost", "public.api.bsky.app")
 PERMANENT = ("doi.org", "dx.doi.org", "hdl.handle.net")
 URL = re.compile(r"""https?://(?:[^\s"'<>()\[\]{}|\\`]|\([^\s"'<>()]*\))+""")

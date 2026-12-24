@@ -24,32 +24,32 @@ We start with the simplest method that will answer the question, then combine te
 
 <div class="cards linked">
 <article>
-<img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
+<img src="{{ '/assets/images/home/opt/ebsd-zr-twins-600.webp' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
 <h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
 <p>Crystal orientations, phases, elastic strain and defects.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
+<img src="{{ '/assets/images/home/opt/3d-ebsd-steel-600.webp' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
 <h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
 <p>The shape and connectivity of features, slice by slice.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
+<img src="{{ '/assets/images/home/opt/4d-stem-404.webp' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
 <h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
 <p>Nanoscale structure from diffraction, with direct electron detectors.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
+<img src="{{ '/assets/images/home/opt/ecci-defects-600.webp' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
 <h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast imaging</a></h3>
 <p>Individual dislocations and domains in bulk samples.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/techniques/dic-slip-bands-card.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
+<img src="{{ '/assets/images/home/opt/dic-slip-bands-card-420.webp' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
 <p>Where strain localizes as a material deforms.</p>
 </article>
 <article>
-<img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
+<img src="{{ '/assets/images/home/opt/zr-diffraction-pattern-600.webp' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
 <h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
 <p>Pattern simulation, crystal plasticity and open tools such as AstroEBSD.</p>
 </article>

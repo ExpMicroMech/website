@@ -108,8 +108,8 @@ th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px 
 .photo-card figcaption{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:.75rem 2rem;padding:1.1rem 1.25rem;text-align:left}
 .photo-card h3{margin:0 0 .25rem;font-size:1.15rem}
 .photo-card p{margin:0;line-height:1.5}
-.photo-card .meta{font-size:.9rem;opacity:.7}
-.photo-card .note{margin-top:.4rem;font-size:.9rem;opacity:.7}
+.photo-card .meta{font-size:.9rem;opacity:.95}
+.photo-card .note{margin-top:.4rem;font-size:.9rem;opacity:.95}
 @media (max-width:640px){.photo-card figcaption{grid-template-columns:1fr}}
 /* Current team */
 .jump{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:1.25rem 0;padding:0;font-size:.95rem}
