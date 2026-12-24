@@ -382,3 +382,24 @@ button.contact{min-height:44px}
   footer .sitemap>div.sec{grid-column:auto;padding:0}
   footer .sitemap>.sec ul{display:none}
 }
+
+/* Teaching tables: identical columns on every table, stacked on phones */
+table.courses{table-layout:fixed;overflow-wrap:normal}
+.courses th:nth-child(2){width:15rem}
+.courses th:nth-child(3){width:7.5rem}
+.courses th:first-child,.courses td:first-child{padding-left:0}
+.courses th:last-child,.courses td:last-child{padding-right:0}
+.courses td:nth-child(3){white-space:nowrap}
+@media (min-width:601px) and (max-width:900px){
+  .courses th:nth-child(2){width:11.5rem}
+  .courses th:nth-child(3){width:6.5rem}
+}
+@media (max-width:600px){
+  table.courses,.courses tbody{display:block}
+  .courses thead{display:none}
+  .courses tr{display:flex;flex-wrap:wrap;column-gap:.4rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .courses td{display:block;border:0;padding:0;font-size:.9rem;color:var(--muted)}
+  .courses td:first-child{flex:0 0 100%;font-size:1rem;color:var(--text)}
+  .courses td:nth-child(3):not(:empty)::before{content:"· "}
+  .courses td:empty{display:none}
+}
