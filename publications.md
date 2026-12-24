@@ -7,6 +7,11 @@ title: "Publications"
 ---
 
 {% assign number = 0 %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% assign number = number | plus: s.items.size %}{% endif %}{% endfor %}
+<picture class="wordcloud">
+<source media="(max-width:600px)" srcset="{{ '/assets/images/wordcloud-narrow.webp' | relative_url }}" width="900" height="820">
+<img src="{{ '/assets/images/wordcloud-wide.webp' | relative_url }}" width="2000" height="620" alt="Word cloud of our publication titles and abstracts. The largest words include deformation, EBSD, microstructure, grain, slip, dislocation, pattern, alloy, strain, phase and stress.">
+</picture>
+
 <nav class="page-index" aria-label="On this page">
 {% assign listed = false %}{% for s in site.data.pubs %}{% if s.numbering == "journal" %}{% unless listed %}<a href="#peer-reviewed">Peer reviewed ({{ number }})</a>
 {% assign listed = true %}{% endunless %}{% elsif s.id != "limbo" %}<a href="#{{ s.id }}">{% case s.id %}{% when "under-review" %}Under review{% when "conference" %}Conference{% else %}{{ s.title }}{% endcase %} ({{ s.items.size }})</a>

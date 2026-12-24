@@ -403,3 +403,6 @@ table.courses{table-layout:fixed;overflow-wrap:normal}
   .courses td:nth-child(3):not(:empty)::before{content:"· "}
   .courses td:empty{display:none}
 }
+
+.wordcloud{display:block;margin:0 0 1.25rem}
+.wordcloud img{display:block;width:100%;height:auto}
