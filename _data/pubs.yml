@@ -1889,6 +1889,40 @@
   numbering: own
   items:
   - authors:
+    - M. Haroon Qaiser
+    - Callum Abraham
+    - Renelle Dubosq
+    - Ben Britton
+    title: Advancing Electron Channeling Contrast Imaging (ECCI) Based Crystallographic Defect Analysis in Natural Materials Using AstroECP for Electron Channeling Pattern (ECP) Indexing
+    journal: Microscopy and Microanalysis
+    year: 2026
+    doi: 10.1093/mam/ozag053.963
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Ruth M. Birch
+    - Warren Poole
+    - Ben Britton
+    title: Large Volume pFIB-SEM 3D Analysis of Variants and Prior Austenite Grain Structures in Steels
+    journal: Microscopy and Microanalysis
+    year: 2026
+    doi: 10.1093/mam/ozag053.127
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Eric V. Woods
+    - Christoph Wigge
+    - Yujun Zhao
+    - Rene de Kloe
+    - Stefan Zaefferer
+    - Tim M. Schwarz
+    - Ben Britton
+    - Baptiste Gault
+    title: 'EBSD of Vitrified Cryo-TEM Specimens: Grid Quality Assessment Step for Cryo-TEM for Lamella and APT Specimen Preparation'
+    journal: Microscopy and Microanalysis
+    year: 2026
+    doi: 10.1093/mam/ozag053.971
+  - authors:
     - Ben Britton
     - Ismail El Baggari
     - Anette von der Handt
@@ -1917,6 +1951,38 @@
     doi: 10.1088/1757-899x/1350/1/012003
     trainees:
     - M. Haroon Qaiser
+  - authors:
+    - Zeyu Wan
+    - Saeid Kamal
+    - M. Haroon Qaiser
+    - Yun-Cheng Yang
+    - Ben Britton
+    - Chao-Hsin Wu
+    - Guangrui Xia
+    title: Power Dependence of Photoluminescence Emission in Partial VCSEL on Bulk GaAs and Ge Substrates
+    journal: 2025 Photonics North (PN)
+    year: 2025
+    doi: 10.1109/pn66844.2025.11097171
+    trainees:
+    - M. Haroon Qaiser
+  - authors:
+    - Ben Britton
+    - Ruth M. Birch
+    title: “4D SEM” aka EBSD – Lessons Learned & Opportunities Presented
+    journal: Microscopy and Microanalysis
+    year: 2025
+    doi: 10.1093/mam/ozaf048.061
+    trainees:
+    - Ruth M. Birch
+  - authors:
+    - Tianbi Zhang
+    - Ben Britton
+    title: Exploring the Challenges and Opportunities in using Compact Direct Electron Detectors for Electron Backscatter Diffraction (EBSD)
+    journal: Microscopy and Microanalysis
+    year: 2025
+    doi: 10.1093/mam/ozaf048.283
+    trainees:
+    - Tianbi Zhang
   - authors:
     - Ruth M. Birch
     - Ben Britton
@@ -2760,6 +2826,15 @@
     trainees:
     - Giorgio Sernicola
   - authors:
+    - Zhen Zhang
+    - Tea-Sung Jun
+    - Ben Britton
+    - Fionn P. E. Dunne
+    title: Determination of Ti-6242 α and β slip properties using micro-pillar test and computational crystal plasticity
+    journal: Zenodo
+    year: 2016
+    doi: 10.5281/zenodo.56353
+  - authors:
     - Ayan Bhowmik
     - Igor P. Dolbnya
     - Ben Britton
@@ -2776,6 +2851,14 @@
     doi: 10.5281/zenodo.47061
     trainees:
     - Giorgio Sernicola
+  - authors:
+    - Tea-Sung Jun
+    - David E. J. Armstrong
+    - Ben Britton
+    title: Data for "Investigation of local strain rate sensitivity in dual-phase Ti alloys by nanoindentation"
+    journal: Zenodo
+    year: 2015
+    doi: 10.5281/zenodo.32145
   - authors:
     - Tiantian Zhang
     - Jun Jiang
