@@ -75,7 +75,7 @@ The literature suggests that HR-EBSD is now used more widely, but major challeng
 ## Learn more
 
 - [EBSD tutorial paper](https://doi.org/10.1016/j.matchar.2016.04.008) on crystal orientations (open access), with MATLAB and Python code (the original download is no longer online)
-- MTEX 2018 workshop: [slides](https://www-user.tu-chemnitz.de/~rahi/mtexWorkshop18/presentations/britton.pdf) and [demonstration code](https://www-user.tu-chemnitz.de/~rahi/download/mtexWorkshop2018/)
+- MTEX 2018 workshop: [slides](https://web.archive.org/web/20240424101107/https://www-user.tu-chemnitz.de/~rahi/mtexWorkshop18/presentations/britton.pdf)
 - RMS EBSD 2016 workshop: [notes](https://drive.google.com/file/d/0BzcVPW0PZrI9b0d2ZU84cEFkMGM/view?usp=drive_link&resourcekey=0-gOPTo66Nd2Zl586V4qr5UA)
 
 ## References

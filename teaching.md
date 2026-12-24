@@ -44,7 +44,7 @@ This 3-credit course has three modules: additive manufacturing (3D printing), bu
 
 ### Graduate
 
-Informal teaching through the **Characterization @ UBC** Fall and Summer Schools and Clinics. This includes co-organizing a three-day fall school that trained 80 delegates in materials characterization.
+Informal teaching through the **Characterization@UBC** Fall and Summer Schools and Clinics. This includes co-organizing a three-day fall school that trained 80 delegates in materials characterization.
 
 ## Past Teaching
 

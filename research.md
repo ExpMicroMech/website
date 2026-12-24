@@ -94,7 +94,7 @@ You can also start from what you want to know.
 ### Aluminum for automotive and next-generation electric vehicles
 
 
-Aluminum alloys make vehicles lighter, so they go further on the same battery. With Professors Warren Poole, Chad Sinclair, and Jacqueline Noder, we study how processing sets the microstructure of extruded and wrought alloys, and how that controls deformation and fracture, including through NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
+Aluminum alloys make vehicles lighter, so they go further on the same battery. With Professors Warren Poole, Chad Sinclair and Jacqueline Noder, we study how processing sets the microstructure of extruded and wrought alloys, and how that controls deformation and fracture, including through NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
 
 **A place to start**
 
@@ -160,7 +160,7 @@ Supported by UBC, the Canada Foundation for Innovation and the BC Knowledge Deve
 
 ### Research funding
 
-Support includes Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025-2032) and NSERC Discovery Grant in Advances in Data Driven Quantitative Materials Characterization (2022-2027).
+Support includes Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and NSERC Discovery Grant in Advances in Data Driven Quantitative Materials Characterization (2022–2027).
 
 </div>
 </div>

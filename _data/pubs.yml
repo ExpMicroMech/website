@@ -1341,8 +1341,6 @@
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/31250
-    - label: Code
-      url: https://drive.google.com/open?id=0BzcVPW0PZrI9UzFBNnVSSHlkMGc
     year: 2016
     trainees:
     - Jun Jiang
@@ -2149,7 +2147,7 @@
     - Brian Patton
     title: 'Equality, diversity and inclusion in 2019: the good, the bad and the bigoted'
     journal: Royal Society, In Verba blog
-    url: https://blogs.royalsociety.org/in-verba/2019/10/29/equality-diversity-and-inclusion-in-2019-the-good-the-bad-and-the-bigoted/
+    url: https://web.archive.org/web/20201025052710/https://blogs.royalsociety.org/in-verba/2019/10/29/equality-diversity-and-inclusion-in-2019-the-good-the-bad-and-the-bigoted/
     year: 2019
   - authors:
     - Rachel A. Oliver
@@ -2164,7 +2162,7 @@
     - Laurie Winkless
     title: 'Lab Profile: Dr Ben Britton'
     journal: Materials Today
-    url: https://www.materialstoday.com/lab-profile-dr-ben-britton/
+    url: https://web.archive.org/web/20240625094151/https://www.materialstoday.com/lab-profile-dr-ben-britton/
   - authors:
     - Ben Britton
     title: Get Talking - Pride in STEM
@@ -2439,7 +2437,7 @@
     title: 'Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics'
     journal: Zenodo
     year: 2022
-    doi: 10.5281/zenodo.7039031
+    url: https://zenodo.org/records/7039031
     trainees:
     - Tianhong Gu
   - authors:

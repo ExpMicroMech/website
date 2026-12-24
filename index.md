@@ -109,7 +109,7 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 ## A place to train and grow
 
-<p>Our community brings together postdoctoral researchers, PhD and Masters students and undergraduates, often co-supervised with colleagues in other research groups. Members learn to run advanced instruments, write their own analysis code and communicate their work.</p>
+<p>Our community brings together postdoctoral researchers, PhD and Master’s students and undergraduates, often co-supervised with colleagues in other research groups. Members learn to run advanced instruments, write their own analysis code and communicate their work.</p>
 
 <ul>
 <li><strong>Research from the start:</strong> undergraduates join through summer awards, thesis projects and volunteering.</li>

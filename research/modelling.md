@@ -33,4 +33,4 @@ Open tools that others can check, reuse and improve; dynamical pattern simulatio
 
 ## Software
 
-[Our GitHub organization](https://github.com/ExpMicroMech). We work with a variety of partners, especially for crystal plasticity simulations. We have experience using DAMASK and a Crystal Plasticity Framework in ABAQUS (together with Prof Fionn Dunne, Imperial College London). We have also used a dislocation dynamics toolkit developed by Prof Daniel Balint (Imperial College London) and Prof Edmund Tarleton (University of Oxford).
+[Our GitHub organization](https://github.com/ExpMicroMech). We work with a variety of partners, especially for crystal plasticity simulations. We have experience using DAMASK and a Crystal Plasticity Framework in ABAQUS (together with Professor Fionn Dunne, Imperial College London). We have also used a dislocation dynamics toolkit developed by Professor Daniel Balint (Imperial College London) and Professor Edmund Tarleton (University of Oxford).

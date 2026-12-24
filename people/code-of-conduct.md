@@ -436,7 +436,7 @@ You can raise a concern with me. I will treat it as discreetly as possible, alth
 
 I am also the Department’s Associate Head (Graduates) and a Graduate Advisor. If your concern involves me, or you would rather not speak to me, you do not have to. You can go directly to:
 
-- Another graduate advisor (for example, Dr. Wenying Liu) or the Head of the Department of Materials Engineering. See the [department directory](https://mtrl.ubc.ca/department/faculty-staff/).
+- Another graduate advisor (for example, Dr Wenying Liu) or the Head of the Department of Materials Engineering. See the [department directory](https://mtrl.ubc.ca/department/faculty-staff/).
 
 - A faculty member you trust, for example Professor Warren Poole or Professor Chad Sinclair.
 
