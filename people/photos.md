@@ -45,20 +45,20 @@ related: ["/people/", "/people/alumni/"]
 </figure>
 
 <figure class="photo-card">
+<a href="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" aria-label="View full-size photo: Engineering Alloys Summer Party"><img src="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" alt="Group members at the Engineering Alloys Summer Party" width="1280" height="720" loading="lazy"></a>
+<figcaption>
+<div><h3>Engineering Alloys Summer Party</h3>
+<p class="meta"><time datetime="2021">Summer 2021</time> · Imperial College London</p></div>
+<div><p><strong>From left:</strong> Sarah, Ning, Yusen, Mitra, Ruth and Jiyu</p></div>
+</figcaption>
+</figure>
+
+<figure class="photo-card">
 <a href="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" aria-label="View full-size photo: Imperial group meal"><img src="{{ '/assets/images/home/group-imperial.jpg' | relative_url }}" alt="The Imperial group seated around a long restaurant table" width="1920" height="1523" loading="lazy"></a>
 <figcaption>
 <div><h3>Imperial group meal</h3>
 <p class="meta"><time datetime="2019-06-20">20 June 2019</time> · London</p></div>
 <div><p><strong>From left, clockwise around the table:</strong> Ruth, Suki, Chris, Tom, Ben, Simon, Alex, Guillaume, Jim, Siyang, Yi, Yusen, Theo, Alessandro, Tianhong, Thibaut, Jack and Dafni</p></div>
-</figcaption>
-</figure>
-
-<figure class="photo-card">
-<a href="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" aria-label="View full-size photo: Engineering Alloys Summer Party"><img src="{{ '/assets/images/people/group-summer-party.jpg' | relative_url }}" alt="Group members at the Engineering Alloys Summer Party" width="1280" height="720" loading="lazy"></a>
-<figcaption>
-<div><h3>Engineering Alloys Summer Party</h3>
-<p class="meta"><time datetime="2017-08-17">17 August 2017</time> · Imperial College London</p></div>
-<div><p><strong>From left:</strong> Sarah, Ning, Yusen, Mitra, Ruth and Jiyu</p></div>
 </figcaption>
 </figure>
 
