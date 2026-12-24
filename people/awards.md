@@ -25,7 +25,7 @@ Awards, scholarships and fellowships received by current and former members of t
 - **Graeme Francolini**: [Vanier Canada Graduate Scholarship](https://mtrl.ubc.ca/2025/07/meet-the-vanier-scholar-graeme-francolini/)
 - **Graeme Francolini**: [John S. Nadeau Memorial Scholarship](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/01/ResearchShowcase_Program_2026.pdf)
 - **Haroon Qaiser**: [John S. Nadeau Memorial Scholarship](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/01/ResearchShowcase_Program_2026.pdf)
-- **Graeme Hanks**: Undergraduate Research Student Award
+- **Graeme Hanks**: NSERC Undergraduate Student Research Award
 
 ## 2024
 
