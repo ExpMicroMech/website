@@ -256,7 +256,7 @@ All research follows UBC’s [Scholarly Integrity Policy (SC6)](https://responsi
 
 ## 9\. Data management, IT and security {#data-management-it-and-security}
 
-The [ExpMicroMech Data Storage guide](https://expmicromech.github.io/website/assets/files/ExpMicroMech-Data-Storage-and-Management.docx) (version 2.1, 23 December 2026) is the parent document for how we name, store, back up, keep and share data. This section summarizes it. For data management, follow the guide if the two differ; UBC policy and funder or collaborator agreements take priority over both.
+The [ExpMicroMech Data Storage guide]({{ '/assets/files/ExpMicroMech-Data-Storage-and-Management.docx' | relative_url }}) (version 2.1, 23 December 2026) is the parent document for how we name, store, back up, keep and share data. This section summarizes it. For data management, follow the guide if the two differ; UBC policy and funder or collaborator agreements take priority over both.
 
 Your data take hard work and significant group resources to collect. Protecting them protects that investment and your wellbeing.
 
@@ -304,7 +304,7 @@ Your data take hard work and significant group resources to collect. Protecting 
 
 Writing is part of doing research, not only reporting it. Start early and share drafts.
 
-- Complete the group’s [manuscript checklist](https://expmicromech.github.io/website/assets/files/ExpMicroMech-Manuscript-Checklist.xlsx) for every manuscript you submit. It sets a minimum standard for the written and ethical quality of our work.
+- Complete the group’s [manuscript checklist]({{ '/assets/files/ExpMicroMech-Manuscript-Checklist.xlsx' | relative_url }}) for every manuscript you submit. It sets a minimum standard for the written and ethical quality of our work.
 
 - Ask me before submitting any paper for peer review. Every author must confirm that they are content for it to be submitted, including after revision.
 
