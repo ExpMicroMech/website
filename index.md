@@ -16,12 +16,12 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <a href="#work-with-us">Work with us</a>
 </nav>
 
-<p class="lead">We are the Experimental Micromechanical Characterization Research Group. We develop new ways to see, measure and understand how the microstructure of engineering materials controls their strength, damage and failure.</p>
+<p class="lead">We find new ways to see how materials deform and fail, so they can be designed to do better.</p>
 
-<p>Led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a>, we are based primarily in <a href="https://mtrl.ubc.ca/">Materials Engineering at the University of British Columbia</a>, Vancouver, and we maintain a presence at <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
+<p>We are the Experimental Micromechanical Characterization Research Group, led by <a href="{{ '/people/' | relative_url }}">Professor Ben Britton</a> at <a href="https://mtrl.ubc.ca/">UBC Materials Engineering</a>, with links to <a href="https://www.imperial.ac.uk/materials/">Imperial College London</a>.</p>
 
 <figure class="hero">
-<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }} 900w, {{ '/assets/images/home/opt/ni-ebsd-hero-1600.webp' | relative_url }} 1600w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar" fetchpriority="high">
+<a href="{{ '/assets/images/techniques/ni-ebsd-hero.jpg' | relative_url }}"><img src="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }}" srcset="{{ '/assets/images/home/opt/ni-ebsd-hero-900.webp' | relative_url }} 900w, {{ '/assets/images/home/opt/ni-ebsd-hero-1600.webp' | relative_url }} 1600w" sizes="(max-width: 900px) 100vw, 900px" width="900" height="646" alt="Colour-coded orientation map of nickel grains and twins, with an IPF-X colour key and a 100 micrometre scale bar" fetchpriority="high"></a>
 </figure>
 
 <p class="actions">
@@ -49,44 +49,53 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 
 ## What we do
 
-<p>One question links our work: how does the internal structure of a material control the way it behaves? We develop new characterization techniques, combine experiments with high-fidelity models, and apply them across three connected themes.</p>
+<p>How does a material’s internal structure control the way it behaves? We pair new microscopy with high-fidelity models to find out, across three themes.</p>
 
-<ul>
-<li><strong>Engineering alloys in demanding service:</strong> aircraft engines, vehicles, pipelines and nuclear reactors rely on materials that survive harsh conditions. We find out how deformation and damage start in aluminum, titanium and zirconium alloys, steels, nickel superalloys, solders and ceramics, so that they can be better designed, manufactured and looked after.</li>
-<li><strong>Earth and planetary materials:</strong> we bring the same tools to geological samples, supporting critical mineral discovery and helping to understand the rheology of planet Earth.</li>
-<li><strong>Functional and quantum materials:</strong> we explore the structure of materials, including quantum materials, that could advance computing and energy technologies.</li>
-</ul>
+<div class="places trio">
+<div>
+<h3>Engineering alloys</h3>
+<p>How damage starts in metals, solders and ceramics used in aircraft, vehicles, pipelines and reactors.</p>
+</div>
+<div>
+<h3>Earth and planets</h3>
+<p>Geological samples, from critical mineral discovery to how planet Earth flows.</p>
+</div>
+<div>
+<h3>Functional and quantum materials</h3>
+<p>Structures that could advance computing and energy technologies.</p>
+</div>
+</div>
 
 <div class="cards">
 <article>
 <img src="{{ '/assets/images/home/opt/ebsd-zr-twins-600.webp' | relative_url }}" alt="EBSD map of zirconium with deformation twins" width="600" height="450" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
-<p>Advanced analysis, including high angular resolution EBSD, of microstructures, elastic strain and defects.</p>
+<p>Mapping crystals, elastic strain and defects.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/opt/3d-ebsd-steel-600.webp' | relative_url }}" alt="Three-dimensional orientation map of a steel" width="600" height="338" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
-<p>Analytical FIB analysis, including 3D EBSD and EDS, and robot-enhanced slice and view.</p>
+<p>FIB tomography, 3D EBSD and EDS, and robotic sectioning.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/opt/4d-stem-404.webp' | relative_url }}" alt="4D-STEM spot diffraction pattern" width="404" height="404" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
-<p>Developing 4D-STEM-in-SEM, and unlocking new materials discovery at the atomic scale with 100 kV STEM.</p>
+<p>A diffraction pattern at every point, in the SEM and STEM.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/opt/ecci-defects-600.webp' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" width="600" height="400" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast</a></h3>
-<p>Electron channelling contrast imaging (ECCI) to look at defects in materials.</p>
+<p>Seeing defects in bulk samples with ECCI.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/opt/dic-slip-bands-card-420.webp' | relative_url }}" alt="Strain map showing slip bands in nickel" width="420" height="280" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
-<p>Measuring how strain localizes across length scales, using our own analysis codes.</p>
+<p>Watching where strain gathers as materials deform.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/opt/zr-diffraction-pattern-600.webp' | relative_url }}" alt="Simulated zirconium diffraction pattern" width="600" height="600" loading="lazy" decoding="async">
 <h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
-<p>Pattern simulation, image analysis, crystal plasticity and dislocation dynamics, including the open <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a> toolkit.</p>
+<p>Simulation and crystal plasticity, plus open tools like <a href="https://github.com/ExpMicroMech/AstroEBSD">AstroEBSD</a>.</p>
 </article>
 </div>
 
@@ -113,13 +122,13 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <figcaption>Group bowling night, 10 December 2026. From left: Simon, Alejandro, Ruth, Sanjith, Yasmeena, Graeme, Ben, Callum and Haroon. Away: Bita, Matt and Allison.</figcaption>
 </figure>
 
-<p>Our community brings together postdoctoral researchers, PhD and Master’s students and undergraduates, often co-supervised with colleagues in other research groups. Members learn to run advanced instruments, write their own analysis code and communicate their work.</p>
+<p>Postdocs, graduate students and undergraduates learn to run advanced instruments, write their own code and share their work.</p>
 
 <ul>
-<li><strong>Research from the start:</strong> undergraduates join through summer awards, thesis projects and volunteering.</li>
-<li><strong>Shared training:</strong> lecture materials on <a href="{{ '/research/resources/' | relative_url }}#learn-with-us">SEM, FIB, EBSD and EDS</a>.</li>
-<li><strong>A respectful culture:</strong> everyone signs up to our <a href="{{ '/people/code-of-conduct/' | relative_url }}">code of conduct</a>, covering inclusion, mental health, working hours and authorship.</li>
-<li><strong>Where people go:</strong> <a href="{{ '/people/alumni/' | relative_url }}">alumni</a> have moved into universities, national laboratories, the energy sector, instrument companies and start-ups.</li>
+<li><strong>Start early:</strong> undergraduates join through summer awards, thesis projects and volunteering.</li>
+<li><strong>Learn together:</strong> open lectures on <a href="{{ '/research/resources/' | relative_url }}#learn-with-us">SEM, FIB, EBSD and EDS</a>.</li>
+<li><strong>Respect each other:</strong> everyone signs our <a href="{{ '/people/code-of-conduct/' | relative_url }}">code of conduct</a>.</li>
+<li><strong>Go far:</strong> our <a href="{{ '/people/alumni/' | relative_url }}">alumni</a> work in universities, national labs, energy, instrument companies and start-ups.</li>
 </ul>
 
 <div class="photo-pair">
@@ -138,24 +147,32 @@ description: "The Experimental Micromechanical Characterization Research Group, 
 <div class="places">
 <div>
 <h3>UBC, Vancouver (primary base)</h3>
-<p>Part of the <a href="https://mtrl.ubc.ca/research/research-groups/microstructure/">Microstructure Grouping</a> in Materials Engineering. Our current work uses plasma FIB-SEM, 4D-STEM in the SEM and an automated "robot" SEM that we are developing, and our TESCAN TENSOR 100 kV STEM is being installed.</p>
-<p class="links"><a href="https://mtrl.ubc.ca/">UBC Materials Engineering</a> <a href="https://emlab.mtrl.ubc.ca/">Electron Microscopy Laboratory</a> <a href="https://characterization.ubc.ca/">Characterization@UBC</a></p>
+<p>Plasma FIB-SEM, 4D-STEM in the SEM and a “robot” SEM in development, with our TESCAN TENSOR 100 kV STEM being installed.</p>
+<p class="links"><a href="https://mtrl.ubc.ca/research/research-groups/microstructure/">Microstructure Grouping</a> <a href="https://emlab.mtrl.ubc.ca/">Electron Microscopy Laboratory</a> <a href="https://characterization.ubc.ca/">Characterization@UBC</a></p>
 </div>
 <div>
 <h3>Imperial College London</h3>
-<p>We remain linked to the <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a> theme in the Department of Materials, where Dr Britton is a Visiting Reader. See our <a href="{{ '/research/resources/' | relative_url }}">equipment</a> and <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>.</p>
-<p class="links"><a href="https://www.imperial.ac.uk/materials/">Imperial Department of Materials</a> <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a></p>
+<p>Our link to the Engineering Alloys theme continues, with Dr Britton as a Visiting Reader.</p>
+<p class="links"><a href="https://www.imperial.ac.uk/materials/">Department of Materials</a> <a href="https://www.imperial.ac.uk/engineering-alloys/">Engineering Alloys</a></p>
 </div>
 </div>
 
 ## Work with us
 
-<ul>
-<li><strong>Students and postdocs:</strong> see <a href="{{ '/people/opportunities/' | relative_url }}">current opportunities and how to get in touch</a>.</li>
-<li><strong>Undergraduates:</strong> we typically have one or two undergraduate students each year through the honours thesis program at UBC.</li>
-<li><strong>Visitors:</strong> we accept visiting students, typically via our collaborators, to study and work with us at UBC for a short duration.</li>
-<li><strong>Training:</strong> we offer <a href="{{ '/teaching/' | relative_url }}#electron-microscopy-training">one-to-one microscopy training and custom courses for companies</a>.</li>
-<li><strong>Industry:</strong> we help partners understand failure and performance through <a href="{{ '/collaborations/' | relative_url }}">commercial and longer-term projects</a>.</li>
-<li><strong>Open science:</strong> use our <a href="{{ '/data/' | relative_url }}">data</a> and <a href="{{ '/software/' | relative_url }}">software</a>, or browse the <a href="{{ '/gallery/' | relative_url }}">image gallery</a>.</li>
-<li><strong>Researchers and the public:</strong> explore our <a href="{{ '/collaborations/' | relative_url }}">collaborations</a>, <a href="{{ '/resources/' | relative_url }}">resources</a> and <a href="{{ '/media/' | relative_url }}">public engagement</a>.</li>
-</ul>
+<div class="places trio">
+<div>
+<h3>Students and visitors</h3>
+<p>Postgraduate and postdoc openings, typically one or two UBC honours thesis students a year, and short visits, usually via collaborators.</p>
+<p class="links"><a href="{{ '/people/opportunities/' | relative_url }}">Opportunities</a></p>
+</div>
+<div>
+<h3>Industry and training</h3>
+<p>Projects on failure and performance, one-to-one microscopy training and custom courses.</p>
+<p class="links"><a href="{{ '/collaborations/' | relative_url }}">Collaborate</a> <a href="{{ '/teaching/' | relative_url }}#electron-microscopy-training">Training</a></p>
+</div>
+<div>
+<h3>Researchers and the public</h3>
+<p>Borrow our data and code, or find out what we have been talking about.</p>
+<p class="links"><a href="{{ '/data/' | relative_url }}">Data</a> <a href="{{ '/software/' | relative_url }}">Software</a> <a href="{{ '/gallery/' | relative_url }}">Gallery</a> <a href="{{ '/resources/' | relative_url }}">Useful links</a> <a href="{{ '/media/' | relative_url }}">Media</a></p>
+</div>
+</div>
