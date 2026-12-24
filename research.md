@@ -15,70 +15,47 @@ description: "Electron microscopy and micromechanics research at UBC and Imperia
 ## Seeing how materials really work
 {: .no_toc}
 
-Every material has an internal story: grains, defects, strain, chemistry. Reading it helps us develop new materials and unlock natural resources. We build new ways to see and measure that structure, mostly with electrons, to explain how materials behave and how to make them better.
-
-We develop methods (detectors, diffraction analysis, 3D workflows, open code) and apply them to questions that matter to us and our collaborators. If you are struggling to understand a material, we would probably like to hear about it.
+Grains, defects, strain and chemistry shape how a material behaves. We build new ways to see and measure them, mostly with electrons, then use what we learn to make materials better. Stuck on understanding a material? We would like to hear about it.
 
 ## How we look
 {: #how}
 
-### Starting with microscopy
-{: .no_toc}
-
-Microscopy is about probing a material with light, X-rays, electrons or ions, and reading what comes back to learn about its structure and chemistry. We reach for the simplest, most easily understood method that will answer the question, and we often combine methods (a correlative approach) to get the full picture.
-
-Our basic workflow often starts with sample preparation and optical microscopy. We then add microscopy and diffraction methods as the question requires, using light, X-rays, ions or electrons (in the scanning or transmission electron microscope). We know how these techniques work and how to make the most of them, for both quantitative and qualitative analysis.
-
-We also develop advanced techniques that unlock new modes of characterization through new workflows, hardware, software and machine learning methods.
-
-For how the basic techniques work, and what equipment we have, see our [equipment and research resources]({{ '/research/resources/' | relative_url }}) page, with lectures and notes on SEM, FIB, EBSD and EDS.
-
-### Choosing a technique
-{: .no_toc}
+We start with the simplest method that will answer the question, then combine techniques (a correlative approach) to get the full picture. We also push those techniques further with new hardware, software and machine learning.
 
 <div class="cards linked">
 <article>
 <img src="{{ '/assets/images/home/ebsd-zr-twins.png' | relative_url }}" alt="EBSD map of zirconium with deformation twins" loading="lazy">
 <h3><a href="{{ '/research/ebsd/' | relative_url }}">Electron backscatter diffraction</a></h3>
-<p>Crystal orientation, phases, elastic strain and defects, including high angular resolution EBSD.</p>
+<p>Crystal orientations, phases, elastic strain and defects.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/3d-ebsd-steel.jpg' | relative_url }}" alt="Three-dimensional orientation map of a steel" loading="lazy">
 <h3><a href="{{ '/research/3d-microscopy/' | relative_url }}">3D microscopy</a></h3>
-<p>Plasma and gallium FIB tomography, 3D EBSD and EDS, and robot-enhanced serial sectioning.</p>
+<p>The shape and connectivity of features, slice by slice.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/4d-stem.jpg' | relative_url }}" alt="4D-STEM spot diffraction pattern" loading="lazy">
 <h3><a href="{{ '/research/4d-stem/' | relative_url }}">4D-STEM and advanced detectors</a></h3>
-<p>Direct electron detectors, 4D-STEM in the SEM, and 100 kV STEM (currently being installed).</p>
+<p>Nanoscale structure from diffraction, with direct electron detectors.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/home/ecci-defects.jpg' | relative_url }}" alt="Electron channelling contrast image of a finely structured material, with a 3 micrometre scale bar" loading="lazy">
 <h3><a href="{{ '/research/ecci/' | relative_url }}">Electron channelling contrast imaging</a></h3>
-<p>Characterizing dislocations and domains in bulk samples.</p>
+<p>Individual dislocations and domains in bulk samples.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/techniques/dic-slip-bands-card.jpg' | relative_url }}" alt="Strain map showing slip bands in nickel" loading="lazy">
 <h3><a href="{{ '/research/dic/' | relative_url }}">Digital image correlation</a></h3>
-<p>Understanding strain patterning and the role of advanced hierarchical microstructures.</p>
+<p>Where strain localizes as a material deforms.</p>
 </article>
 <article>
 <img src="{{ '/assets/images/gallery/zr-diffraction-pattern.jpg' | relative_url }}" alt="Simulated zirconium diffraction pattern" loading="lazy">
 <h3><a href="{{ '/research/modelling/' | relative_url }}">Modelling and software</a></h3>
-<p>Pattern simulation, image analysis, EBSD analysis workflows, crystal plasticity and open tools such as AstroEBSD.</p>
+<p>Pattern simulation, crystal plasticity and open tools such as AstroEBSD.</p>
 </article>
 </div>
 
-You can also start from what you want to know.
-
-| If you want to know | Start with |
-|---|---|
-| Grain orientations, texture and phases | [EBSD]({{ '/research/ebsd/' | relative_url }}) |
-| Elastic strain and dislocation density | [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' | relative_url }}) |
-| The shape and connectivity of features in 3D | [3D microscopy]({{ '/research/3d-microscopy/' | relative_url }}) |
-| Nanoscale structure from diffraction | [4D-STEM]({{ '/research/4d-stem/' | relative_url }}) |
-| Individual defects and domains in bulk samples | [ECCI]({{ '/research/ecci/' | relative_url }}) |
-| Where strain localizes during deformation | [Digital image correlation]({{ '/research/dic/' | relative_url }}) |
+For stress and dislocation density, see [HR-EBSD]({{ '/research/ebsd/hr-ebsd/' | relative_url }}). For instruments, lectures and notes, see [equipment and research resources]({{ '/research/resources/' | relative_url }}).
 
 ## Where we apply it
 {: #where}
@@ -86,10 +63,10 @@ You can also start from what you want to know.
 <div class="cards text areas" markdown="1">
 <article markdown="1">
 
-### Aluminum for automotive and next-generation electric vehicles
+### Aluminum for lighter vehicles
 
 
-Aluminum alloys make vehicles lighter, so they go further on the same battery. With Professors Warren Poole, Chad Sinclair and Jacqueline Noder, we study how processing sets the microstructure of extruded and wrought alloys, and how that controls deformation and fracture, including through NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
+Lighter vehicles go further on a charge. We link processing to microstructure, deformation and fracture, with Professors Warren Poole, Chad Sinclair and Jacqueline Noder, including NSERC Alliance projects with Rio Tinto Aluminium and Ford Motor Company.
 
 **A place to start**
 
@@ -101,7 +78,7 @@ Aluminum alloys make vehicles lighter, so they go further on the same battery. W
 ### Geological and planetary materials
 
 
-Rocks, ores and meteorites are wonderfully complicated microstructures. We image dislocations in olivine (revealing how Earth’s upper mantle flows), read the history recorded in meteorites, and help characterize critical mineral deposits.
+From olivine in Earth’s upper mantle to meteorites and critical mineral deposits, rocks record rich histories that we can read.
 
 **Places to start**
 
@@ -115,7 +92,7 @@ Rocks, ores and meteorites are wonderfully complicated microstructures. We image
 ### Ferroelectrics and oxide heterostructures
 
 
-In thin oxide films, tiny domains and boundaries can decide what a material does electrically and magnetically. We are showing that electron channelling contrast in the SEM can map these features quickly and non-destructively, and connect this to atomic-resolution microscopy with collaborators including Dr Shelly Conroy’s team at Imperial College London.
+Tiny domains in thin films can control electrical and magnetic behaviour. We map them quickly and non-destructively in the SEM, and connect this to atomic-resolution microscopy with Dr Shelly Conroy’s team at Imperial.
 
 **Places to start**
 
@@ -127,35 +104,33 @@ In thin oxide films, tiny domains and boundaries can decide what a material does
 
 <div class="callout" markdown="1">
 
-**And more besides.** Our core expertise is in structural materials, but our methods travel well: titanium and zirconium alloys for aerospace and nuclear applications, steels, nickel superalloys, solders and hard metals.
+**And more besides.** Our methods travel well, to titanium, zirconium, steels, nickel superalloys, solders and hard metals.
 
 </div>
 
 ## Part of something bigger
 {: #bigger}
 
-Good materials research is a team sport.
-
 <div class="places trio" markdown="1">
 <div markdown="1">
 
 ### Leading at UBC
 
-At UBC, Ben leads the [Characterization@UBC research cluster](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc), which connects facilities and expertise across the university, and is Academic Lead for the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/) in Materials Engineering. He also co-leads the CFI-IF/BCKDF project [Materials for Net-Zero](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc).
+Ben leads the [Characterization@UBC research cluster](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc), is Academic Lead for the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/) and co-leads [Materials for Net-Zero](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc) (CFI-IF/BCKDF).
 
 </div>
 <div markdown="1">
 
 ### Shared instruments
 
-Supported by UBC, the Canada Foundation for Innovation and the BC Knowledge Development Fund, our instruments serve academic and industry researchers across Canada and beyond.
+Supported by UBC, CFI and the BC Knowledge Development Fund, our instruments are open to academic and industry researchers.
 
 </div>
 <div markdown="1">
 
 ### Research funding
 
-Support includes Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and NSERC Discovery Grant in Advances in Data Driven Quantitative Materials Characterization (2022–2027).
+Ben’s Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and NSERC Discovery Grant in data-driven materials characterization (2022–2027).
 
 </div>
 </div>
@@ -163,41 +138,32 @@ Support includes Ben’s Tier 1 Canada Research Chair in Multiscale Correlative 
 ## Come and work with us
 {: #work}
 
-<div class="cards text work" markdown="1">
+<div class="cards text areas" markdown="1">
 <article markdown="1">
 
-### Researchers in related areas
+### Researchers and industry
 
-Share with us the question you are stuck on. We enjoy collaborations where a new measurement changes what is possible, especially those that lead to new funding.
+Bring us the question you are stuck on. We especially enjoy work where a new measurement changes what is possible.
 
 [Ways to work together]({{ '/collaborations/' | relative_url }}){: .go}
 
 </article>
 <article markdown="1">
 
-### Prospective students and postdocs
+### Students and postdocs
 
-If you like microscopes, code, materials, or ideally all three, we would like to hear from you.
+Like microscopes, code or materials? Ideally all three? Come and join us.
 
 [See opportunities]({{ '/people/opportunities/' | relative_url }}){: .go}
 
 </article>
 <article markdown="1">
 
-### Industry and funders
+### Funders and reviewers
 
-We turn method development into answers about real materials, and we train people to do the same. Get in touch.
+See what we have done and the tools we do it with.
 
-[Funding a project together]({{ '/collaborations/#funding-a-project-together' | relative_url }}){: .go}
-
-</article>
-<article markdown="1">
-
-### Reviewers
-
-Our [publications]({{ '/publications/' | relative_url }}) and [research resources]({{ '/research/resources/' | relative_url }}) show what we have done and what we can do.
-
-[Research resources]({{ '/research/resources/' | relative_url }}){: .go}
+[Publications]({{ '/publications/' | relative_url }}) · [Funding a project together]({{ '/collaborations/#funding-a-project-together' | relative_url }}){: .go}
 
 </article>
 </div>
