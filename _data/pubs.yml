@@ -2312,16 +2312,6 @@
     trainees:
     - Jim L. R. Hickey
     author_pdf: /assets/papers/2018-hickey-heterogeneous-local-plastic-deformation-revealed-using-author-version.pdf
-  - authors:
-    - Tianhong Gu
-    - Finn Giuliani
-    - Ben Britton
-    title: Accessing slip activity in high purity tin with electron backscatter diffraction and measurement of slip strength
-    journal: arXiv
-    preprint: https://arxiv.org/abs/2104.02681
-    year: 2021
-    trainees:
-    - Tianhong Gu
 - id: articles
   title: Articles and reports
   numbering: own
