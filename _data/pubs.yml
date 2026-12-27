@@ -3,6 +3,7 @@
 # authors: "Firstname I. Lastname"; list group trainees again under trainees to show them in bold.
 # Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
 # Open-access papers only: licence (e.g. cc-by) and pdf (path under /assets/papers/; publisher's version).
+# author_pdf: path to the author version (from arXiv); pdf_note: any notice a publisher asks for.
 - id: under-review
   title: Pre-prints (under review)
   items:
@@ -36,6 +37,7 @@
     journal: arXiv
     preprint: https://arxiv.org/abs/2604.28120
     year: 2026
+    author_pdf: /assets/papers/2026-haria-polar-topologies-in-a-ferroelastic-metal-author-version.pdf
   - authors:
     - Ruth M. Birch
     - Ben Britton
@@ -46,6 +48,7 @@
     year: 2026
     trainees:
     - Ruth M. Birch
+    author_pdf: /assets/papers/2026-birch-the-role-of-austenite-twins-on-author-version.pdf
   - authors:
     - Mikhail Ignatyev
     - Stephanie Monagan
@@ -294,13 +297,15 @@
     - Estácio Paiva de Araújo
     - Chris Stephens
     - Ben Britton
-    title: Characterization of WSe\_2 films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses
+    title: Characterization of WSe₂ films using reflection Kikuchi diffraction in the scanning electron microscope and multivariate statistical analyses
     journal: ACS Nano
     preprint: https://arxiv.org/abs/2506.22575
     doi: 10.1021/acsnano.5c10753
     year: 2025
     trainees:
     - Tianbi Zhang
+    author_pdf: /assets/papers/2025-zhang-characterization-of-wse-2-films-using-author-version.pdf
+    pdf_note: "Unedited author's version of work later accepted in ACS Nano; copyright American Chemical Society after peer review."
   - authors:
     - Tianbi Zhang
     - Ruth M. Birch
@@ -317,6 +322,7 @@
     - Ruth M. Birch
     - Graeme J. Francolini
     - Ebru Karakurt Uluscu
+    author_pdf: /assets/papers/2025-zhang-practical-considerations-for-crystallographic-and-microstructure-author-version.pdf
   - authors:
     - Daniel Long
     - Thibaut Dessolier
@@ -460,6 +466,7 @@
     year: 2024
     trainees:
     - Tianbi Zhang
+    author_pdf: /assets/papers/2024-zhang-a-simple-static-and-stage-mounted-author-version.pdf
   - authors:
     - Tianbi Zhang
     - Ben Britton
@@ -470,6 +477,7 @@
     year: 2024
     trainees:
     - Tianbi Zhang
+    author_pdf: /assets/papers/2024-zhang-multi-exposure-diffraction-pattern-fusion-applied-author-version.pdf
 - id: y2023
   title: '2023'
   numbering: journal
@@ -523,6 +531,7 @@
     year: 2023
     trainees:
     - Ruth M. Birch
+    author_pdf: /assets/papers/2023-birch-characterization-of-local-deformation-around-hydrides-author-version.pdf
   - authors:
     - Baptiste Gault
     - Heena Khanchandani
@@ -568,6 +577,7 @@
     trainees:
     - Ning Fang
     - Ruth M. Birch
+    author_pdf: /assets/papers/2022-fang-optimizing-broad-ion-beam-polishing-of-author-version.pdf
   - authors:
     - Cheng Huang
     - Pinelopi Kyvelou
@@ -676,6 +686,7 @@
     trainees:
     - Thibaut Dessolier
     - Thomas P. McAuliffe
+    author_pdf: /assets/papers/2021-dessolier-effect-of-high-temperature-service-on-author-version.pdf
   - authors:
     - Max Emmanuel
     - Oriol Gavalda-Diaz
@@ -707,6 +718,7 @@
     trainees:
     - Zhuocheng Xu
     - Yi Guo
+    author_pdf: /assets/papers/2021-xu-casting-voids-in-nickel-superalloy-and-author-version.pdf
   - authors:
     - Chris Bilsland
     - Andrew Barrow
@@ -718,6 +730,7 @@
     year: 2021
     trainees:
     - Chris Bilsland
+    author_pdf: /assets/papers/2021-bilsland-correlative-statistical-microstructural-assessment-of-precipitates-author-version.pdf
   - authors:
     - Yi Guo
     - Cui Zong
@@ -729,6 +742,7 @@
     year: 2021
     trainees:
     - Yi Guo
+    author_pdf: /assets/papers/2021-guo-the-development-of-local-plasticity-around-author-version.pdf
   - authors:
     - Philip Ball
     - Ben Britton
@@ -760,6 +774,7 @@
     year: 2021
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2021-mouton-hydride-growth-mechanism-in-zircaloy-4-author-version.pdf
   - authors:
     - Thomas P. McAuliffe
     - I. Bantounas
@@ -788,6 +803,7 @@
     year: 2021
     trainees:
     - Vivian Tong
+    author_pdf: /assets/papers/2021-tong-trueebsd-correcting-spatial-distortions-in-electron-author-version.pdf
   - authors:
     - Yilun Xu
     - Tianhong Gu
@@ -817,6 +833,7 @@
     year: 2020
     trainees:
     - Thomas P. McAuliffe
+    author_pdf: /assets/papers/2020-mcauliffe-spherical-angular-dark-field-imaging-and-author-version.pdf
   - authors:
     - Siyang Wang
     - Finn Giuliani
@@ -828,6 +845,7 @@
     year: 2020
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2020-wang-slip-hydride-interactions-in-zircaloy-4-author-version.pdf
   - authors:
     - Tianhong Gu
     - Vivian Tong
@@ -841,6 +859,7 @@
     trainees:
     - Tianhong Gu
     - Vivian Tong
+    author_pdf: /assets/papers/2020-gu-in-situ-study-of-creep-in-author-version.pdf
   - authors:
     - Pinelopi Kyvelou
     - Harry Slack
@@ -906,6 +925,7 @@
     - Alex Foden
     - Chris Bilsland
     - Dafni Daskalaki Mountanou
+    author_pdf: /assets/papers/2020-mcauliffe-advancing-characterisation-with-statistics-from-correlative-author-version.pdf
   - authors:
     - Tianhong Gu
     - Yilun Xu
@@ -918,6 +938,7 @@
     year: 2020
     trainees:
     - Tianhong Gu
+    author_pdf: /assets/papers/2020-gu-in-situ-electron-backscatter-diffraction-of-author-version.pdf
 - id: y2019
   title: '2019'
   numbering: journal
@@ -936,6 +957,7 @@
     year: 2019
     trainees:
     - Yi Guo
+    author_pdf: /assets/papers/2019-guo-dislocation-density-distribution-at-slip-band-author-version.pdf
   - authors:
     - Ralf Hielscher
     - Felix Bartel
@@ -945,6 +967,7 @@
     preprint: https://arxiv.org/abs/1810.03211
     doi: 10.1016/j.ultramic.2019.112836
     year: 2019
+    author_pdf: /assets/papers/2019-hielscher-gazing-at-crystal-balls-electron-backscatter-author-version.pdf
   - authors:
     - Alex Foden
     - David M. Collins
@@ -957,6 +980,7 @@
     year: 2019
     trainees:
     - Alex Foden
+    author_pdf: /assets/papers/2019-foden-indexing-electron-backscatter-diffraction-patterns-with-author-version.pdf
   - authors:
     - Siyang Wang
     - Szilvia Kalácska
@@ -971,6 +995,7 @@
     year: 2019
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2019-wang-the-effect-of-hydride-on-the-author-version.pdf
   - authors:
     - David Wallis
     - Lars N. Hansen
@@ -992,6 +1017,7 @@
     preprint: https://arxiv.org/abs/1902.06909
     doi: 10.1557/mrs.2019.125
     year: 2019
+    author_pdf: /assets/papers/2019-gianola-new-techniques-for-imaging-and-identifying-author-version.pdf
   - authors:
     - Isabelle Mouton
     - Andrew J. Breen
@@ -1011,6 +1037,7 @@
     year: 2019
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2019-mouton-quantification-challenges-for-atom-probe-tomography-author-version.pdf
   - authors:
     - Siyang Wang
     - Finn Giuliani
@@ -1022,6 +1049,7 @@
     year: 2019
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2019-wang-microstructure-and-formation-mechanisms-of-hydrides-author-version.pdf
   - authors:
     - Aimo Winkelmann
     - Ben Britton
@@ -1031,6 +1059,7 @@
     preprint: https://arxiv.org/abs/1810.09525
     doi: 10.1103/physrevb.99.064115
     year: 2019
+    author_pdf: /assets/papers/2019-winkelmann-constraints-on-the-effective-electron-energy-author-version.pdf
   - authors:
     - Tea-Sung Jun
     - Xavier Maeder
@@ -1046,6 +1075,7 @@
     year: 2019
     trainees:
     - Tea-Sung Jun
+    author_pdf: /assets/papers/2019-jun-the-role-of-titanium-ligaments-in-author-version.pdf
   - authors:
     - Siyang Wang
     - Finn Giuliani
@@ -1068,6 +1098,7 @@
     year: 2019
     trainees:
     - Vivian Tong
+    author_pdf: /assets/papers/2019-tong-rapid-electron-backscatter-diffraction-mapping-painting-author-version.pdf
   - authors:
     - Ruth M. Birch
     - Siyang Wang
@@ -1082,6 +1113,7 @@
     - Ruth M. Birch
     - Siyang Wang
     - Vivian Tong
+    author_pdf: /assets/papers/2019-birch-short-communication-the-effect-of-cooling-author-version.pdf
   - authors:
     - Tianhong Gu
     - Christopher M. Gourlay
@@ -1113,6 +1145,7 @@
     - Vivian Tong
     - Jim L. R. Hickey
     - Alex Foden
+    author_pdf: /assets/papers/2018-britton-astroebsd-exploring-new-space-in-pattern-author-version.pdf
   - authors:
     - Bo Lan
     - Ben Britton
@@ -1175,6 +1208,7 @@
     year: 2018
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2018-breen-atomic-scale-analysis-of-grain-boundary-author-version.pdf
   - authors:
     - Ben Britton
     - Daniel Goran
@@ -1186,6 +1220,7 @@
     year: 2018
     trainees:
     - Vivian Tong
+    author_pdf: /assets/papers/2018-britton-space-rocks-and-optimising-scanning-electron-author-version.pdf
   - authors:
     - Ayan Bhowmik
     - Junyi Lee
@@ -2121,6 +2156,7 @@
     trainees:
     - Alex Foden
     - Alessandro Previero
+    author_pdf: /assets/papers/2019-foden-advances-in-electron-backscatter-diffraction-author-version.pdf
   - authors:
     - Ben Britton
     - Jim L. R. Hickey
@@ -2154,6 +2190,7 @@
     preprint: https://arxiv.org/abs/1710.00728
     trainees:
     - Jim L. R. Hickey
+    author_pdf: /assets/papers/2017-britton-understanding-deformation-with-high-angular-resolution-author-version.pdf
   - authors:
     - Nicholas J. Rounthwaite
     - Rod Williams
@@ -2239,6 +2276,7 @@
     trainees:
     - Siyang Wang
     - Ruth M. Birch
+    author_pdf: /assets/papers/2021-lu-nanoscale-characterisation-of-hydrides-and-secondary-author-version.pdf
   - authors:
     - Vivian Tong
     - Euan Wielewski
@@ -2249,6 +2287,7 @@
     year: 2018
     trainees:
     - Vivian Tong
+    author_pdf: /assets/papers/2018-tong-characterisation-of-slip-and-twinning-in-author-version.pdf
   - authors:
     - Vivian Tong
     - Euan Wielewski
@@ -2259,6 +2298,7 @@
     year: 2019
     trainees:
     - Vivian Tong
+    author_pdf: /assets/papers/2019-tong-understanding-plasticity-in-zirconium-using-in-author-version.pdf
   - authors:
     - Jim L. R. Hickey
     - S. Rouland
@@ -2269,6 +2309,7 @@
     year: 2018
     trainees:
     - Jim L. R. Hickey
+    author_pdf: /assets/papers/2018-hickey-heterogeneous-local-plastic-deformation-revealed-using-author-version.pdf
   - authors:
     - Tianhong Gu
     - Finn Giuliani
