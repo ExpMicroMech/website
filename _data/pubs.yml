@@ -3,6 +3,7 @@
 # authors: "Firstname I. Lastname"; list group trainees again under trainees to show them in bold.
 # Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
 # Open-access papers only: licence (e.g. cc-by) and pdf (path under /assets/papers/; publisher's version).
+# show_licence: true adds a CC BY 4.0 link beside the PDF, for files that don't state their licence.
 # author_pdf: path to the author version (from arXiv); pdf_note: any notice a publisher asks for.
 - id: under-review
   title: Pre-prints (under review)
@@ -614,6 +615,7 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/2104.10648
     doi: 10.1107/S1600576721011584
+    show_licence: true
     pdf: /assets/papers/2022-birch-effective-structural-unit-analysis-in-hexagonal.pdf
     licence: cc-by
     year: 2022
