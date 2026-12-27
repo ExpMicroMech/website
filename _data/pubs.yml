@@ -2,6 +2,7 @@
 # Numbers are worked out automatically: add a new paper at the top of its section.
 # authors: "Firstname I. Lastname"; list group trainees again under trainees to show them in bold.
 # Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
+# Open-access papers only: licence (e.g. cc-by) and pdf (path under /assets/papers/; publisher's version).
 - id: under-review
   title: Pre-prints (under review)
   items:
@@ -87,6 +88,8 @@
     journal: Journal of Microscopy
     preprint: https://arxiv.org/abs/2604.14187
     doi: 10.1111/jmi.70197
+    pdf: /assets/papers/2027-francolini-correlative-microstructural-analysis-of-a-weathered.pdf
+    licence: cc-by-nc-nd
     year: 2027
     trainees:
     - Graeme J. Francolini
@@ -118,6 +121,8 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2608.01210
     doi: 10.1016/j.ultramic.2026.114463
+    pdf: /assets/papers/2027-berners-ebsd-and-subtle-crystallographic-differences-a.pdf
+    licence: cc-by
     year: 2027
     trainees:
     - Lukas Berners
@@ -142,6 +147,8 @@
     journal: 'Journal of Geophysical Research: Solid Earth'
     preprint: https://arxiv.org/abs/2605.09398
     doi: 10.1029/2026JB034771
+    pdf: /assets/papers/2026-qaiser-characterizing-dislocation-substructures-in-creep-deformed.pdf
+    licence: cc-by
     year: 2026
     trainees:
     - M. Haroon Qaiser
@@ -156,6 +163,8 @@
     title: 'Discontinuous plasticity in Sn single crystals: a combined experiment and modelling study'
     journal: Journal of the Mechanics and Physics of Solids
     doi: 10.1016/j.jmps.2026.106714
+    pdf: /assets/papers/2026-xin-discontinuous-plasticity-in-sn-single-crystals.pdf
+    licence: cc-by
     year: 2026
     trainees:
     - Tianhong Gu
@@ -170,6 +179,8 @@
     journal: Journal of Manufacturing Processes
     preprint: https://www.techrxiv.org/doi/full/10.36227/techrxiv.177205042.28773512
     doi: 10.1016/j.jmapro.2026.05.034
+    pdf: /assets/papers/2026-upadhyay-enhancing-backscatter-electron-based-surface-height.pdf
+    licence: cc-by-nc-nd
     year: 2026
   - authors:
     - Tianbi Zhang
@@ -180,6 +191,8 @@
     journal: Journal of Microscopy
     preprint: https://arxiv.org/abs/2603.22628
     doi: 10.1111/jmi.70119
+    pdf: /assets/papers/2026-zhang-dynamical-simulation-of-on-axis-transmission.pdf
+    licence: cc-by-nc-nd
     year: 2026
     trainees:
     - Tianbi Zhang
@@ -191,6 +204,8 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2603.27082
     doi: 10.1016/j.ultramic.2026.114384
+    pdf: /assets/papers/2026-britton-channeling-in-channeling-out-revisited-selected.pdf
+    licence: cc-by-nc-nd
     year: 2026
     trainees:
     - M. Haroon Qaiser
@@ -208,6 +223,8 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/2507.00354
     doi: 10.1107/S1600576726000567
+    pdf: /assets/papers/2026-qaiser-astroecp-towards-more-practical-electron-channeling.pdf
+    licence: cc-by
     year: 2026
     trainees:
     - M. Haroon Qaiser
@@ -232,6 +249,8 @@
     title: Electron channeling contrast imaging of ferroelastic domains
     journal: Advanced Materials
     doi: 10.1002/adma.202515762
+    pdf: /assets/papers/2026-peng-electron-channeling-contrast-imaging-of-ferroelastic.pdf
+    licence: cc-by
     year: 2026
     trainees:
     - M. Haroon Qaiser
@@ -245,6 +264,8 @@
     journal: Micron
     preprint: https://arxiv.org/abs/2506.17534
     doi: 10.1016/j.micron.2025.103986
+    pdf: /assets/papers/2026-birch-large-volume-chunk-lift-out-for.pdf
+    licence: cc-by
     year: 2026
     trainees:
     - Ruth M. Birch
@@ -256,6 +277,8 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2509.23039
     doi: 10.1016/j.ultramic.2025.114304
+    pdf: /assets/papers/2026-britton-angular-resolution-enhancement-of-electron-backscatter.pdf
+    licence: cc-by-nc
     year: 2026
     trainees:
     - Tianbi Zhang
@@ -304,6 +327,8 @@
     journal: International Journal of Plasticity
     preprint: http://dx.doi.org/10.2139/ssrn.4948870
     doi: 10.1016/j.ijplas.2025.104344
+    pdf: /assets/papers/2025-long-zirconium-hydrides-strain-localisation-ratcheting-and.pdf
+    licence: cc-by
     year: 2025
     trainees:
     - Thibaut Dessolier
@@ -316,6 +341,8 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2411.13018
     doi: 10.1016/j.matchar.2025.114853
+    pdf: /assets/papers/2025-zhang-comparison-of-kikuchi-diffraction-geometries-in.pdf
+    licence: cc-by-nc-nd
     year: 2025
     trainees:
     - Tianbi Zhang
@@ -327,6 +354,8 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2408.16901
     doi: 10.1016/j.matchar.2025.114838
+    pdf: /assets/papers/2025-francolini-microstructural-characterization-to-reveal-evidence-of.pdf
+    licence: cc-by-nc
     year: 2025
     trainees:
     - Graeme J. Francolini
@@ -344,6 +373,8 @@
     title: Effect of chromium doping on the grain boundary character of WC-Co
     journal: International Journal of Refractory Metals and Hard Materials
     doi: 10.1016/j.ijrmhm.2024.106954
+    pdf: /assets/papers/2025-emmanuel-effect-of-chromium-doping-on-the.pdf
+    licence: cc-by
     year: 2025
     trainees:
     - Max Emmanuel
@@ -355,6 +386,8 @@
     journal: Scripta Materialia
     preprint: https://arxiv.org/abs/2408.16788
     doi: 10.1016/j.scriptamat.2024.116459
+    pdf: /assets/papers/2025-birch-improving-parent-austenite-twinned-grain-reconstruction.pdf
+    licence: cc-by
     year: 2025
     trainees:
     - Ruth M. Birch
@@ -371,6 +404,8 @@
     title: Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2024.147429
+    pdf: /assets/papers/2024-gu-understanding-the-deformation-creep-and-role.pdf
+    licence: cc-by
     year: 2024
     trainees:
     - Tianhong Gu
@@ -383,6 +418,8 @@
     journal: 'Materials Science and Engineering: A'
     preprint: https://arxiv.org/abs/2303.09600
     doi: 10.1016/j.msea.2024.146802
+    pdf: /assets/papers/2024-fang-characterisation-of-the-strain-rate-sensitivity.pdf
+    licence: cc-by-nc-nd
     year: 2024
     trainees:
     - Ning Fang
@@ -393,6 +430,8 @@
     journal: Acta Materialia
     preprint: https://arxiv.org/abs/2402.17093
     doi: 10.1016/j.actamat.2024.120151
+    pdf: /assets/papers/2024-birch-improved-understanding-of-the-growth-of.pdf
+    licence: cc-by
     year: 2024
     trainees:
     - Ruth M. Birch
@@ -403,6 +442,8 @@
     title: The performance of different etchants on the microstructure and carbides of Ni600 & Ni625
     journal: Metals
     doi: 10.3390/met14010091
+    pdf: /assets/papers/2024-fang-the-performance-of-different-etchants-on.pdf
+    licence: cc-by
     links:
     - label: UBC cIRcle copy
       url: https://doi.org/10.14288/1.0440665
@@ -441,6 +482,8 @@
     title: A Review of the Factors That Can Increase the Risk of Sulfide Stress Cracking in Thermomechanical Controlled Processed Pipeline Steels
     journal: Advanced Engineering Materials
     doi: 10.1002/adem.202300406
+    pdf: /assets/papers/2023-kei-a-review-of-the-factors-that.pdf
+    licence: cc-by
     note: Invited review
     year: 2023
     trainees:
@@ -464,6 +507,8 @@
     journal: Metallurgical and Materials Transactions A
     preprint: https://arxiv.org/abs/2006.08288
     doi: 10.1007/s11661-023-07070-4
+    pdf: /assets/papers/2023-pedrazzini-effect-of-substrate-bed-temperature-on.pdf
+    licence: cc-by
     year: 2023
     trainees:
     - Thibaut Dessolier
@@ -488,6 +533,8 @@
     journal: Microscopy and Microanalysis
     preprint: https://arxiv.org/abs/2212.06362
     doi: 10.1093/micmic/ozad029
+    pdf: /assets/papers/2023-gault-transmission-kikuchi-diffraction-mapping-induces-structural.pdf
+    licence: cc-by
     year: 2023
 - id: y2022
   title: '2022'
@@ -504,6 +551,8 @@
     title: 'Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics'
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2022.143876
+    pdf: /assets/papers/2022-xu-multi-scale-plasticity-homogenization-of-sn3ag.pdf
+    licence: cc-by
     year: 2022
     trainees:
     - Tianhong Gu
@@ -529,6 +578,7 @@
     journal: Materials & Design
     preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4004790
     doi: 10.1016/j.matdes.2022.110544
+    licence: cc-by-nc-nd
     year: 2022
   - authors:
     - Tea-Sung Jun
@@ -554,6 +604,8 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/2104.10648
     doi: 10.1107/S1600576721011584
+    pdf: /assets/papers/2022-birch-effective-structural-unit-analysis-in-hexagonal.pdf
+    licence: cc-by
     year: 2022
     trainees:
     - Ruth M. Birch
@@ -569,6 +621,8 @@
     journal: Journal of Electronic Materials
     preprint: https://arxiv.org/abs/2007.08266
     doi: 10.1007/s11664-020-08697-4
+    pdf: /assets/papers/2021-gu-the-role-of-lengthscale-in-the.pdf
+    licence: cc-by
     year: 2021
     trainees:
     - Tianhong Gu
@@ -600,6 +654,8 @@
     title: Mechanical properties and microstructure of additively manufactured stainless steel with laser welded joints
     journal: Materials & Design
     doi: 10.1016/j.matdes.2021.109921
+    pdf: /assets/papers/2021-zhang-mechanical-properties-and-microstructure-of-additively.pdf
+    licence: cc-by-nc-nd
     year: 2021
     trainees:
     - Dafni Daskalaki Mountanou
@@ -633,6 +689,8 @@
     title: Fracture Energy Measurement of Prismatic Plane and Σ2 Boundary in Cemented Carbide
     journal: JOM
     doi: 10.1007/s11837-021-04638-6
+    pdf: /assets/papers/2021-emmanuel-fracture-energy-measurement-of-prismatic-plane.pdf
+    licence: cc-by
     year: 2021
     trainees:
     - Max Emmanuel
@@ -684,6 +742,8 @@
     journal: Quantitative Science Studies
     preprint: https://psyarxiv.com/2hfny/
     doi: 10.1162/qss_a_00117
+    pdf: /assets/papers/2021-ball-gender-issues-in-fundamental-physics-strumia.pdf
+    licence: cc-by
     year: 2021
   - authors:
     - Isabelle Mouton
@@ -712,6 +772,8 @@
     journal: Metallurgical and Materials Transactions A
     preprint: https://arxiv.org/abs/2009.00948
     doi: 10.1007/s11661-021-06156-1
+    pdf: /assets/papers/2021-mcauliffe-quantitative-precipitate-classification-and-grain-boundary.pdf
+    licence: cc-by
     year: 2021
     trainees:
     - Thomas P. McAuliffe
@@ -790,6 +852,8 @@
     title: Mechanical and microstructural testing of wire and arc additively manufactured sheet material
     journal: Materials & Design
     doi: 10.1016/j.matdes.2020.108675
+    pdf: /assets/papers/2020-kyvelou-mechanical-and-microstructural-testing-of-wire.pdf
+    licence: cc-by
     year: 2020
     trainees:
     - Dafni Daskalaki Mountanou
@@ -916,6 +980,8 @@
     journal: 'Journal of Geophysical Research: Solid Earth'
     preprint: https://eartharxiv.org/mbwf6/
     doi: 10.1029/2019JB017867
+    pdf: /assets/papers/2019-wallis-high-angular-resolution-electron-backscatter-diffraction.pdf
+    licence: cc-by
     year: 2019
   - authors:
     - Daniel S. Gianola
@@ -1023,6 +1089,8 @@
     title: Evaluating Creep Deformation in Controlled Microstructures of Sn-3Ag-0.5Cu Solder
     journal: Journal of Electronic Materials
     doi: 10.1007/s11664-018-6744-1
+    pdf: /assets/papers/2019-gu-evaluating-creep-deformation-in-controlled-microstructures.pdf
+    licence: cc-by
     year: 2019
     trainees:
     - Tianhong Gu
@@ -1056,6 +1124,8 @@
     title: Direct volumetric measurement of crystallographic texture using acoustic waves
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2018.08.037
+    pdf: /assets/papers/2018-lan-direct-volumetric-measurement-of-crystallographic-texture.pdf
+    licence: cc-by
     year: 2018
     trainees:
     - Tea-Sung Jun
@@ -1129,6 +1199,8 @@
     title: Deformation behaviour of [001] oriented MgO using combined in-situ nano-indentation and micro-Laue diffraction
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2017.12.002
+    pdf: /assets/papers/2018-bhowmik-deformation-behaviour-of-001-oriented-mgo.pdf
+    licence: cc-by-nc-nd
     year: 2018
     trainees:
     - Tea-Sung Jun
@@ -1169,6 +1241,8 @@
     title: In situ stable crack growth at the micron scale
     journal: Nature Communications
     doi: 10.1038/s41467-017-00139-w
+    pdf: /assets/papers/2017-sernicola-in-situ-stable-crack-growth-at.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Giorgio Sernicola
@@ -1202,6 +1276,8 @@
     title: Using transmission Kikuchi diffraction to characterise α variants in an α + β titanium alloy
     journal: Journal of Microscopy
     doi: 10.1111/jmi.12569
+    pdf: /assets/papers/2017-tong-using-transmission-kikuchi-diffraction-to-characterise.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Vivian Tong
@@ -1225,6 +1301,8 @@
     title: Formation of very large ‘blocky alpha’ grains in Zircaloy-4
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2017.03.002
+    pdf: /assets/papers/2017-tong-formation-of-very-large-blocky-alpha.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Vivian Tong
@@ -1235,6 +1313,8 @@
     title: Toward predictive understanding of fatigue crack nucleation in Ni-based superalloys
     journal: JOM
     doi: 10.1007/s11837-017-2307-9
+    pdf: /assets/papers/2017-jiang-toward-predictive-understanding-of-fatigue-crack.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Jun Jiang
@@ -1246,6 +1326,8 @@
     title: 'Growth of { 112¯2 } twins in titanium: A combined experimental and modelling investigation of the local state of deformation'
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2016.12.066
+    pdf: /assets/papers/2017-guo-growth-of-112-2-twins-in.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Yi Guo
@@ -1259,6 +1341,8 @@
     title: Crystal plasticity modelling and HR-DIC measurement of slip activation and strain localization in single and oligo-crystal Ni alloys under fatigue
     journal: International Journal of Plasticity
     doi: 10.1016/j.ijplas.2016.10.001
+    pdf: /assets/papers/2017-guan-crystal-plasticity-modelling-and-hr-dic.pdf
+    licence: cc-by
     year: 2017
     trainees:
     - Jun Jiang
@@ -1274,6 +1358,8 @@
     title: Intrinsic anisotropy of strain rate sensitivity in single crystal alpha titanium
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2016.07.044
+    pdf: /assets/papers/2016-zhang-intrinsic-anisotropy-of-strain-rate-sensitivity.pdf
+    licence: cc-by
     year: 2016
     trainees:
     - Tea-Sung Jun
@@ -1288,6 +1374,8 @@
     title: Microstructurally sensitive crack nucleation around inclusions in powder metallurgy nickel-based superalloys
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2016.07.023
+    pdf: /assets/papers/2016-jiang-microstructurally-sensitive-crack-nucleation-around-inclusions.pdf
+    licence: cc-by
     year: 2016
     trainees:
     - Jun Jiang
@@ -1299,6 +1387,7 @@
     title: Determination of Ti-6242 alpha and beta slip properties using micro-pillar test and computational crystal plasticity
     journal: Journal of the Mechanics and Physics of Solids
     doi: 10.1016/j.jmps.2016.06.007
+    licence: cc-by
     year: 2016
     trainees:
     - Tea-Sung Jun
@@ -1310,6 +1399,8 @@
     title: Geometrically necessary dislocation densities in olivine obtained using high-angular resolution electron backscatter diffraction
     journal: Ultramicroscopy
     doi: 10.1016/j.ultramic.2016.06.002
+    pdf: /assets/papers/2016-wallis-geometrically-necessary-dislocation-densities-in-olivine.pdf
+    licence: cc-by
     year: 2016
   - authors:
     - Tiantian Zhang
@@ -1320,6 +1411,8 @@
     title: Crack nucleation using combined crystal plasticity modelling, high-resolution digital image correlation and high-resolution electron backscatter diffraction in a superalloy containing non-metallic inclusions under fatigue
     journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
     doi: 10.1098/rspa.2015.0792
+    pdf: /assets/papers/2016-zhang-crack-nucleation-using-combined-crystal-plasticity.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/32247
@@ -1338,6 +1431,8 @@
     title: 'Tutorial: Crystal orientations and EBSD — Or which way is up?'
     journal: Materials Characterization
     doi: 10.1016/j.matchar.2016.04.008
+    pdf: /assets/papers/2016-britton-tutorial-crystal-orientations-and-ebsd-or.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/31250
@@ -1359,6 +1454,7 @@
     title: Using coupled micropillar compression and micro-Laue diffraction to investigate deformation mechanisms in a complex metallic alloy Al13Co4
     journal: Applied Physics Letters
     doi: 10.1063/1.4944486
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/29969
@@ -1372,6 +1468,8 @@
     title: A nanoindentation investigation of local strain rate sensitivity in dual-phase Ti alloys
     journal: Journal of Alloys and Compounds
     doi: 10.1016/j.jallcom.2016.02.146
+    pdf: /assets/papers/2016-jun-a-nanoindentation-investigation-of-local-strain.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/29534
@@ -1387,6 +1485,8 @@
     title: Local strain rate sensitivity of single α phase within a dual-phase Ti alloy
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2016.01.057
+    pdf: /assets/papers/2016-jun-local-strain-rate-sensitivity-of-single.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/29031
@@ -1402,6 +1502,8 @@
     title: Deformation compatibility in a single crystalline Ni superalloy
     journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
     doi: 10.1098/rspa.2015.0690
+    pdf: /assets/papers/2016-jiang-deformation-compatibility-in-a-single-crystalline.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/28345
@@ -1416,6 +1518,7 @@
     title: Local deformation mechanisms of two-phase Ti alloy
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2015.09.016
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/26966
@@ -1443,6 +1546,8 @@
     title: Mechanical and microstructural investigations of tungsten and doped tungsten materials produced via powder injection molding
     journal: Nuclear Materials and Energy
     doi: 10.1016/j.nme.2015.04.002
+    pdf: /assets/papers/2015-antusch-mechanical-and-microstructural-investigations-of-tungsten.pdf
+    licence: cc-by-nc-nd
     year: 2015
   - authors:
     - Jun Jiang
@@ -1480,6 +1585,8 @@
     title: 〈a〉 Prismatic, 〈a〉 basal, and 〈c+a〉 slip strengths of commercially pure Zr by micro-cantilever tests
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2015.06.020
+    pdf: /assets/papers/2015-gong-a-prismatic-a-basal-and-c.pdf
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/31552
@@ -1497,6 +1604,8 @@
     title: 'Measurements of stress fields near a grain boundary: Exploring blocked arrays of dislocations in 3D'
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2015.05.041
+    pdf: /assets/papers/2015-guo-measurements-of-stress-fields-near-a.pdf
+    licence: cc-by
     year: 2015
     trainees:
     - Yi Guo
@@ -1507,6 +1616,7 @@
     title: On the mechanistic basis of deformation at the microscale in hexagonal close-packed metals
     journal: 'Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences'
     doi: 10.1098/rspa.2014.0881
+    licence: cc-by
     links:
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/23387
@@ -1519,6 +1629,8 @@
     title: The effect of pattern overlap on the accuracy of high resolution electron backscatter diffraction measurements
     journal: Ultramicroscopy
     doi: 10.1016/j.ultramic.2015.04.019
+    pdf: /assets/papers/2015-tong-the-effect-of-pattern-overlap-on.pdf
+    licence: cc-by-nc-nd
     year: 2015
     trainees:
     - Vivian Tong
@@ -1602,6 +1714,9 @@
     title: Effect of dislocation density on improved radiation hardening resistance of nano-structured tungsten–rhenium
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2014.06.013
+    pdf: /assets/papers/2014-armstrong-effect-of-dislocation-density-on-improved.pdf
+    licence: cc-by
+    licence_version: "3.0"
     year: 2014
   - authors:
     - S. C. Speller
@@ -1760,6 +1875,7 @@
     title: Strains, planes, and EBSD in materials science
     journal: Materials Today
     doi: 10.1016/S1369-7021(12)70163-3
+    licence: cc-by-nc-nd
     note: Invited
     year: 2012
   - authors:
