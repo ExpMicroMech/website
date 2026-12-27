@@ -21,7 +21,7 @@ title: "Publications"
 
 Some of our tools and intellectual property are private or commercially sensitive, so we can't release them.
 
-**Free to read:** a PDF link is the publisher's published version of an open-access paper, shared under the Creative Commons licence stated in the paper. For other papers, look for the [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below. These are often the authors' versions.
+**PDFs and sharing:** the PDFs here are published versions of open-access papers, hosted under the Creative Commons licence each was released with. You're welcome to share them with credit to the authors and publisher, but some licences don't allow commercial use or changed versions, so check the paper or its publisher page first. For other papers, look for the [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below. These are often the authors' versions.
 
 **More listings:** [Google Scholar](https://scholar.google.com/citations?user=Py3Jx9sAAAAJ&hl=en), [Scopus](https://www.scopus.com/authid/detail.url?authorId=26423529100), [ORCID](https://orcid.org/0000-0001-5343-9365) and [OpenAlex](https://openalex.org/authors/A5045775938).
 
