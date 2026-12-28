@@ -98,7 +98,7 @@
     trainees:
     - Graeme J. Francolini
   - authors:
-    - P. Alexandre
+    - Paul Alexandre
     - Ben Britton
     title: The significance of an unknown Pd-Ni-Bi telluride mineral from the Gochager Lake Ni-Cu deposit (Saskatchewan, Canada)
     journal: Mineralogical Magazine
@@ -500,7 +500,7 @@
   - authors:
     - Stella Pedrazzini
     - M. E. Pek
-    - A. K. Ackerman
+    - Abigail K. Ackerman
     - Q. Cheng
     - H. Ali
     - H. Ghadbeigi
@@ -508,10 +508,10 @@
     - Thibaut Dessolier
     - Ben Britton
     - P. Bajaj
-    - E. Jägle
+    - Eric Jägle
     - Baptiste Gault
-    - A. J. London
-    - E. Galindo-Nava
+    - Andrew J. London
+    - Enrique Galindo-Nava
     title: Effect of Substrate Bed Temperature on Solute Segregation and Mechanical Properties in Ti-6Al-4V Produced by Laser Powder Bed Fusion
     journal: Metallurgical and Materials Transactions A
     preprint: https://arxiv.org/abs/2006.08288
@@ -1210,7 +1210,7 @@
     - Leigh T. Stephenson
     - Y. Chang
     - A. K. da Silva
-    - C. H. Liebscher
+    - Christian H. Liebscher
     - Dierk Raabe
     - Ben Britton
     - M. Herbig
@@ -1324,8 +1324,8 @@
     pdf_note: This is the peer reviewed version of an article published in final form in Advanced Engineering Materials (https://doi.org/10.1002/adem.201700051). It may be used for non-commercial purposes in accordance with Wiley Terms and Conditions for Use of Self-Archived Versions.
   - authors:
     - Vivian Tong
-    - S. Joseph
-    - A. K. Ackerman
+    - Sudha Joseph
+    - Abigail K. Ackerman
     - David Dye
     - Ben Britton
     title: Using transmission Kikuchi diffraction to characterise α variants in an α + β titanium alloy
@@ -1376,7 +1376,7 @@
     - Jun Jiang
   - authors:
     - Yi Guo
-    - H. Abdolvand
+    - Hamid Abdolvand
     - Ben Britton
     - Angus J. Wilkinson
     title: 'Growth of { 112¯2 } twins in titanium: A combined experimental and modelling investigation of the local state of deformation'
@@ -1710,10 +1710,10 @@
     - Jun Jiang
     author_pdf: /assets/papers/2015-jiang-evolution-of-intragranular-stresses-and-dislocation-author-version.pdf
   - authors:
-    - H. E. Weekes
+    - Hannah E. Weekes
     - V. A. Vorontsov
     - Igor P. Dolbnya
-    - J. D. Plummer
+    - John D. Plummer
     - Finn Giuliani
     - Ben Britton
     - David Dye
@@ -1741,7 +1741,7 @@
     author_pdf: /assets/papers/2015-jiang-the-orientation-and-strain-dependence-of-author-version.pdf
   - authors:
     - Jingwei Xian
-    - S. A. Belyakov
+    - Sergei A. Belyakov
     - Ben Britton
     - Christopher M. Gourlay
     title: Heterogeneous nucleation of Cu6Sn5 in Sn–Cu–Al solders
@@ -1784,11 +1784,11 @@
     licence_version: "3.0"
     year: 2014
   - authors:
-    - S. C. Speller
+    - Susie C. Speller
     - P. Dudin
-    - S. Fitzgerald
-    - G. M. Hughes
-    - K. Kruska
+    - Steve Fitzgerald
+    - Gareth M. Hughes
+    - Karen Kruska
     - Ben Britton
     - A. Krzton-Maziopa
     - E. Pomjakushina
@@ -1814,11 +1814,11 @@
     - Yi Guo
     author_pdf: /assets/papers/2014-guo-slip-bandgrain-boundary-interactions-in-commercial-author-version.pdf
   - authors:
-    - D. Rugg
+    - David Rugg
     - Ben Britton
     - Jicheng Gong
     - Angus J. Wilkinson
-    - P. A. J. Bagot
+    - Paul A. J. Bagot
     title: In-service materials support for safety critical applications – A case study of a high strength Ti-alloy using advanced experimental and modelling techniques
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2014.01.031
@@ -1956,9 +1956,9 @@
     trainees:
     - Jun Jiang
   - authors:
-    - S. C. Speller
+    - Susie C. Speller
     - Ben Britton
-    - G. M. Hughes
+    - Gareth M. Hughes
     - A. Krzton-Maziopa
     - E. Pomjakushina
     - K. Conder
@@ -1980,9 +1980,9 @@
   numbering: journal
   items:
   - authors:
-    - S. C. Speller
+    - Susie C. Speller
     - Ben Britton
-    - G. M. Hughes
+    - Gareth M. Hughes
     - S. Lozano-Perez
     - A. T. Boothroyd
     - E. Pomjakushina
@@ -2124,10 +2124,10 @@
     - Jessica White
     - David Wallis
     - Jiří Dluhoš
-    - V. Ondračka
+    - Vaclav Ondračka
     - G. Xia
     - Z. Wan
-    - R. Dubosq
+    - Renelle Dubosq
     title: Enhancing context-sensitive large-area microstructural analysis with electron channeling pattern-informed electron channeling contrast imaging
     journal: 'IOP Conference Series: Materials Science and Engineering'
     year: 2026
@@ -2240,7 +2240,7 @@
     - Jun Jiang
   - authors:
     - Jingwei Xian
-    - S. A. Belyakov
+    - Sergei A. Belyakov
     - Ben Britton
     - Christopher M. Gourlay
     title: Heterogeneous nucleation of bulk Cu6Sn5 in Sn-Ag-Cu-Al and Sn-Cu-Al solders
@@ -2352,8 +2352,8 @@
     - Ruth M. Birch
     - H. Eunike
     - M. Button
-    - J. Yeap
-    - R. Dubosq
+    - Joey Yeap
+    - Renelle Dubosq
     - Ben Britton
     title: 'From deep space to deeper insights: multi-modal characterization of Gibeon meteorite'
     journal: University of British Columbia
@@ -2370,7 +2370,7 @@
     - C. Maws
     - H. Eunike
     - B. Patrick
-    - J. Yeap
+    - Joey Yeap
     - Ben Britton
     title: 'Round robin study: X-ray diffraction of LaB6 standard reference material'
     journal: University of British Columbia
