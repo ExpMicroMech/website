@@ -51,3 +51,10 @@ A variant pair from the isolated grain that intersect at the twin interface. Fro
 {% include youtube.html id="Pk34FrIedZE" title="Steel in backscattered electrons" %}
 
 3D backscatter electron micrograph of steel collected by Dr Ruth Birch at UBC (advised by Professor Ben Britton and Professor Warren Poole). This is a collection of 200 × 200 µm² slices stacked together from a 3D dataset.
+
+## Reusing images and videos
+{: #reuse}
+
+Unless otherwise stated, the images, figures, videos and other graphics on this website remain the copyright of their creators or other rights holders. Please do not copy, adapt or redistribute them without prior written permission from the original creator. If you are not sure who created an item, {% include email.html who="ubc" label="contact us" %} and we will help you find out.
+
+Where an item carries its own licence, such as a Creative Commons licence on a published paper or dataset, the terms of that licence apply.
