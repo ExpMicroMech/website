@@ -412,3 +412,6 @@ table.courses{table-layout:fixed;overflow-wrap:normal}
 .video-play::after{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -7px;border-style:solid;border-width:11px 0 11px 19px;border-color:transparent transparent transparent #fff}
 .video-play:hover::before,.video-play:focus-visible::before{background:var(--accent-text)}
 .video-play:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Land acknowledgement sits on its own line at every width */
+footer p.land-ack{display:block;max-width:44rem;margin:1rem auto .5rem;line-height:1.5}
