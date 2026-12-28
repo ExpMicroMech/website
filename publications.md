@@ -21,7 +21,13 @@ title: "Publications"
 
 Some of our tools and intellectual property are private or commercially sensitive, so we can't release them.
 
-**PDFs and sharing:** links marked PDF are published versions, hosted under the licence each was released with or the publisher's rules for authors. Links marked PDF (author version) are copies from arXiv or Imperial's Spiral repository, which may differ from the published paper; please cite the published version. Accepted manuscripts from Elsevier journals are shared under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Some licences don't allow commercial use or changed versions, so check before reusing. For other papers, look for the [Spiral](https://spiral.imperial.ac.uk/), [UBC cIRcle](https://circle.ubc.ca/) and [arXiv](https://arxiv.org) links below. These are often the authors' versions.
+**Reusing our work:** please cite the published version, and check each paper's licence (often on its first page) before reusing text or figures.
+
+- **CC BY:** reuse and adapt, with credit and a note of any changes.
+- **NC** in the licence means no commercial use; **ND** means no sharing of changed versions.
+- **No licence shown:** you will usually need the publisher's permission.
+
+Accepted manuscripts from Elsevier journals are shared under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Author versions may differ from the published paper, and some PDFs here have compressed figures, so use the publisher's copy for full quality. No PDF? Try the Spiral, UBC cIRcle or arXiv links under the paper.
 
 **Data:** links marked Data go to the matching dataset on Zenodo. All our datasets are listed on the [data page]({{ '/data/' | relative_url }}).
 
