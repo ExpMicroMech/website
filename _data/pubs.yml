@@ -4,7 +4,7 @@
 # Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
 # Open-access papers only: licence (e.g. cc-by) and pdf (path under /assets/papers/; publisher's version).
 # show_licence: true adds a CC BY 4.0 link beside the PDF, for files that don't state their licence.
-# author_pdf: path to the author version (from arXiv); pdf_note: any notice a publisher asks for.
+# author_pdf: path to the author version (from arXiv or Spiral); pdf_note: any notice a publisher asks for.
 - id: under-review
   title: Pre-prints (under review)
   items:
@@ -649,6 +649,7 @@
     year: 2021
     trainees:
     - Suki Adande
+    author_pdf: /assets/papers/2021-liu-cold-dwell-fatigue-analyses-integrating-crystal-author-version.pdf
   - authors: []
     title: Material Goals Towards Equity Along the STEM and LGBTQIA+ Spectra
     journal: JOM
@@ -820,6 +821,7 @@
     year: 2021
     trainees:
     - Tianhong Gu
+    author_pdf: /assets/papers/2021-xu-intermetallic-size-and-morphology-effects-on-author-version.pdf
 - id: y2020
   title: '2020'
   numbering: journal
@@ -891,6 +893,7 @@
     year: 2020
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2020-mcgilvery-characterisation-of-carbonaceous-deposits-on-diesel-author-version.pdf
   - authors:
     - Ayan Bhowmik
     - Junyi Lee
@@ -910,6 +913,7 @@
     - Suki Adande
     - Tea-Sung Jun
     - Giorgio Sernicola
+    author_pdf: /assets/papers/2020-bhowmik-investigating-spatio-temporal-deformation-in-single-author-version.pdf
   - authors:
     - Thomas P. McAuliffe
     - Alex Foden
@@ -1088,6 +1092,7 @@
     year: 2019
     trainees:
     - Siyang Wang
+    author_pdf: /assets/papers/2019-wang-variable-temperature-micropillar-compression-to-reveal-author-version.pdf
   - authors:
     - Vivian Tong
     - Alexander J. Knowles
@@ -1175,6 +1180,7 @@
     trainees:
     - Qinmeng Luan
     - Tea-Sung Jun
+    author_pdf: /assets/papers/2018-luan-strain-rate-sensitivity-in-commercial-pure-author-version.pdf
   - authors:
     - Mathew Niania
     - Renaud Podor
@@ -1188,6 +1194,7 @@
     journal: Journal of Materials Chemistry A
     doi: 10.1039/C8TA01341A
     year: 2018
+    author_pdf: /assets/papers/2018-niania-in-situ-study-of-strontium-segregation-author-version.pdf
   - authors:
     - Andrew J. Breen
     - Isabelle Mouton
@@ -1255,6 +1262,8 @@
     journal: 'Journal of Geophysical Research: Solid Earth'
     doi: 10.1002/2017JB014513
     year: 2017
+    pdf: /assets/papers/2017-wallis-dislocation-interactions-in-olivine-revealed-by.pdf
+    pdf_note: © 2017 American Geophysical Union. An edited version of this paper was published by AGU.
   - authors:
     - Yongjuan Jing
     - Diyao Su
@@ -1267,6 +1276,7 @@
     year: 2017
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2017-jing-the-development-of-high-strength-brazing-author-version.pdf
   - authors:
     - Giorgio Sernicola
     - Tommaso Giovannini
@@ -1298,12 +1308,15 @@
     year: 2017
     trainees:
     - Tea-Sung Jun
+    author_pdf: /assets/papers/2017-knowles-a-new-beta-titanium-alloy-system-author-version.pdf
   - authors:
     - Ben Britton
     title: Comment on ‘An Experimental Study on Evolution of Grain-Scale Stress/Strain and Geometrical Necessary Dislocations in Advanced TA15 Titanium Alloy during Uniaxial Tension Deformation’
     journal: Advanced Engineering Materials
     doi: 10.1002/adem.201700051
     year: 2017
+    author_pdf: /assets/papers/2017-britton-comment-on-an-experimental-study-on-author-version.pdf
+    pdf_note: This is the peer reviewed version of an article published in final form in Advanced Engineering Materials (https://doi.org/10.1002/adem.201700051). It may be used for non-commercial purposes in accordance with Wiley Terms and Conditions for Use of Self-Archived Versions.
   - authors:
     - Vivian Tong
     - S. Joseph
@@ -1332,6 +1345,7 @@
     year: 2017
     trainees:
     - Tea-Sung Jun
+    author_pdf: /assets/papers/2017-ashton-the-effect-of-the-beta-phase-author-version.pdf
   - authors:
     - Vivian Tong
     - Ben Britton
@@ -1563,6 +1577,7 @@
     trainees:
     - Tea-Sung Jun
     - Giorgio Sernicola
+    pdf: /assets/papers/2016-jun-local-deformation-mechanisms-of-two-phase.pdf
 - id: y2015
   title: '2015'
   numbering: journal
@@ -1601,6 +1616,7 @@
     year: 2015
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2015-jiang-on-the-mechanistic-basis-of-fatigue-author-version.pdf
   - authors:
     - Tiantian Zhang
     - Jun Jiang
@@ -1613,6 +1629,7 @@
     year: 2015
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2015-zhang-slip-localization-and-fatigue-crack-nucleation-author-version.pdf
   - authors:
     - Jicheng Gong
     - Ben Britton
@@ -1658,6 +1675,7 @@
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/23387
     year: 2015
+    pdf: /assets/papers/2015-britton-on-the-mechanistic-basis-of-deformation.pdf
   - authors:
     - Vivian Tong
     - Jun Jiang
@@ -1685,6 +1703,7 @@
     year: 2015
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2015-jiang-evolution-of-intragranular-stresses-and-dislocation-author-version.pdf
   - authors:
     - H. E. Weekes
     - V. A. Vorontsov
@@ -1700,6 +1719,7 @@
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/24044
     year: 2015
+    author_pdf: /assets/papers/2015-weekes-in-situ-micropillar-deformation-of-hydrides-author-version.pdf
   - authors:
     - Jun Jiang
     - Ben Britton
@@ -1713,6 +1733,7 @@
     year: 2015
     trainees:
     - Jun Jiang
+    author_pdf: /assets/papers/2015-jiang-the-orientation-and-strain-dependence-of-author-version.pdf
   - authors:
     - Jingwei Xian
     - S. A. Belyakov
@@ -1745,6 +1766,8 @@
     year: 2014
     trainees:
     - Jun Jiang
+    pdf: /assets/papers/2014-wilkinson-measurement-of-probability-distributions-for-internal.pdf
+    pdf_note: © 2014 AIP Publishing. This article may be downloaded for personal use only. Any other use requires prior permission of the author and AIP Publishing. It appeared in Applied Physics Letters 105, 181907 (2014), https://doi.org/10.1063/1.4901219.
   - authors:
     - David E. J. Armstrong
     - Ben Britton
@@ -1784,6 +1807,7 @@
     year: 2014
     trainees:
     - Yi Guo
+    author_pdf: /assets/papers/2014-guo-slip-bandgrain-boundary-interactions-in-commercial-author-version.pdf
   - authors:
     - D. Rugg
     - Ben Britton
@@ -1906,6 +1930,7 @@
     journal: Acta Materialia
     doi: 10.1016/j.actamat.2012.07.004
     year: 2012
+    author_pdf: /assets/papers/2012-britton-stress-fields-and-geometrically-necessary-dislocation-author-version.pdf
   - authors:
     - Angus J. Wilkinson
     - Ben Britton
@@ -2405,6 +2430,7 @@
     links:
     - label: OSF copy
       url: https://osf.io/5x6mr/
+    author_pdf: /assets/papers/2019-britton-the-reward-and-risk-of-social-author-version.pdf
   - authors:
     - Ben Britton
     title: Energizing Our Future
