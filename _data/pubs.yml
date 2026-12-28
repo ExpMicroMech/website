@@ -499,15 +499,15 @@
     - Sarah Hiew Sze Kei
   - authors:
     - Stella Pedrazzini
-    - M. E. Pek
+    - Ming En Pek
     - Abigail K. Ackerman
     - Q. Cheng
-    - H. Ali
-    - H. Ghadbeigi
-    - K. Mumtaz
+    - Haider Ali
+    - Hassan Ghadbeigi
+    - Kamran Mumtaz
     - Thibaut Dessolier
     - Ben Britton
-    - P. Bajaj
+    - Priyanshu Bajaj
     - Eric Jägle
     - Baptiste Gault
     - Andrew J. London
@@ -1038,7 +1038,7 @@
     - Paraskevas Kontis
     - Leigh T. Stephenson
     - Dierk Raabe
-    - M. Herbig
+    - Michael Herbig
     - Ben Britton
     - Baptiste Gault
     title: Quantification challenges for atom probe tomography of hydrogen and deuterium in Zircaloy-4
@@ -1203,17 +1203,17 @@
   - authors:
     - Andrew J. Breen
     - Isabelle Mouton
-    - W. Lu
+    - Wenjun Lu
     - Siyang Wang
     - Agnieszka Szczepaniak
     - Paraskevas Kontis
     - Leigh T. Stephenson
-    - Y. Chang
-    - A. K. da Silva
+    - Yanhong Chang
+    - Alisson K. da Silva
     - Christian H. Liebscher
     - Dierk Raabe
     - Ben Britton
-    - M. Herbig
+    - Michael Herbig
     - Baptiste Gault
     title: Atomic scale analysis of grain boundary deuteride growth front in Zircaloy-4
     journal: Scripta Materialia
@@ -1421,7 +1421,7 @@
     - Tea-Sung Jun
   - authors:
     - Jun Jiang
-    - J. Yang
+    - Jie Yang
     - Tiantian Zhang
     - J. Zou
     - Y. Wang
@@ -1655,9 +1655,9 @@
     - David M. Collins
     - Edmund Tarleton
     - Felix Hofmann
-    - J. Tischler
-    - W. Liu
-    - R. Xu
+    - Jonathan Z. Tischler
+    - Wenjun Liu
+    - Ruqing Xu
     - Angus J. Wilkinson
     - Ben Britton
     title: 'Measurements of stress fields near a grain boundary: Exploring blocked arrays of dislocations in 3D'
@@ -1711,7 +1711,7 @@
     author_pdf: /assets/papers/2015-jiang-evolution-of-intragranular-stresses-and-dislocation-author-version.pdf
   - authors:
     - Hannah E. Weekes
-    - V. A. Vorontsov
+    - Vassili A. Vorontsov
     - Igor P. Dolbnya
     - John D. Plummer
     - Finn Giuliani
@@ -1785,16 +1785,16 @@
     year: 2014
   - authors:
     - Susie C. Speller
-    - P. Dudin
+    - Pavel Dudin
     - Steve Fitzgerald
     - Gareth M. Hughes
     - Karen Kruska
     - Ben Britton
-    - A. Krzton-Maziopa
-    - E. Pomjakushina
-    - K. Conder
-    - A. Barinov
-    - C. R. M. Grovenor
+    - Anna Krzton-Maziopa
+    - Ekaterina Pomjakushina
+    - Kazimierz Conder
+    - Alexei Barinov
+    - Christopher R. M. Grovenor
     title: High-resolution characterization of microstructural evolution inRbxFe2−ySe2crystals on annealing
     journal: Physical Review B
     doi: 10.1103/PhysRevB.90.024520
@@ -1959,11 +1959,11 @@
     - Susie C. Speller
     - Ben Britton
     - Gareth M. Hughes
-    - A. Krzton-Maziopa
-    - E. Pomjakushina
-    - K. Conder
-    - A. T. Boothroyd
-    - C. R. M. Grovenor
+    - Anna Krzton-Maziopa
+    - Ekaterina Pomjakushina
+    - Kazimierz Conder
+    - Andrew T. Boothroyd
+    - Christopher R. M. Grovenor
     title: Microstructural analysis of phase separation in iron chalcogenide superconductors
     journal: Superconductor Science and Technology
     doi: 10.1088/0953-2048/25/8/084023
@@ -1983,11 +1983,11 @@
     - Susie C. Speller
     - Ben Britton
     - Gareth M. Hughes
-    - S. Lozano-Perez
-    - A. T. Boothroyd
-    - E. Pomjakushina
-    - K. Conder
-    - C. R. M. Grovenor
+    - Sergio Lozano-Perez
+    - Andrew T. Boothroyd
+    - Ekaterina Pomjakushina
+    - Kazimierz Conder
+    - Christopher R. M. Grovenor
     title: Analysis of local chemical and structural inhomogeneities in FeySe1−xTex single crystals
     journal: Applied Physics Letters
     doi: 10.1063/1.3659302
@@ -2001,7 +2001,7 @@
     doi: 10.1016/j.ultramic.2011.05.007
     year: 2011
   - authors:
-    - P. D. Littlewood
+    - Philip D. Littlewood
     - Ben Britton
     - Angus J. Wilkinson
     title: Geometrically necessary dislocation density distributions in Ti–6Al–4V deformed in tension
@@ -2014,13 +2014,13 @@
   items:
   - authors:
     - Ben Britton
-    - C. Maurice
-    - R. Fortunier
-    - J. H. Driver
-    - A. P. Day
-    - G. Meaden
-    - D. J. Dingley
-    - K. Mingard
+    - Claire Maurice
+    - Roland Fortunier
+    - Julian H. Driver
+    - Austin P. Day
+    - Graham Meaden
+    - David J. Dingley
+    - Ken P. Mingard
     - Angus J. Wilkinson
     title: Factors affecting the accuracy of high resolution electron backscatter diffraction when using simulated patterns
     journal: Ultramicroscopy
@@ -2037,9 +2037,9 @@
     year: 2010
   - authors:
     - Angus J. Wilkinson
-    - E. E. Clarke
+    - Eleanor E. Clarke
     - Ben Britton
-    - P. D. Littlewood
+    - Philip D. Littlewood
     - Phani S. Karamched
     title: 'High-resolution electron backscatter diffraction: An emerging tool for studying local deformation'
     journal: The Journal of Strain Analysis for Engineering Design
@@ -2052,7 +2052,7 @@
   items:
   - authors:
     - Ben Britton
-    - H. Liang
+    - Hong Liang
     - Fionn P. E. Dunne
     - Angus J. Wilkinson
     title: 'The effect of crystal orientation on the indentation response of commercially pure titanium: experiments and simulations'
@@ -2061,7 +2061,7 @@
     year: 2009
   - authors:
     - Ben Britton
-    - D. Randman
+    - David Randman
     - Angus J. Wilkinson
     title: Nanoindentation study of slip transfer phenomenon at grain boundaries
     journal: Journal of Materials Research
@@ -2125,8 +2125,8 @@
     - David Wallis
     - Jiří Dluhoš
     - Vaclav Ondračka
-    - G. Xia
-    - Z. Wan
+    - Guangrui Xia
+    - Zeyu Wan
     - Renelle Dubosq
     title: Enhancing context-sensitive large-area microstructural analysis with electron channeling pattern-informed electron channeling contrast imaging
     journal: 'IOP Conference Series: Materials Science and Engineering'
@@ -2333,7 +2333,7 @@
     author_pdf: /assets/papers/2019-tong-understanding-plasticity-in-zirconium-using-in-author-version.pdf
   - authors:
     - Jim L. R. Hickey
-    - S. Rouland
+    - Solene Rouland
     - Ben Britton
     title: Heterogeneous local plastic deformation revealed using in-situ tensile testing and high angular resolution electron backscatter diffraction
     journal: arXiv
@@ -2348,10 +2348,10 @@
   items:
   - authors:
     - M. Haroon Qaiser
-    - A. von der Handt
+    - Anette von der Handt
     - Ruth M. Birch
-    - H. Eunike
-    - M. Button
+    - Heli Eunike
+    - Mark Button
     - Joey Yeap
     - Renelle Dubosq
     - Ben Britton
@@ -2367,9 +2367,9 @@
     - Ruth M. Birch
   - authors:
     - M. Haroon Qaiser
-    - C. Maws
-    - H. Eunike
-    - B. Patrick
+    - Cole Maws
+    - Heli Eunike
+    - Brian O. Patrick
     - Joey Yeap
     - Ben Britton
     title: 'Round robin study: X-ray diffraction of LaB6 standard reference material'
@@ -2384,7 +2384,7 @@
   - authors:
     - Ben Britton
     - M. Haroon Qaiser
-    - R. Yeap
+    - Joey Yeap
     title: Characterization Facilities at UBC - Survey and Data Analysis Report (2025/26)
     journal: Characterization@UBC Research Cluster
     year: 2026
