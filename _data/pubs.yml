@@ -650,7 +650,11 @@
     trainees:
     - Suki Adande
     author_pdf: /assets/papers/2021-liu-cold-dwell-fatigue-analyses-integrating-crystal-author-version.pdf
-  - authors: []
+  - authors:
+    - Ben Britton
+    - Jennifer Carter
+    - Matt Korey
+    - Liz Roccoforte
     title: Material Goals Towards Equity Along the STEM and LGBTQIA+ Spectra
     journal: JOM
     doi: 10.1007/s11837-021-04829-1
