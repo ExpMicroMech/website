@@ -17,4 +17,10 @@ description: "Every page on the ExpMicroMech website, grouped by section, with a
 </ul>
 </section>
 {% endif %}{% endfor %}
+<section>
+<h2>Site information</h2>
+<ul>
+<li><a href="{{ '/accessibility/' | relative_url }}">Accessibility</a><span>How to report a problem or ask for another format.</span></li>
+</ul>
+</section>
 </div>
