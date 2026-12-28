@@ -78,6 +78,9 @@
     journal: bioRxiv
     preprint: https://doi.org/10.1101/2025.09.25.678486
     doi: 10.1101/2025.09.25.678486
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.24964961
     year: 2025
 - id: in-press
   title: In press
@@ -92,6 +95,9 @@
     journal: Journal of Microscopy
     preprint: https://arxiv.org/abs/2604.14187
     doi: 10.1111/jmi.70197
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.23679026
     pdf: /assets/papers/2027-francolini-correlative-microstructural-analysis-of-a-weathered.pdf
     licence: cc-by-nc-nd
     year: 2027
@@ -125,6 +131,11 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2608.01210
     doi: 10.1016/j.ultramic.2026.114463
+    links:
+    - label: Data (EBSD)
+      url: https://doi.org/10.5281/zenodo.21703145
+    - label: Data (other)
+      url: https://doi.org/10.5281/zenodo.19349148
     pdf: /assets/papers/2027-berners-ebsd-and-subtle-crystallographic-differences-a.pdf
     licence: cc-by
     year: 2027
@@ -151,6 +162,9 @@
     journal: 'Journal of Geophysical Research: Solid Earth'
     preprint: https://arxiv.org/abs/2605.09398
     doi: 10.1029/2026JB034771
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.20128369
     pdf: /assets/papers/2026-qaiser-characterizing-dislocation-substructures-in-creep-deformed.pdf
     licence: cc-by
     year: 2026
@@ -195,6 +209,9 @@
     journal: Journal of Microscopy
     preprint: https://arxiv.org/abs/2603.22628
     doi: 10.1111/jmi.70119
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.18157637
     pdf: /assets/papers/2026-zhang-dynamical-simulation-of-on-axis-transmission.pdf
     licence: cc-by-nc-nd
     year: 2026
@@ -227,6 +244,9 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/2507.00354
     doi: 10.1107/S1600576726000567
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.15778499
     pdf: /assets/papers/2026-qaiser-astroecp-towards-more-practical-electron-channeling.pdf
     licence: cc-by
     year: 2026
@@ -281,6 +301,9 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2509.23039
     doi: 10.1016/j.ultramic.2025.114304
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.17905368
     pdf: /assets/papers/2026-britton-angular-resolution-enhancement-of-electron-backscatter.pdf
     licence: cc-by-nc
     year: 2026
@@ -302,6 +325,9 @@
     journal: ACS Nano
     preprint: https://arxiv.org/abs/2506.22575
     doi: 10.1021/acsnano.5c10753
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.15741760
     year: 2025
     trainees:
     - Tianbi Zhang
@@ -317,6 +343,9 @@
     journal: Microscopy and Microanalysis
     preprint: https://arxiv.org/abs/2504.11624
     doi: 10.1093/mam/ozaf076
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.15192783
     year: 2025
     trainees:
     - Tianbi Zhang
@@ -348,6 +377,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2411.13018
     doi: 10.1016/j.matchar.2025.114853
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.14111773
     pdf: /assets/papers/2025-zhang-comparison-of-kikuchi-diffraction-geometries-in.pdf
     licence: cc-by-nc-nd
     year: 2025
@@ -361,6 +393,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2408.16901
     doi: 10.1016/j.matchar.2025.114838
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.14854284
     pdf: /assets/papers/2025-francolini-microstructural-characterization-to-reveal-evidence-of.pdf
     licence: cc-by-nc
     year: 2025
@@ -393,6 +428,9 @@
     journal: Scripta Materialia
     preprint: https://arxiv.org/abs/2408.16788
     doi: 10.1016/j.scriptamat.2024.116459
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.13380514
     pdf: /assets/papers/2025-birch-improving-parent-austenite-twinned-grain-reconstruction.pdf
     licence: cc-by
     year: 2025
@@ -411,6 +449,9 @@
     title: Understanding the deformation creep and role of intermetallic compound-microstructure in Sn-Ag-Cu solders
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2024.147429
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.13970718
     pdf: /assets/papers/2024-gu-understanding-the-deformation-creep-and-role.pdf
     licence: cc-by
     year: 2024
@@ -437,6 +478,9 @@
     journal: Acta Materialia
     preprint: https://arxiv.org/abs/2402.17093
     doi: 10.1016/j.actamat.2024.120151
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.10689658
     pdf: /assets/papers/2024-birch-improved-understanding-of-the-growth-of.pdf
     licence: cc-by
     year: 2024
@@ -464,6 +508,9 @@
     journal: Micron
     preprint: https://arxiv.org/abs/2311.14888
     doi: 10.1016/j.micron.2023.103582
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.10207835
     year: 2024
     trainees:
     - Tianbi Zhang
@@ -475,6 +522,9 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2306.14167
     doi: 10.1016/j.ultramic.2023.113902
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.8030031
     year: 2024
     trainees:
     - Tianbi Zhang
@@ -529,6 +579,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2303.08311
     doi: 10.1016/j.matchar.2023.112988
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.7971363
     year: 2023
     trainees:
     - Ruth M. Birch
@@ -561,6 +614,9 @@
     title: 'Multi-scale plasticity homogenization of Sn–3Ag-0.5Cu: From β-Sn micropillars to polycrystals with intermetallics'
     journal: 'Materials Science and Engineering: A'
     doi: 10.1016/j.msea.2022.143876
+    links:
+    - label: Data
+      url: https://zenodo.org/records/7039031
     pdf: /assets/papers/2022-xu-multi-scale-plasticity-homogenization-of-sn3ag.pdf
     licence: cc-by
     year: 2022
@@ -574,6 +630,9 @@
     journal: Micron
     preprint: https://arxiv.org/abs/2201.02501
     doi: 10.1016/j.micron.2022.103268
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.5828204
     year: 2022
     trainees:
     - Ning Fang
@@ -604,6 +663,9 @@
     title: In-situ diffraction based observations of slip near phase boundaries in titanium through micropillar compression
     journal: Materials Characterization
     doi: 10.1016/j.matchar.2021.111695
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4891963
     year: 2022
     trainees:
     - Tea-Sung Jun
@@ -615,6 +677,9 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/2104.10648
     doi: 10.1107/S1600576721011584
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4632039
     show_licence: true
     pdf: /assets/papers/2022-birch-effective-structural-unit-analysis-in-hexagonal.pdf
     licence: cc-by
@@ -633,6 +698,9 @@
     journal: Journal of Electronic Materials
     preprint: https://arxiv.org/abs/2007.08266
     doi: 10.1007/s11664-020-08697-4
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4428305
     pdf: /assets/papers/2021-gu-the-role-of-lengthscale-in-the.pdf
     licence: cc-by
     year: 2021
@@ -689,7 +757,7 @@
     doi: 10.1016/j.matchar.2021.111070
     links:
     - label: Data
-      url: https://zenodo.org/record/4001600#.X0d7P8hKiMo
+      url: https://doi.org/10.5281/zenodo.4001600
     year: 2021
     trainees:
     - Thibaut Dessolier
@@ -722,6 +790,9 @@
     journal: 'Materials Science and Engineering: A'
     preprint: https://arxiv.org/abs/2101.04042
     doi: 10.1016/j.msea.2021.140800
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4432446
     year: 2021
     trainees:
     - Zhuocheng Xu
@@ -735,6 +806,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/2102.03279
     doi: 10.1016/j.matchar.2021.111071
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4642312
     year: 2021
     trainees:
     - Chris Bilsland
@@ -747,6 +821,9 @@
     journal: 'Materials Science and Engineering: A'
     preprint: https://arxiv.org/abs/2007.11890
     doi: 10.1016/j.msea.2021.141227
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4672623
     year: 2021
     trainees:
     - Yi Guo
@@ -808,6 +885,9 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/1909.00347
     doi: 10.1016/j.ultramic.2020.113130
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4282885
     year: 2021
     trainees:
     - Vivian Tong
@@ -839,6 +919,9 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/2005.10581
     doi: 10.1016/j.ultramic.2020.113132
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.3837276
     year: 2020
     trainees:
     - Thomas P. McAuliffe
@@ -851,6 +934,9 @@
     journal: Acta Materialia
     preprint: https://arxiv.org/abs/2003.13610
     doi: 10.1016/j.actamat.2020.09.038
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.4032418
     year: 2020
     trainees:
     - Siyang Wang
@@ -864,6 +950,9 @@
     journal: Acta Materialia
     preprint: http://arxiv.org/abs/2006.05904
     doi: 10.1016/j.actamat.2020.06.013
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.3901664
     year: 2020
     trainees:
     - Tianhong Gu
@@ -930,6 +1019,11 @@
     journal: Ultramicroscopy
     preprint: https://arxiv.org/abs/1908.04084
     doi: 10.1016/j.ultramic.2020.112944
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.3617455
+    - label: Example data
+      url: https://doi.org/10.5281/zenodo.3737987
     year: 2020
     trainees:
     - Thomas P. McAuliffe
@@ -965,6 +1059,9 @@
     journal: Acta Materialia
     preprint: https://arxiv.org/abs/1909.00674
     doi: 10.1016/j.actamat.2019.10.031
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.3521826
     year: 2019
     trainees:
     - Yi Guo
@@ -1003,6 +1100,9 @@
     journal: Scripta Materialia
     preprint: https://arxiv.org/abs/1903.11558
     doi: 10.1016/j.scriptamat.2019.08.006
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.3363737
     year: 2019
     trainees:
     - Siyang Wang
@@ -1069,6 +1169,9 @@
     journal: Physical Review B
     preprint: https://arxiv.org/abs/1810.09525
     doi: 10.1103/physrevb.99.064115
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.2565061
     year: 2019
     author_pdf: /assets/papers/2019-winkelmann-constraints-on-the-effective-electron-energy-author-version.pdf
   - authors:
@@ -1083,6 +1186,9 @@
     journal: 'Materials Science and Engineering: A'
     preprint: https://arxiv.org/abs/1812.07250
     doi: 10.1016/j.msea.2019.01.032
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.2536520
     year: 2019
     trainees:
     - Tea-Sung Jun
@@ -1094,6 +1200,9 @@
     title: Variable temperature micropillar compression to reveal ⟨a⟩ basal slip properties of Zircaloy-4
     journal: Scripta Materialia
     doi: 10.1016/j.scriptamat.2018.12.014
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.2419902
     year: 2019
     trainees:
     - Siyang Wang
@@ -1107,6 +1216,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/1809.07283
     doi: 10.1016/j.matchar.2018.11.014
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.1488072
     year: 2019
     trainees:
     - Vivian Tong
@@ -1120,6 +1232,9 @@
     journal: Journal of Nuclear Materials
     preprint: https://arxiv.org/abs/1807.11927
     doi: 10.1016/j.jnucmat.2018.11.011
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.1481824
     year: 2019
     trainees:
     - Ruth M. Birch
@@ -1152,6 +1267,11 @@
     journal: Journal of Applied Crystallography
     preprint: https://arxiv.org/abs/1804.02602
     doi: 10.1107/S1600576718010373
+    links:
+    - label: Example data
+      url: https://doi.org/10.5281/zenodo.3737987
+    - label: Example pattern
+      url: https://doi.org/10.5281/zenodo.1450892
     year: 2018
     trainees:
     - Vivian Tong
@@ -1231,6 +1351,9 @@
     journal: Materials Characterization
     preprint: https://arxiv.org/abs/1804.08754
     doi: 10.1016/j.matchar.2018.06.001
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.1283450
     year: 2018
     trainees:
     - Vivian Tong
@@ -1293,6 +1416,9 @@
     title: In situ stable crack growth at the micron scale
     journal: Nature Communications
     doi: 10.1038/s41467-017-00139-w
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.398831
     pdf: /assets/papers/2017-sernicola-in-situ-stable-crack-growth-at.pdf
     licence: cc-by
     year: 2017
@@ -1331,6 +1457,9 @@
     title: Using transmission Kikuchi diffraction to characterise α variants in an α + β titanium alloy
     journal: Journal of Microscopy
     doi: 10.1111/jmi.12569
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.439334
     pdf: /assets/papers/2017-tong-using-transmission-kikuchi-diffraction-to-characterise.pdf
     licence: cc-by
     year: 2017
@@ -1443,6 +1572,9 @@
     title: Determination of Ti-6242 alpha and beta slip properties using micro-pillar test and computational crystal plasticity
     journal: Journal of the Mechanics and Physics of Solids
     doi: 10.1016/j.jmps.2016.06.007
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.56353
     licence: cc-by
     year: 2016
     trainees:
@@ -1470,6 +1602,8 @@
     pdf: /assets/papers/2016-zhang-crack-nucleation-using-combined-crystal-plasticity.pdf
     licence: cc-by
     links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.33847
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/32247
     year: 2016
@@ -1512,6 +1646,8 @@
     doi: 10.1063/1.4944486
     licence: cc-by
     links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.47061
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/29969
     year: 2016
@@ -1527,6 +1663,8 @@
     pdf: /assets/papers/2016-jun-a-nanoindentation-investigation-of-local-strain.pdf
     licence: cc-by
     links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.32145
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/29534
     year: 2016
@@ -1561,6 +1699,8 @@
     pdf: /assets/papers/2016-jiang-deformation-compatibility-in-a-single-crystalline.pdf
     licence: cc-by
     links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.31710
     - label: Spiral copy
       url: https://spiral.imperial.ac.uk/handle/10044/1/28345
     year: 2016
@@ -1689,6 +1829,9 @@
     title: The effect of pattern overlap on the accuracy of high resolution electron backscatter diffraction measurements
     journal: Ultramicroscopy
     doi: 10.1016/j.ultramic.2015.04.019
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.17144
     pdf: /assets/papers/2015-tong-the-effect-of-pattern-overlap-on.pdf
     licence: cc-by-nc-nd
     year: 2015
@@ -2197,6 +2340,9 @@
     year: 2018
     preprint: http://arxiv.org/abs/1710.00728
     doi: 10.1088/1757-899x/304/1/012003
+    links:
+    - label: Example data
+      url: https://doi.org/10.5281/zenodo.1434868
     pdf: /assets/papers/2018-britton-understanding-deformation-with-high-angular-resolution.pdf
     licence: cc-by
     licence_version: "3.0"
