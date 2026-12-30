@@ -1,7 +1,5 @@
 {
- "dead": {
-  "https://www.linkedin.com/in/giorgio-sernicola": "2026-12-24"
- },
+ "dead": {},
  "saved": {
   "http://arxiv.org/abs/1710.00728": "2026-12-24",
   "http://arxiv.org/abs/2006.05904": "2026-12-24",
@@ -13,11 +11,13 @@
   "http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833": "2026-12-24",
   "http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005373": "2026-12-24",
   "http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/": "2026-12-24",
+  "http://lowepowerlab.ucdavis.edu/lab_handbook/": "2026-12-30",
   "http://matt.might.net/articles/shell-scripts-for-passive-voice-weasel-words-duplicates/": "2026-12-24",
   "http://pwp.gatech.edu/kacherlab/tools-for-teaching/": "2026-12-24",
   "http://undocumentedmatlab.com/": "2026-12-24",
   "http://www.aje.com/en/author-resources/articles/12-tips-accelerating-manuscript-publication": "2026-12-24",
   "http://www.amazon.co.uk/The-Visual-Display-Quantitative-Information/dp/0961392142": "2026-12-24",
+  "http://www.climate-lab-book.ac.uk/2016/why-rainbow-colour-scales-can-be-misleading/": "2026-12-30",
   "http://www.continuummechanics.org/": "2026-12-24",
   "http://www.continuummechanics.org/cm/deformationstrainintro.html": "2026-12-24",
   "http://www.crystallography.fr/mathcryst/pdf/Gargnano/Mueller_Gargnano.pdf": "2026-12-24",
@@ -26,8 +26,19 @@
   "http://www.editage.com/insights/tips-on-effective-use-of-tables-and-figures-in-research-papers": "2026-12-24",
   "http://www.eng-atoms.msm.cam.ac.uk/why/JetEng": "2026-12-24",
   "http://www.iom3.org/materials-world-magazine": "2026-12-24",
+  "http://www.nature.com/nature/podcast/index-2015-02-05.html": "2026-12-30",
   "http://www.phrasebank.manchester.ac.uk/": "2026-12-24",
   "http://www.raulpacheco.org/resources/surviving-and-thriving-in-academia/": "2026-12-24",
-  "http://www.rhysphillips.co.uk/pythagoras-trousers/episode176/": "2026-12-24"
+  "http://www.rhysphillips.co.uk/pythagoras-trousers/episode176/": "2026-12-24",
+  "http://www.smartsciencecareer.com/best-publication-strategy-in-science/": "2026-12-30",
+  "http://www.theguardian.com/education/2015/jan/03/how-to-get-published-in-an-academic-journal-top-tips-from-editors": "2026-12-30",
+  "http://www.therailwaytw11.co.uk": "2026-12-30",
+  "http://zenodo.org/": "2026-12-30",
+  "https://101innovations.wordpress.com/": "2026-12-30",
+  "https://500queerscientists.com/": "2026-12-30",
+  "https://agilescientific.com/blog/2017/12/14/no-more-rainbows": "2026-12-30",
+  "https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs": "2026-12-30",
+  "https://apsc.ubc.ca/spotlight/edii/creating-space-for-neurodivergence": "2026-12-30",
+  "https://apsc.ubc.ca/students/awards": "2026-12-30"
  }
 }
