@@ -62,8 +62,8 @@
       url: https://www.jisc.ac.uk/reports/apcs-and-subscriptions
     - title: 101 Innovations in Scholarly Communication
       url: https://101innovations.wordpress.com/
-    - title: Eigenfactor
-      url: http://www.eigenfactor.org/index.php
+    - title: Leiden Manifesto for research metrics
+      url: https://www.leidenmanifesto.org/
       note: Publication metrics, their value and cost
 - id: writing
   title: Writing papers and theses
@@ -165,7 +165,7 @@
     - title: Ten simple rules for short presentations
       url: http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005373
     - title: Effective poster design
-      url: http://mkweb.bcgsc.ca/poster.design/
+      url: https://mk.bcgsc.ca/poster-design/
 - id: data
   title: Data management and open science
   intro: Plan for your data, then share it so others can build on it.
@@ -275,18 +275,18 @@
   - title: Mechanics of materials
     links:
     - title: Continuum mechanics
-      url: http://www.continuummechanics.org/
+      url: https://www.continuummechanics.org/
     - title: The deformation gradient
-      url: http://www.continuummechanics.org/cm/deformationstrainintro.html
+      url: https://www.continuummechanics.org/deformationgradient.html
     - title: Fracture mechanics
-      url: http://fracturemechanics.org/
+      url: https://fracturemechanics.org/
     - title: Dislocation images and videos
       url: http://pwp.gatech.edu/kacherlab/tools-for-teaching/
       note: From the Kacher lab
   - title: Metallurgy
     links:
-    - title: Phase diagrams (FactSage)
-      url: http://www.crct.polymtl.ca/fact/pdweb.php
+    - title: Phase diagrams and solidification (DoITPoMS)
+      url: https://www.doitpoms.ac.uk/tlplib/phase-diagrams/index.php
     - title: NIMS materials databases
       url: https://mits.nims.go.jp/en/
     - title: Metallics CDT videos
