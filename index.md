@@ -109,7 +109,7 @@ description: "Professor Ben Britton’s microscopy and micromechanics group at U
 
 <ul>
 {% for paper in site.data.publications.latest %}
-<li><a href="{{ paper.url }}">{{ paper.title | escape }}</a>{% if paper.venue != "" %} ({{ paper.venue | escape }}){% endif %}</li>
+<li><a href="{{ paper.url }}">{{ paper.title | escape }}</a>{% if paper.venue != "" %} (<em>{{ paper.venue | escape }}</em>){% endif %}</li>
 {% endfor %}
 </ul>
 

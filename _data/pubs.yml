@@ -2,6 +2,8 @@
 # Numbers are worked out automatically: add a new paper at the top of its section.
 # authors: "Firstname I. Lastname"; list group trainees again under trainees to show them in bold.
 # Fields: title, journal, year, preprint (URL), doi (without https://doi.org/), note, links.
+# The journal (venue) name is shown in italics, as in the CV. Add plain_venue: true for reports,
+# written evidence and book chapters, which stay upright.
 # Open-access papers only: licence (e.g. cc-by) and pdf (path under /assets/papers/; publisher's version).
 # show_licence: true adds a CC BY 4.0 link beside the PDF, for files that don't state their licence.
 # author_pdf: path to the author version (from arXiv or Spiral); pdf_note: any notice a publisher asks for.
@@ -2626,6 +2628,7 @@
     - Ben Britton
     title: 'From deep space to deeper insights: multi-modal characterization of Gibeon meteorite'
     journal: University of British Columbia
+    plain_venue: true
     year: 2026
     doi: 10.14288/1.0456616
     links:
@@ -2643,6 +2646,7 @@
     - Ben Britton
     title: 'Round robin study: X-ray diffraction of LaB6 standard reference material'
     journal: University of British Columbia
+    plain_venue: true
     year: 2026
     doi: 10.14288/1.0455590
     links:
@@ -2656,6 +2660,7 @@
     - Joey Yeap
     title: Characterization Facilities at UBC - Survey and Data Analysis Report (2025/26)
     journal: Characterization@UBC Research Cluster
+    plain_venue: true
     year: 2026
     doi: 10.17605/OSF.IO/8HNJ7
     trainees:
@@ -2686,6 +2691,7 @@
     - Ines Pineda-Torra
     title: 'Unequal impact: Coronavirus (Covid-19) and the impact on people with protected characteristics (MRS0232, for The Inclusion Group for Equity in Research in STEMM)'
     journal: Written evidence to the House of Commons Women and Equalities Committee
+    plain_venue: true
     url: https://committees.parliament.uk/writtenevidence/3126/pdf/
     year: 2020
   - authors:
@@ -2743,11 +2749,13 @@
     - Ben Britton
     title: Nuclear energy
     journal: chapter in the “30 Seconds on…” series volume on climate change, edited by Jo Haigh
+    plain_venue: true
     year: 2019
   - authors:
     - Rachel Oliver and 203 others, including Ben Britton
     title: Impact of science funding policy on equality, diversity, inclusion and accessibility (MSI0048)
     journal: Written evidence to the House of Commons Science and Technology Committee
+    plain_venue: true
     url: https://committees.parliament.uk/writtenevidence/97852/html/
     year: 2018
   - authors:
@@ -2771,12 +2779,14 @@
     - Jessica Wade
     title: Balance and effectiveness of research and innovation spending (BER0056)
     journal: Written evidence to the House of Commons Science and Technology Committee
+    plain_venue: true
     url: https://committees.parliament.uk/writtenevidence/95339/pdf/
     year: 2018
   - authors:
     - Ben Britton
     title: 'Brexit: energy security (BES0005, for the Centre for Nuclear Engineering, Imperial College London)'
     journal: Evidence to the House of Lords EU Energy and Environment Sub-Committee
+    plain_venue: true
     url: https://committees.parliament.uk/writtenevidence/80211/html/
     year: 2017
   - authors:
@@ -2784,6 +2794,7 @@
     - Ben Britton
     title: Priorities for nuclear research and technologies (PNT0054, for the Centre for Nuclear Engineering, Imperial College London)
     journal: Written evidence to the House of Lords Science and Technology Committee
+    plain_venue: true
     url: https://committees.parliament.uk/writtenevidence/78271/html/
     year: 2017
   - authors:
