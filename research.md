@@ -132,7 +132,7 @@ Our instruments are open to academic and industry researchers, with support from
 
 ### Research funding
 
-Ben holds a Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and an NSERC Discovery Grant in data-driven materials characterization (2022–2027).
+Ben holds a Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy (2025–2032) and an NSERC Discovery Grant in data-driven materials characterization (2022–2027). Our work at UBC is also supported by NSERC Alliance grants, CFI, the BC Knowledge Development Fund, [PacifiCan](https://apsc.ubc.ca/news/2026/ubc-engineering-projects-receive-158-million-investment-pacifican-for-dual-use-research) (through the Asymmetric Last Line, led by Professor Adam Clare), Mitacs and industry partners including Ford Motor Company and Rio Tinto Aluminium. Earlier work at Imperial was funded by EPSRC, the Royal Academy of Engineering and industry.
 
 </div>
 </div>

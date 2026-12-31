@@ -21,6 +21,21 @@ If you are keen to work with any of the team on public engagement, media, or adv
 - [Creating Space for Neurodivergence](https://apsc.ubc.ca/spotlight/edii/creating-space-for-neurodivergence): Ben talks about dyslexia and academic life (UBC Applied Science).
 - [Interview on the challenges of peer review](https://www.editage.com/insights/too-much-of-modern-peer-review-feels-like-tit-for-tat-gatekeeping-dr-ben-britton) (Editage Insights).
 
+## Recent keynotes
+{: #keynotes}
+
+- **2026, Risø, Denmark:** Enhancing context-sensitive large area microstructural analysis with electron channeling pattern-informed electron channeling contrast imaging.
+- **2026, Microscopy Society of Canada Annual Meeting, Montreal:** Beyond ‘slice and view’ – unlocking insightful analytical serial sectioning tomography.
+- **2025, Microscopy & Microanalysis, Salt Lake City:** Direct electron detectors to advance electron backscatter diffraction.
+- **2025, Microscopy & Microanalysis, Salt Lake City:** Lessons to learn from 4D-SEM.
+- **2024, Microscopy Society of Canada Annual Meeting, Ottawa:** Advancing SEM based crystallography with channeling & diffraction.
+
+## Advocacy and inclusion roles
+{: #advocacy}
+
+- **TMS (The Minerals, Metals & Materials Society):** Chair of TMS Pride (2023–2024); member of TMS Pride and the TMS Diversity Committee (2021–2025); Vice Chair and Acting Chair of the Fifth Summit on Diversity in the Minerals, Metals, and Materials Professions (2025).
+- **Pride in STEM:** Trustee (2017–2022), furthering equity in STEM for LGBTQ+ people.
+
 ## 2026
 
 - [Fieldtrip: UBC Electron Microscopy Laboratory](https://www.animatematerials.org/workshops/fieldtrip-ubc-electron-microscopy-laboratory/): Ben hosts the Animate Materials Workshop from Emily Carr University of Art + Design for a tour and live SEM demonstration, linking materials science and animation (summer).

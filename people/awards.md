@@ -38,7 +38,7 @@ Awards, scholarships and fellowships received by current and former members of t
 
 - **Haroon Qaiser**: [PEEF International Scholarship](https://zenodo.org/records/15778499), Pakistan
 - **Dr Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
-- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://www.sciencedirect.com/journal/acta-materialia/about/awards/benjamin-britton-2023-acta-materialia-mary-fortunate-global-diversity-metal), Acta Materialia
+- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://www.materialstoday.com/biomaterials/news/dr-benjamin-britton-2023/), Acta Materialia
 
 ## 2022
 
@@ -48,11 +48,11 @@ Awards, scholarships and fellowships received by current and former members of t
 
 - **Ning Fang**: [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/), Department of Materials Postgraduate Research Day, Imperial College London
 - **Dr Thibaut Dessolier**: [Poster Prize, RMS EBSD meeting](https://www.rms.org.uk/rms-event-calendar/2021-events/ebsd-2021.html)
-- **Dr Ben Britton**: TMS Frank Crossley Award
+- **Dr Ben Britton**: [TMS Frank Crossley Diversity Award](https://www.tms.org/portal/Professional_Development/Honors___Awards/Frank_Crossley_Diversity_Award.aspx)
 
 ## 2020
 
-- **Dr Ben Britton**: [Harvey Flower Titanium Award](https://www.iom3.org/award/flower-titanium-prize-retrospective.html), IOM3
+- **Dr Ben Britton**: [Harvey Flower Titanium Prize](https://www.imperial.ac.uk/news/222893/five-materials-scientists-awarded-prestigious-iom3/), IOM3
 
 ## 2018
 

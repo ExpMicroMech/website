@@ -40,11 +40,16 @@ Get in touch to find out what a course would look like for your team, and what i
 
 This 3-credit course has three modules: additive manufacturing (3D printing), bulk metal forming, and winter sports goods manufacturing (skis and other hardgoods).
 
+**MANU equity, diversity and inclusion (EDI) seminar**: a two-hour seminar created and delivered for all second-year MANU students (yearly, 2022–2025), University of British Columbia.
+
 **MECH 222**: guest lectures on equity, diversity and inclusion (2023 to present), University of British Columbia.
 
 ### Graduate
 
-Informal teaching through the **Characterization@UBC** Fall and Summer Schools and Clinics. This includes co-organizing a three-day fall school that trained 80 delegates in materials characterization.
+Informal teaching through the **Characterization@UBC** Fall and Summer Schools and Clinics, including:
+
+- **Fall Schools:** co-organizing and lecturing at two three-day schools in materials characterization, with 80 delegates in 2025 and 100 in 2026.
+- **MTEX and EBSD clinic:** December 2026, with 55 attendees, including 15 online.
 
 ## Past Teaching
 

@@ -20,6 +20,7 @@ Jump to [2026](#y2026), [2025](#y2025), [2024](#y2024), [2023](#y2023), [2021–
 
 - **Research:** We studied a [weathered meteorite](https://doi.org/10.1111/jmi.70197), [dislocations in olivine](https://doi.org/10.1029/2026JB034771), [ferroelastic domains](http://doi.org/10.1002/adma.202515762) and a [telluride mineral](https://doi.org/10.1180/mgm.2026.10238).
 - **Methods:** We advanced [diffraction pattern simulation](https://doi.org/10.1111/jmi.70119), [channelling and EBSD](https://arxiv.org/abs/2603.27082), [AstroECP](https://journals.iucr.org/j/issues/2026/02/00/yr5161/index.html) and [large-volume lift-out](https://doi.org/10.1016/j.micron.2025.103986).
+- **Leadership:** Ben became President of the [International Union of Microbeam Analysis Societies](https://iumas.org/) (IUMAS, 2026–2029).
 - **Recognition:** Ben was named a [Tier 1 Canada Research Chair](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs). Haroon, Tianbi and Channing also received [awards]({{ '/people/awards/' | relative_url }}).
 
 ### 2025
@@ -41,7 +42,7 @@ Jump to [2026](#y2026), [2025](#y2025), [2024](#y2024), [2023](#y2023), [2021–
 
 - **Research:** Tianbi shared work on [multi-exposure fusion TKD](https://arxiv.org/abs/2306.14167) and a [new static EBSD setup](https://arxiv.org/abs/2311.14888).
 - **Group:** We welcomed Jacqueline, Bita, Graeme and Haroon.
-- **Recognition:** Ben received the [Mary Fortune Global Diversity Medal](https://www.sciencedirect.com/journal/acta-materialia/about/awards/benjamin-britton-2023-acta-materialia-mary-fortunate-global-diversity-metal), with further awards to Haroon and Max.
+- **Recognition:** Ben received the [Mary Fortune Global Diversity Medal](https://www.materialstoday.com/biomaterials/news/dr-benjamin-britton-2023/), with further awards to Haroon and Max.
 
 ### 2021–2022
 {: #y2021}
@@ -53,7 +54,7 @@ Jump to [2026](#y2026), [2025](#y2025), [2024](#y2024), [2023](#y2023), [2021–
 
 - **Research:** We released [AstroEBSD](https://github.com/ExpMicroMech/AstroEBSD) and published on [electron channelling contrast](https://doi.org/10.1016/j.matchar.2018.06.001).
 - **Group:** Giorgio [completed his PhD](https://doi.org/10.25560/60647) and we adopted a [Code of Conduct]({{ '/people/code-of-conduct/' | relative_url }}).
-- **Recognition:** Ben received the [Harvey Flower Titanium Award](https://www.iom3.org/award/flower-titanium-prize-retrospective.html) in 2020.
+- **Recognition:** Ben received the [Harvey Flower Titanium Prize](https://www.imperial.ac.uk/news/222893/five-materials-scientists-awarded-prestigious-iom3/) in 2020.
 
 ### 2017
 {: #y2017}

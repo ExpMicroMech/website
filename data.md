@@ -10,6 +10,7 @@ related: ["/software/", "/publications/", "/research/"]
 
 <nav class="page-index" aria-label="On this page">
 <a href="#try">Data to try</a>
+<a href="#reach">Reach and reuse</a>
 <a href="#all">All datasets ({{ datasets.size }})</a>
 <a href="#reuse">Reusing our data</a>
 <a href="#manage">How we manage data</a>
@@ -26,6 +27,16 @@ New to EBSD analysis, or testing your own code? These are good places to start.
 - [Deformed iron, with MTEX scripts](https://doi.org/10.5281/zenodo.1434868): example data and scripts, including geometrically necessary dislocation content.
 - [Undeformed silicon EBSD dataset](https://doi.org/10.5281/zenodo.3459415) and [silicon Kikuchi patterns at 15 kV](https://doi.org/10.5281/zenodo.2565061): a well-understood material for testing pattern analysis.
 - [TrueEBSD data](https://doi.org/10.5281/zenodo.4282885): for correcting spatial distortions in EBSD maps. For current code, see the [software page]({{ '/software/' | relative_url }}).
+
+## Reach and reuse
+{: #reach}
+
+Since 2015, we and our collaborators have released {{ datasets.size }} open data records on Zenodo. By 30 December 2026, these had about 13,900 unique downloads.
+
+People we have never worked with have put our data to use:
+
+- Pauli Lehto at Aalto University, Finland, used our iron and titanium maps to demonstrate [a new way of mapping deformation inside grains](https://doi.org/10.1016/j.ultramic.2021.113203).
+- Grace Magny-Fokam, from Chesapeake Math and IT Academy in the USA, worked with researchers at Johns Hopkins University to [test an algorithm that generates grain structures](https://arxiv.org/abs/2311.12272) (preprint), using our deformed iron map as a reference.
 
 ## All datasets
 {: #all}

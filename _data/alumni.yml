@@ -6,8 +6,9 @@
   - name: Dr Jacqueline Noder
     role: Postdoctoral research fellow
     institution: UBC
+    years: 2023–2025
     about: In situ deformation methods for advanced aluminum alloys. Co-supervised with Professor Warren Poole and Professor Chad Sinclair.
-    now: Faculty member, Materials Engineering, UBC
+    now: Assistant Professor, Materials Engineering, UBC
     link: https://mtrl.ubc.ca/jacqueline-noder/
     label: UBC profile
   - name: Dr Yi Guo
@@ -43,7 +44,7 @@
   - name: Dr James (Jim) Hickey
     role: Research associate
     institution: Imperial College London
-    years: '2018'
+    years: '2019'
     about: Deformation near shot-peened surfaces in Ni alloys.
     now: CTO and co-founder, Ironic
     link: https://www.linkedin.com/in/jim-hickey-3132b744/
@@ -146,19 +147,16 @@
   - name: David Shepherd
     role: EngD research
     institution: Imperial College London
-    years: From 2018
-    about: Macrozones, using digital image correlation, EBSD and ultrasonics. Co-supervised with Professor Fionn Dunne and Professor Mike Lowe.
+    about: Studied with us, investigating macrozones using digital image correlation, EBSD and ultrasonics. Co-supervised with Professor Fionn Dunne and Professor Mike Lowe.
     now: Graduate engineer, Max Fordham LLP
   - name: Xinping Fan
     role: PhD research
     institution: Imperial College London
-    years: From 2017
-    about: Strain localization in titanium alloys using digital image correlation. Co-supervised with Professor Fionn Dunne.
+    about: Studied with us, investigating strain localization in titanium alloys using digital image correlation. Co-supervised with Professor Fionn Dunne.
   - name: Dafni Daskalaki Mountanou
     role: PhD research
     institution: Imperial College London
-    years: From 2017
-    about: Stress relaxation cracking in Ni-based alloys for oil and gas. Co-supervised with Professor Mary Ryan.
+    about: Studied with us, investigating stress relaxation cracking in Ni-based alloys for oil and gas. Co-supervised with Professor Mary Ryan.
   - name: Dr Alex Foden
     role: PhD
     institution: Imperial College London
@@ -361,7 +359,7 @@
   - name: Jiahui Dong
     role: Master’s
     institution: Imperial College London
-    years: '2017'
+    years: 2016–2017
     about: DIC methods for high-resolution strain analysis.
   - name: Rocco D’Agostino
     role: MSc
@@ -430,7 +428,7 @@
   - name: Robert Vale
     role: MSc
     institution: Imperial College London
-    years: '2015'
+    years: 2014–2015
     about: Hydrogen storage in fusion reactor components. Hosted at Culham Centre for Fusion Energy.
     link: https://www.linkedin.com/in/robert-vale-4094b1115/
     label: LinkedIn

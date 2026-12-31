@@ -28,7 +28,8 @@ related: ["/people/opportunities/", "/people/alumni/", "/research/"]
 <p class="role">MEng, DPhil (Oxford), CSci, CEng, FIMMM</p>
 <p class="position">Professor and Associate Head (Graduates), UBC Materials Engineering<br>Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy<br>Visiting Reader in Metallurgy and Microscopy, Imperial College London</p>
 <p>Ben’s research uses advanced characterization to understand the relationship between the structure, properties and performance of engineering alloys used in high-value applications, including nuclear power, aerospace, and oil and gas. He combines techniques such as 3D microscopy, 4D-STEM, electron backscatter diffraction, digital image correlation and micromechanical testing to study fatigue crack initiation, plastic deformation and microstructural evolution in metallic and metal–ceramic materials.</p>
-<p>Ben is an active member of the UBC Senate and the UBC Faculty Association, and serves as 2nd Vice-President of the Microscopy Society of Canada.</p>
+<p>Ben is President of the <a href="https://iumas.org/">International Union of Microbeam Analysis Societies (IUMAS)</a> for 2026–2029 and 2nd Vice-President of the Microscopy Society of Canada. At UBC, he is a Senator, Chair of the Senate Nominating Committee, Vice-Chair of the Senate Research &amp; Scholarship Committee and a Member-at-Large on the Faculty Association Executive.</p>
+<p>Ben has supervised 39 Master’s theses and, as primary supervisor, 15 PhD students to completion.</p>
 <dl class="pi-links">
 <dt>Research</dt>
 <dd class="links"><a href="https://scholar.google.com/citations?user=Py3Jx9sAAAAJ">Google Scholar</a> <a href="https://orcid.org/0000-0001-5343-9365">ORCID</a> <a href="https://openalex.org/authors/A5045775938">OpenAlex</a></dd>

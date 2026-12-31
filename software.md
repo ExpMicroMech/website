@@ -9,6 +9,7 @@ related: ["/data/", "/publications/", "/research/modelling/"]
 <nav class="page-index" aria-label="On this page">
 <a href="#ours">Our code</a>
 <a href="#related">Related projects</a>
+<a href="#in-use">In use</a>
 <a href="#use">Using and citing</a>
 </nav>
 
@@ -56,6 +57,13 @@ Example data, loading scripts and worked examples for getting EBSD data into [MT
 - **CrossPy:** an open-source Python framework for [image cross-correlation](https://github.com/ApexBurger/crosspy), based on our MATLAB DIC code, with further work by its authors.
 
 Our HR-EBSD code is private because of commercial sensitivity. If it could help your problem, please [talk to us about collaborating]({{ '/collaborations/' | relative_url }}).
+
+## In use elsewhere
+{: #in-use}
+
+- **AstroEBSD:** Yushun Liu and colleagues at the University of Manitoba used it to [map a phase in a magnesium alloy](https://doi.org/10.3390/cryst14110932) that their commercial software could not index correctly.
+- **TrueEBSD:** now has [its own page in the MTEX documentation](https://mtex-toolbox.github.io/EBSDTrueEbsd_py.html).
+- **Rapid EBSD:** our method for much faster EBSD mapping, developed at Imperial College London, is now a [feature of Bruker’s ESPRIT 2 software](https://www.bruker.com/en/products-and-solutions/elemental-analyzers/eds-wds-ebsd-SEM-Micro-XRF/quantax-ebsd/rapid-ebsd.html).
 
 ## Using and citing
 {: #use}

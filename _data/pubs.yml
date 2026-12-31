@@ -1319,6 +1319,9 @@
     journal: Journal of Materials Chemistry A
     doi: 10.1039/C8TA01341A
     year: 2018
+    links:
+    - label: Correction
+      url: https://doi.org/10.1039/c8ta90158a
     author_pdf: /assets/papers/2018-niania-in-situ-study-of-strontium-segregation-author-version.pdf
   - authors:
     - Andrew J. Breen
@@ -1358,6 +1361,21 @@
     trainees:
     - Vivian Tong
     author_pdf: /assets/papers/2018-britton-space-rocks-and-optimising-scanning-electron-author-version.pdf
+  - authors:
+    - Alexander J. Knowles
+    - Tea-Sung Jun
+    - Ayan Bhowmik
+    - Nicholas G. Jones
+    - Ben Britton
+    - Finn Giuliani
+    - Howard J. Stone
+    - David Dye
+    title: Data on a new beta titanium alloy system reinforced with superlattice intermetallic precipitates
+    journal: Data in Brief
+    doi: 10.1016/j.dib.2018.01.086
+    year: 2018
+    trainees:
+    - Tea-Sung Jun
   - authors:
     - Ayan Bhowmik
     - Junyi Lee
@@ -2312,6 +2330,26 @@
     trainees:
     - Tianbi Zhang
   - authors:
+    - Tianbi Zhang
+    - Kirsty A. Paton
+    - Ben Britton
+    title: Characterization of the performance of a thin Si-based Timepix3 detector at 10–30 keV electron energies
+    journal: Microscopy and Microanalysis
+    doi: 10.1093/micmic/ozad067.229
+    year: 2023
+    trainees:
+    - Tianbi Zhang
+  - authors:
+    - Ruth M. Birch
+    - James O. Douglas
+    - Ben Britton
+    title: A conventional and high resolution electron backscatter diffraction (EBSD) study of stress fields around hydrides in Zircaloy-4
+    journal: Microscopy and Microanalysis
+    doi: 10.1093/micmic/ozad067.797
+    year: 2023
+    trainees:
+    - Ruth M. Birch
+  - authors:
     - Ruth M. Birch
     - Ben Britton
     title: In situ EBSD Studies of Blocky Grain Growth in Welded Zircaloy-4
@@ -2334,6 +2372,28 @@
     author_pdf: /assets/papers/2019-foden-advances-in-electron-backscatter-diffraction-author-version.pdf
   - authors:
     - Ben Britton
+    - Daniel Goran
+    - Vivian Tong
+    title: Space rocks and optimizing scanning electron channeling contrast
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927619012960
+    year: 2019
+    trainees:
+    - Vivian Tong
+  - authors:
+    - Thomas P. McAuliffe
+    - Lucy R. Reynolds
+    - Ioannis Bantounas
+    - Ben Britton
+    - David Dye
+    title: The use of scanning electron beam-based phase classification as a crucial tool in alloy development for gas turbine engine applications
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927619012741
+    year: 2019
+    trainees:
+    - Thomas P. McAuliffe
+  - authors:
+    - Ben Britton
     - Jim L. R. Hickey
     title: Understanding deformation with high angular resolution electron backscatter diffraction (HR-EBSD)
     journal: 'IOP Conference Series: Materials Science and Engineering'
@@ -2349,16 +2409,14 @@
     trainees:
     - Jim L. R. Hickey
   - authors:
-    - Jun Jiang
-    - Tiantian Zhang
-    - Fionn P. E. Dunne
+    - Bo Lan
+    - Michael J. S. Lowe
     - Ben Britton
-    title: The Power of Correlative Microscopy–Understanding Deformation Compatibility with HR-EBSD and HR-DIC
-    journal: Microscopy and Microanalysis
-    year: 2016
-    doi: 10.1017/s1431927616010497
-    trainees:
-    - Jun Jiang
+    - Fionn P. E. Dunne
+    title: Ultrasound measurement of texture in bulk polycrystalline materials
+    journal: The Journal of the Acoustical Society of America
+    doi: 10.1121/1.5014521
+    year: 2017
   - authors:
     - Ben Britton
     - Jim L. R. Hickey
@@ -2382,6 +2440,17 @@
     doi: 10.4271/2017-01-0798
     pdf: /assets/papers/2017-rounthwaite-a-chemical-and-morphological-study-of.pdf
     licence: cc-by
+    trainees:
+    - Jun Jiang
+  - authors:
+    - Jun Jiang
+    - Tiantian Zhang
+    - Fionn P. E. Dunne
+    - Ben Britton
+    title: The Power of Correlative Microscopy–Understanding Deformation Compatibility with HR-EBSD and HR-DIC
+    journal: Microscopy and Microanalysis
+    year: 2016
+    doi: 10.1017/s1431927616010497
     trainees:
     - Jun Jiang
   - authors:
@@ -2415,12 +2484,29 @@
     trainees:
     - Tea-Sung Jun
   - authors:
+    - Vivian Tong
+    - Jun Jiang
     - Angus J. Wilkinson
-    - Phani S. Karamched
     - Ben Britton
-    title: High resolution EBSD – 3D strain tensors, and geometrically necessary dislocation densities
-    journal: 31st Risø International Symposium on Materials Science
-    year: 2010
+    title: Pattern overlap and high resolution electron backscatter diffraction
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927615011009
+    year: 2015
+    trainees:
+    - Vivian Tong
+    - Jun Jiang
+  - authors:
+    - Arantxa Vilalta-Clemente
+    - Jun Jiang
+    - Ben Britton
+    - David M. Collins
+    - Angus J. Wilkinson
+    title: Analysis of dislocation densities using high resolution electron backscatter diffraction
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927615010235
+    year: 2015
+    trainees:
+    - Jun Jiang
   - authors:
     - Angus J. Wilkinson
     - Ben Britton
@@ -2435,6 +2521,43 @@
     licence_version: "3.0"
     trainees:
     - Jun Jiang
+  - authors:
+    - Jun Jiang
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: 'Strain mapping with electron back scatter diffraction: sensitivity studies and pattern remapping'
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927613005412
+    year: 2013
+    trainees:
+    - Jun Jiang
+  - authors:
+    - James R. Seal
+    - Thomas R. Bieler
+    - Martin A. Crimp
+    - Ben Britton
+    - Angus J. Wilkinson
+    title: Characterizing slip transfer in commercially pure titanium using high resolution electron backscatter diffraction (HR-EBSD) and electron channeling contrast imaging (ECCI)
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927612005363
+    year: 2012
+  - authors:
+    - Angus J. Wilkinson
+    - Ben Britton
+    - Jun Jiang
+    - Graham Meaden
+    - David J. Dingley
+    title: High accuracy EBSD – a review of recent applications, innovations, and remaining challenges
+    journal: Microscopy and Microanalysis
+    doi: 10.1017/s1431927611002881
+    year: 2011
+  - authors:
+    - Angus J. Wilkinson
+    - Phani S. Karamched
+    - Ben Britton
+    title: High resolution EBSD – 3D strain tensors, and geometrically necessary dislocation densities
+    journal: 31st Risø International Symposium on Materials Science
+    year: 2010
 - id: limbo
   title: Pre-prints (in limbo)
   note: We haven't published these, because we moved on, something wasn't quite right, or peer review wasn't worth the hassle.
@@ -2541,6 +2664,31 @@
     - label: PDF
       url: https://characterization.ubc.ca/media/file/facilities-data-report-jan-2026
   - authors:
+    - Eleonora D’Elia
+    - Alessandro Mottura
+    - Ben Britton
+    - Han Zhang
+    - Chris Hamlett
+    title: Developing a materials world – why (not) us?
+    journal: IOM3
+    url: https://www.iom3.org/resource/developing-a-materials-world-why-not-us.html
+    year: 2021
+  - authors:
+    - Ben Britton
+    - Jessica Boland
+    - Sean Collins
+    - Vanessa Diaz
+    - Tanvir Hussain
+    - Izzy Jayasinghe
+    - Anson Mackay
+    - Candice Majewski
+    - Rachel Oliver
+    - Ines Pineda-Torra
+    title: 'Unequal impact: Coronavirus (Covid-19) and the impact on people with protected characteristics (MRS0232, for The Inclusion Group for Equity in Research in STEMM)'
+    journal: Written evidence to the House of Commons Women and Equalities Committee
+    url: https://committees.parliament.uk/writtenevidence/3126/pdf/
+    year: 2020
+  - authors:
     - Jessica Wade
     - Ben Britton
     - Clara Nellist
@@ -2591,6 +2739,53 @@
     links:
     - label: Magazine issue (page 17)
       url: https://issuu.com/jumpstartmagazine/docs/july_covers
+  - authors:
+    - Ben Britton
+    title: Nuclear energy
+    journal: chapter in the “30 Seconds on…” series volume on climate change, edited by Jo Haigh
+    year: 2019
+  - authors:
+    - Rachel Oliver and 203 others, including Ben Britton
+    title: Impact of science funding policy on equality, diversity, inclusion and accessibility (MSI0048)
+    journal: Written evidence to the House of Commons Science and Technology Committee
+    url: https://committees.parliament.uk/writtenevidence/97852/html/
+    year: 2018
+  - authors:
+    - Rachel A. Oliver
+    - Catherine Abbot
+    - Ifty Ahmed
+    - Paul A. J. Bagot
+    - Jessica Boland
+    - Juliane Borchert
+    - Ben Britton
+    - Melanie Britton
+    - Paul R. Coxon
+    - David Dye
+    - Tanvir Hussain
+    - Christopher Jackson
+    - Ying Lia Li
+    - Candice Majewski
+    - Brian R. Patton
+    - Annela Seddon
+    - Ifan Stephens
+    - Jessica Wade
+    title: Balance and effectiveness of research and innovation spending (BER0056)
+    journal: Written evidence to the House of Commons Science and Technology Committee
+    url: https://committees.parliament.uk/writtenevidence/95339/pdf/
+    year: 2018
+  - authors:
+    - Ben Britton
+    title: 'Brexit: energy security (BES0005, for the Centre for Nuclear Engineering, Imperial College London)'
+    journal: Evidence to the House of Lords EU Energy and Environment Sub-Committee
+    url: https://committees.parliament.uk/writtenevidence/80211/html/
+    year: 2017
+  - authors:
+    - Michael Bluck
+    - Ben Britton
+    title: Priorities for nuclear research and technologies (PNT0054, for the Centre for Nuclear Engineering, Imperial College London)
+    journal: Written evidence to the House of Lords Science and Technology Committee
+    url: https://committees.parliament.uk/writtenevidence/78271/html/
+    year: 2017
   - authors:
     - Ben Britton
     - Ian Holton
