@@ -8,7 +8,7 @@ related: ["/people/", "/people/awards/", "/people/opportunities/"]
 
 People who have studied, worked or visited with us, with their institution during that time.
 
-If you are listed here, you can ask for your information to be updated or removed: {% include email.html who="ubc" label="email Dr Ben Britton" %}.<noscript> Contact details are on Ben’s <a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a>.</noscript> See our [privacy page]({{ '/privacy/' | relative_url }}).
+Listed here? {% include email.html who="ubc" label="Email us" %} to update or remove your details, or see our [privacy page]({{ '/privacy/' | relative_url }}).<noscript> Contact details are on Ben’s <a href="https://mtrl.ubc.ca/faculty/ben-britton/">UBC profile</a>.</noscript>
 {: .note}
 
 {::options toc_levels="2" /}
