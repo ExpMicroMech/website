@@ -2295,6 +2295,9 @@
     journal: 'IOP Conference Series: Materials Science and Engineering'
     year: 2026
     doi: 10.1088/1757-899x/1350/1/012003
+    links:
+    - label: Data
+      url: https://doi.org/10.5281/zenodo.20292028
     pdf: /assets/papers/2026-britton-enhancing-context-sensitive-large-area-microstructural.pdf
     licence: cc-by
     trainees:
@@ -2809,6 +2812,22 @@
 - id: data
   title: Data
   items:
+  - authors:
+    - Ben Britton
+    - M. Haroon Qaiser
+    - Jessica White
+    - David Wallis
+    - Jiří Dluhoš
+    - Vaclav Ondračka
+    - Guangrui Xia
+    - Zeyu Wan
+    - Renelle Dubosq
+    title: 'Databundle for: "Enhancing context-sensitive large-area microstructural analysis with electron channeling pattern-informed electron channeling contrast imaging"'
+    journal: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.20292028
+    trainees:
+    - M. Haroon Qaiser
   - authors:
     - Eric V. Woods
     - Christoph Wigge
