@@ -39,7 +39,7 @@ Each new entry needs a number and full stop, a title in "quotes" and a link.
 ## History
 
 Ported from https://sites.google.com/site/expmicromechandchar/ in December 2026.
-See [docs/CHANGES.md](docs/CHANGES.md) for the corrections made and items still to check.
+See [docs/CHANGES.md](docs/CHANGES.md) for a record of changes and corrections.
 
 ## Lecture view counts
 

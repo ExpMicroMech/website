@@ -1,16 +1,5 @@
 # Changes made during the port from Google Sites
 
-## Needs a human check (not changed)
-
-- Publications: Articles 4 and 6 ("Get Talking - Pride in STEM") are identical.
-- Publications: conference entries spell "Rounthwaite", but #84 has "Routhwaite".
-- Equipment: the JEOL 6400 "Harvey Flower Website" link points to the Helios page.
-- Home: the Imperial group photo caption had an unfinished "from"; add the date if known.
-- People: the Cobi Allen entry then refers to "Cody"; the William White entry uses "her"; the Tianhong Gu entry mixes pronouns.
-- Opportunities (older page) and Equipment describe the Imperial-era position and may be out of date.
-- Resources: an "[Internal only]" wiki link is publicly listed.
-- External links that failed an automated check are listed in [LINKS.md](LINKS.md).
-
 ## Structural changes
 
 - The home page "opportunities" link now points to the current People > Opportunities page.
@@ -52,58 +41,6 @@
 | News Archive | `Jun Fionn and Ben` | `Jun, Fionn and Ben` | 1 |
 | News Archive | `Yi Qiu who has started her MEng` | `Yi Qiu who has started an MEng` | 1 |
 | News Archive | `http://www2.expmicromech.com/techniques#TOC-High-angular-resolution-electron-backscatter-diffraction-HR-EBSD-` | `/techniques/hr-ebsd` | 1 |
-| People | `Ben focuses on getting trying to understand` | `Ben focuses on trying to understand` | 1 |
-| People | `strength - property - performance` | `structure - property - performance` | 1 |
-| People | `focussed ion beam` | `focused ion beam` | 1 |
-| People | `Ruth focusses her work` | `Ruth focuses her work` | 1 |
-| People | `analysing advacned materials` | `analysing advanced materials` | 1 |
-| People | `to understanding and classify` | `to understand and classify` | 1 |
-| People | `working to develop advance electron` | `working to develop advanced electron` | 1 |
-| People | `funded primary via` | `funded primarily via` | 1 |
-| People | `on the fracture high strength` | `on the fracture of high strength` | 1 |
-| People | `mutiferroic` | `multiferroic` | 1 |
-| People | `Honorable Mentions` | `Honourable Mentions` | 1 |
-| People | `heirachical` | `hierarchical` | 1 |
-| People | `worked with us with us` | `worked with us` | 1 |
-| People | `continuing is URSA` | `continuing his URSA` | 1 |
-| People | `in NI-based superalloys, and develops` | `in Ni-based superalloys, and developed` | 1 |
-| People | `Imperial colelge London` | `Imperial College London` | 1 |
-| People | `Ebru is explored` | `Ebru explored` | 1 |
-| People | `Tianbi was funded from a NSERC` | `Tianbi was funded by an NSERC` | 1 |
-| People | `a NSERC` | `an NSERC` | 7 |
-| People | `London, worked to understand` | `London, working to understand` | 1 |
-| People | `Chris was funded by EPSRC with support` | `Ruth was funded by EPSRC with support` | 1 |
-| People | `Chemistry and Corrosion Reserach Engineering` | `Chemistry and Corrosion Research Engineer` | 1 |
-| People | `for her thesis on` | `for a thesis on` | 1 |
-| People | `which supervised by` | `which was supervised by` | 1 |
-| People | `post doctoral reseracher` | `post doctoral researcher` | 1 |
-| People | `Jiatong-Liverpool` | `Jiaotong-Liverpool` | 1 |
-| People | `Research Fellow project with` | `Research Fellow working with` | 1 |
-| People | `Tom's investigated` | `Tom investigated` | 1 |
-| People | `Co/NI-based` | `Co/Ni-based` | 1 |
-| People | `2016-2020 , Imperial` | `2016-2020, Imperial` | 1 |
-| People | `used combination of` | `used a combination of` | 1 |
-| People | `for his 2014-2018 at Imperial College London on` | `from 2014 to 2018 at Imperial College London on` | 1 |
-| People | `as an Engineering in Industry` | `as an Engineer in Industry` | 1 |
-| People | `BIAM project..` | `BIAM project.` | 1 |
-| People | `Characterisiation` | `Characterisation` | 1 |
-| People | `Danny focused on understanding the role of blocky alpha in zirconium alloys` | `Danny focused on understanding the role of blocky alpha in zirconium alloys.` | 1 |
-| People | `zirconium alloys though controlled` | `zirconium alloys through controlled` | 1 |
-| People | `with a viscoplastic fast crystal plasticity solvers` | `with viscoplastic fast crystal plasticity solvers` | 1 |
-| People | `characterising machine damage` | `characterising machining damage` | 1 |
-| People | `Guillaume is developed` | `Guillaume developed` | 1 |
-| People | `Aditya Worked` | `Aditya worked` | 1 |
-| People | `Rocco is developed` | `Rocco developed` | 1 |
-| People | `-Tianhan started` | `- Tianhan started` | 1 |
-| People | `Undergraduate Reserachers` | `Undergraduate Researchers` | 1 |
-| People | `-Grey worked` | `- Grey worked` | 1 |
-| People | `lead free solders` | `lead-free solders` | 1 |
-| People | `particular with respect` | `particularly with respect` | 1 |
-| People | `imaginge` | `imaging` | 1 |
-| People | `sponsored by Shell Global Solutions ltd` | `sponsored by Shell Global Solutions Ltd` | 1 |
-| People | `[Linkedin]` | `[LinkedIn]` | 1 |
-| People | `[email address]` | `[email address]` | 1 |
-| People | `[[email address]](` | `[[email address]](` | 1 |
 | Opportunities | `If you are eliagle` | `If you are eligible` | 1 |
 | Opportunities | `either be support by` | `either be supported by` | 1 |
 | Opportunities | `or have secured from your own sources` | `or have secured it from your own sources` | 1 |
@@ -231,7 +168,7 @@
 
 ## Later updates
 
-- Home page rewritten (December 2026) around research, training and UBC/Imperial. The earlier text is in the Git history.
+- Home page rewritten (December 2026) around research, training and UBC/Imperial.
 - Publications: the two entries numbered 107 are now 107 (2022) and 108 (2023); later entries moved up by one.
 
 ## Navigation and structure (December 2026)
@@ -253,12 +190,12 @@
 ## Teaching, alumni and group photos (December 2026)
 
 - Teaching is split into current and past teaching.
-- Alumni are cards generated from `_data/alumni.yml`, using the CV's supervision records and the earlier biographies (shortened; examiner and most funding details removed, available in git history).
+- Alumni are cards generated from `_data/alumni.yml`, using the CV's supervision records and the earlier biographies (shortened).
 - Group photos moved to `people/photos.md`.
 
 ## Equipment (December 2026)
 
-- Equipment page rewritten to cover UBC only, based on the Electron Microscopy Laboratory equipment list, with 3D MARVIN and Materials Engineering mechanical testing. Imperial equipment removed (in git history).
+- Equipment page rewritten to cover UBC only, based on the Electron Microscopy Laboratory equipment list, with 3D MARVIN and Materials Engineering mechanical testing. Imperial equipment removed.
 
 ## Teaching details (December 2026)
 
