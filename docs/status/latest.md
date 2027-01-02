@@ -1,7 +1,7 @@
 # ExpMicroMech site report, 02 January 2027
 
 **Status:** No problems found.
-155 pages and 241 internal links and files checked. Certificate valid for 80 more days.
+156 pages and 242 internal links and files checked. Certificate valid for 80 more days.
 
 ## Problems
 
@@ -9,6 +9,10 @@ None.
 
 ## Changes in the past week
 
+- 2027-01-02: Alumni: shorten the removal note
+- 2027-01-02: Add privacy page, link it from the footer and site map, and note removal requests on Alumni
+- 2027-01-02: Weekly link check: update records and archived links
+- 2027-01-02: Weekly site report
 - 2027-01-02: Fix quoting error that stopped the weekly report from running
 - 2027-01-02: Add content security policy, referrer policy and security.txt
 - 2027-01-02: Bump the actions group with 4 updates (#2)
@@ -45,9 +49,6 @@ None.
 - 2026-12-27: Publications: add CC BY link for the parent beta reconstruction paper
 - 2026-12-27: Publications: add author versions from arXiv; fix WSe2 title
 - 2026-12-27: Publications: add note on PDF sharing rights
-- 2026-12-27: Publications: remove licence labels beside PDF links
-- 2026-12-27: Publications: add PDFs for four CC BY conference papers
-- 2026-12-27: Publications: host 54 open-access PDFs with licence links; mark 6 more free at publisher
 
 ## Automated jobs
 
