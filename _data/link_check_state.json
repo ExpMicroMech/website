@@ -1,5 +1,7 @@
 {
- "dead": {},
+ "dead": {
+  "https://www.materialstoday.com/biomaterials/news/dr-benjamin-britton-2023/": "2027-01-02"
+ },
  "saved": {
   "http://arxiv.org/abs/1710.00728": "2026-12-24",
   "http://arxiv.org/abs/2006.05904": "2026-12-24",
@@ -38,7 +40,19 @@
   "https://500queerscientists.com/": "2026-12-30",
   "https://agilescientific.com/blog/2017/12/14/no-more-rainbows": "2026-12-30",
   "https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs": "2026-12-30",
+  "https://apsc.ubc.ca/news/2026/ubc-engineering-projects-receive-158-million-investment-pacifican-for-dual-use-research": "2027-01-02",
   "https://apsc.ubc.ca/spotlight/edii/creating-space-for-neurodivergence": "2026-12-30",
-  "https://apsc.ubc.ca/students/awards": "2026-12-30"
+  "https://apsc.ubc.ca/students/awards": "2026-12-30",
+  "https://arc.ubc.ca/compute-storage/ubc-arc-sockeye": "2027-01-02",
+  "https://arxiv.org/": "2027-01-02",
+  "https://arxiv.org/abs/1710.00728": "2027-01-02",
+  "https://arxiv.org/abs/1803.00236": "2027-01-02",
+  "https://arxiv.org/abs/1804.02602": "2027-01-02",
+  "https://arxiv.org/abs/1804.08754": "2027-01-02",
+  "https://arxiv.org/abs/1806.10286": "2027-01-02",
+  "https://arxiv.org/abs/1807.02017": "2027-01-02",
+  "https://arxiv.org/abs/1807.11313": "2027-01-02",
+  "https://arxiv.org/abs/1807.11927": "2027-01-02",
+  "https://arxiv.org/abs/1809.03556": "2027-01-02"
  }
 }
