@@ -10,7 +10,7 @@ Recent writing from Dr Ben Britton on [Medium](https://bmatb.medium.com/) ([RSS 
 <div class="posts">
 {% for post in site.data.medium %}
 <article>
-<h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+<h2><a href="{{ post.url | escape }}">{{ post.title | escape }}</a></h2>
 <p class="caption"><time datetime="{{ post.date }}">{{ post.date | date: "%-d %B %Y" }}</time></p>
 <p>{{ post.summary | escape }}</p>
 </article>

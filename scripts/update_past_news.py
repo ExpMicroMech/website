@@ -58,7 +58,8 @@ def link_of(post):
     for facet in post["record"].get("facets", []):
         for feature in facet["features"]:
             if feature["$type"].endswith("#link") and feature["uri"].startswith("http"):
-                return feature["uri"]
+                # Encode anything Markdown, HTML or Liquid could act on.
+                return urllib.parse.quote(feature["uri"], safe=":/?#@!$&=+,;%~-._")
     return f"https://bsky.app/profile/{ACTOR}/post/{post['uri'].rsplit('/', 1)[1]}"
 
 
@@ -105,7 +106,7 @@ def main():
     for post in posts:  # oldest first, so the newest ends up on top
         created = post["record"]["createdAt"]
         day = datetime.fromisoformat(created.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Vancouver"))
-        line = f"- **{day.day} {day:%B %Y}:** {clean(post['record'])} [Read more]({link_of(post).replace(')', '%29').replace('(', '%28')})"
+        line = f"- **{day.day} {day:%B %Y}:** {clean(post['record'])} [Read more]({link_of(post)})"
         page = insert(page, day.year, line)
         state["last"] = created
     PAGE.write_text(page, encoding="utf-8")

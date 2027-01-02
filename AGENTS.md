@@ -26,3 +26,10 @@ No PDF is committed with an email address in its metadata (author, creator and o
 2. Before committing, run `python3 scripts/clean_pdf_metadata.py --check`; it must report 0 files.
 
 This covers metadata only. Addresses printed on a paper's pages, such as a corresponding author's, are part of the publication and stay as they are.
+
+## Security
+
+- Pin every GitHub Action to a full commit SHA, with the version in a comment.
+- Give each workflow job only the permissions it uses. Never add `pull_request_target`.
+- Text or links from outside services (Bluesky, Medium, Crossref and so on) are escaped before they reach a page.
+- Never commit passwords, keys or tokens. Use GitHub Actions secrets.
