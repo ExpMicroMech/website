@@ -428,3 +428,5 @@ table.courses{table-layout:fixed;overflow-wrap:normal}
 
 /* Land acknowledgement sits on its own line at every width */
 footer p.land-ack{display:block;max-width:44rem;margin:1rem auto .5rem;line-height:1.5}
+
+a.cache{font-size:.85em;white-space:nowrap}

@@ -15,14 +15,14 @@ Awards, scholarships and fellowships received by current and former members of t
 
 ## 2026
 
-- **Dr Ben Britton**: [Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs), UBC
+- **Dr Ben Britton**: [Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy](https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs) ([archived Jun 2026](https://web.archive.org/web/20260616214629/https://apsc.ubc.ca/news/2026/six-ubc-applied-science-experts-announced-canada-research-chairs){: .cache aria-label="Archived Jun 2026: Tier 1 Canada Research Chair in Multiscale Correlative Electron Microscopy"}), UBC
 - **Haroon Qaiser**: Theodore E. Arnold Fellowship, UBC Affiliated Fellowship ([UBC award description](https://tools.students.ubc.ca/award-search/), award no. 4871)
 - **Dr Tianbi Zhang**: [Dean’s Graduate Academic Excellence Award](https://apsc.ubc.ca/students/awards), UBC Faculty of Applied Science
 - **Channing Chen**: [NSERC Undergraduate Student Research Award](https://mtrl.ubc.ca/2026/09/transforming-undergraduate-research-through-nserc-usra/)
 
 ## 2025
 
-- **Graeme Francolini**: [Vanier Canada Graduate Scholarship](https://mtrl.ubc.ca/2025/07/meet-the-vanier-scholar-graeme-francolini/)
+- **Graeme Francolini**: [Vanier Canada Graduate Scholarship](https://mtrl.ubc.ca/2025/07/meet-the-vanier-scholar-graeme-francolini/) ([archived Sep 2025](https://web.archive.org/web/20250908144710/https://mtrl.ubc.ca/2025/07/meet-the-vanier-scholar-graeme-francolini/){: .cache aria-label="Archived Sep 2025: Vanier Canada Graduate Scholarship"})
 - **Graeme Francolini**: [John S. Nadeau Memorial Scholarship](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/01/ResearchShowcase_Program_2026.pdf)
 - **Haroon Qaiser**: [John S. Nadeau Memorial Scholarship](https://apsc-mtrl.sites.olt.ubc.ca/files/2026/01/ResearchShowcase_Program_2026.pdf)
 - **Graeme Hanks**: NSERC Undergraduate Student Research Award
@@ -37,8 +37,8 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2023
 
 - **Haroon Qaiser**: [PEEF International Scholarship](https://zenodo.org/records/15778499), Pakistan
-- **Dr Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
-- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://actamaterialia.org/awards/acta-materialia-mary-fortune-global-diversity-medal), Acta Materialia
+- **Dr Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/) ([archived May 2023](https://web.archive.org/web/20230520083730/https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/){: .cache aria-label="Archived May 2023: Prize in Advanced Materials Characterisation Techniques"}), Department of Materials, Imperial College London
+- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://actamaterialia.org/awards/acta-materialia-mary-fortune-global-diversity-medal) ([archived Sep 2025](https://web.archive.org/web/20250908154626/https://actamaterialia.org/awards/acta-materialia-mary-fortune-global-diversity-medal){: .cache aria-label="Archived Sep 2025: Mary Fortune Global Diversity Medal"}), Acta Materialia
 
 ## 2022
 
@@ -46,13 +46,13 @@ Awards, scholarships and fellowships received by current and former members of t
 
 ## 2021
 
-- **Ning Fang**: [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/), Department of Materials Postgraduate Research Day, Imperial College London
+- **Ning Fang**: [First prize, best poster with industrial relevance](https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/) ([archived Oct 2021](https://web.archive.org/web/20211023172001/https://www.imperial.ac.uk/news/221493/phd-presentation-poster-prizes-announced-department/){: .cache aria-label="Archived Oct 2021: First prize, best poster with industrial relevance"}), Department of Materials Postgraduate Research Day, Imperial College London
 - **Dr Thibaut Dessolier**: [Poster Prize, RMS EBSD meeting](https://www.rms.org.uk/rms-event-calendar/2021-events/ebsd-2021.html)
 - **Dr Ben Britton**: [TMS Frank Crossley Diversity Award](https://www.tms.org/portal/Professional_Development/Honors___Awards/Frank_Crossley_Diversity_Award.aspx)
 
 ## 2020
 
-- **Dr Ben Britton**: [Harvey Flower Titanium Prize](https://www.imperial.ac.uk/news/222893/five-materials-scientists-awarded-prestigious-iom3/), IOM3
+- **Dr Ben Britton**: [Harvey Flower Titanium Prize](https://www.imperial.ac.uk/news/222893/five-materials-scientists-awarded-prestigious-iom3/) ([archived Jul 2026](https://web.archive.org/web/20260717210513/https://www.imperial.ac.uk/news/222893/five-materials-scientists-awarded-prestigious-iom3/){: .cache aria-label="Archived Jul 2026: Harvey Flower Titanium Prize"}), IOM3
 
 ## 2018
 
@@ -68,7 +68,7 @@ Awards, scholarships and fellowships received by current and former members of t
 ## 2016
 
 - **Dr Tea-Sung (Terry) Jun**: [First poster prize, International Workshop on Mechanistic Behaviour of HCP Alloys](https://www.imperial.ac.uk/news/172176/international-workshop-mechanistic-behaviour-hcp-alloys), Oxford
-- **Dr Ben Britton**: [Royal Academy of Engineering, Engineers Trust Young Engineer of the Year](https://www.imperial.ac.uk/news/173195/early-career-materials-researcher-honoured/)
+- **Dr Ben Britton**: [Royal Academy of Engineering, Engineers Trust Young Engineer of the Year](https://www.imperial.ac.uk/news/173195/early-career-materials-researcher-honoured/) ([archived Jul 2026](https://web.archive.org/web/20260717213659/https://www.imperial.ac.uk/news/173195/early-career-materials-researcher-honoured/){: .cache aria-label="Archived Jul 2026: Royal Academy of Engineering, Engineers Trust Young Engineer of the Year"})
 
 ## 2015
 

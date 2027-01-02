@@ -35,3 +35,11 @@ This covers metadata only. Addresses printed on a paper's pages, such as a corre
 - Never commit passwords, keys or tokens. Use GitHub Actions secrets.
 - Pages have a content security policy (`_layouts/default.html`). Put scripts in `assets/js/`, never inline, and add any new outside service to the policy.
 - `.well-known/security.txt` expires; move the date forward before then.
+
+## External media archive
+
+When adding a web page that mentions Dr Ben Britton:
+
+- Save a dated copy, with a disclaimer, to `archived/` in the private repository `ExpMicroMech/media-archive`, and add it to that README.
+- Never commit third-party page copies to this public repository.
+- After the link, add `([archived Mon YYYY](Internet Archive snapshot URL){: .cache aria-label="Archived Mon YYYY: title"})`. Check that the snapshot shows the page and his name.

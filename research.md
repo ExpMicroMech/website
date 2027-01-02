@@ -118,7 +118,7 @@ For more case studies and examples, [read our publications]({{ '/publications/' 
 
 ### Leading at UBC
 
-Ben leads the [Characterization@UBC research cluster](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc), is Academic Lead for the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/) and co-leads [Materials for Net-Zero](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc) (CFI-IF/BCKDF).
+Ben leads the [Characterization@UBC research cluster](https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc) ([archived Jan 2027](https://web.archive.org/web/20270102154053/https://characterization.ubc.ca/news/july-07-2025/introducing-characterizationubc-new-research-cluster-ubc){: .cache aria-label="Archived Jan 2027: Characterization@UBC research cluster"}), is Academic Lead for the [Electron Microscopy Laboratory](https://emlab.mtrl.ubc.ca/) and co-leads [Materials for Net-Zero](https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc) ([archived Aug 2026](https://web.archive.org/web/20260816042830/https://engineering.ubc.ca/news/2024/ubc-engineering-research-awarded-over-22m-cfi-nserc-and-sshrc){: .cache aria-label="Archived Aug 2026: Materials for Net-Zero"}) (CFI-IF/BCKDF).
 
 </div>
 <div markdown="1">
