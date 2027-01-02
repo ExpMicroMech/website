@@ -74,15 +74,15 @@ Links marked “archived” open a copy held by the [Internet Archive](https://w
 
 ## 2019
 
-- [Slack, and other technologies that are transforming lab life](https://www.nature.com/articles/d41586-019-01375-4): Ben on Nature’s Working Scientist podcast.
+- [Slack, and other technologies that are transforming lab life](https://www.nature.com/articles/d41586-019-01375-4) ([archived Jan 2024](https://web.archive.org/web/20240116213827/https://www.nature.com/articles/d41586-019-01375-4){: .cache aria-label="Archived Jan 2024: Slack, and other technologies that are transforming lab life"}): Ben on Nature’s Working Scientist podcast.
 - [Get Talking: Pride in STEM](https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem) ([archived Aug 2020](https://web.archive.org/web/20200812151317/https://www.iom3.org/materials-world-magazine/news/2019/jul/01/get-talking-pride-stem){: .cache aria-label="Archived Aug 2020: Get Talking: Pride in STEM"}), by Ben in IOM3 Materials World.
 - [Get Talking: Dealing with sexual harassment in materials science](https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science) ([archived Aug 2020](https://web.archive.org/web/20200808162845/https://www.iom3.org/materials-world-magazine/news/2019/aug/29/get-talking-dealing-sexual-harassment-materials-science){: .cache aria-label="Archived Aug 2020: Get Talking: Dealing with sexual harassment in materials science"}), co-written by Ben in IOM3 Materials World.
 - [No sexuality please, we’re scientists](https://www.imperial.ac.uk/equality/resources/videos-from-imperial/) ([archived Jun 2026](https://web.archive.org/web/20260605215953/https://www.imperial.ac.uk/equality/resources/videos-from-imperial/){: .cache aria-label="Archived Jun 2026: No sexuality please, we’re scientists"}): video of Ben’s talk at Imperial.
 
 ## 2018
 
-- [Live at the Imperial Festival](https://scinotsci.com/episode/59/): Ben on the Scientists not the Science podcast.
-- [“Nuclear energy is not as risky as climate change”](https://www.imperial.ac.uk/news/187469/nuclear-energy-risky-climate-change/): Ben joins an Imperial panel on nuclear power.
+- [Live at the Imperial Festival](https://scinotsci.com/episode/59/) ([archived Jul 2026](https://web.archive.org/web/20260718123450/https://scinotsci.com/episode/59/){: .cache aria-label="Archived Jul 2026: Live at the Imperial Festival"}): Ben on the Scientists not the Science podcast.
+- [“Nuclear energy is not as risky as climate change”](https://www.imperial.ac.uk/news/187469/nuclear-energy-risky-climate-change/) ([archived Mar 2026](https://web.archive.org/web/20260309064333/https://www.imperial.ac.uk/news/187469/nuclear-energy-risky-climate-change/){: .cache aria-label="Archived Mar 2026: Nuclear energy is not as risky as climate change"}): Ben joins an Imperial panel on nuclear power.
 - [A walk on the Pride side](https://www.chemistryworld.com/news/a-walk-on-the-pride-side/3009251.article) ([archived Feb 2026](https://web.archive.org/web/20260206184915/https://www.chemistryworld.com/news/a-walk-on-the-pride-side/3009251.article){: .cache aria-label="Archived Feb 2026: A walk on the Pride side"}): Ben comments on LGBTQ+ inclusion in Chemistry World.
 
 ## 2017
