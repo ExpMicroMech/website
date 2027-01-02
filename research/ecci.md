@@ -29,6 +29,7 @@ The tricky part of ECCI is knowing exactly where the beam is relative to the cry
 
 - Qaiser et al. (2026), [AstroECP: towards more practical ECCI](https://doi.org/10.1107/S1600576726000567), with [data](https://doi.org/10.5281/zenodo.15778499)
 - Qaiser et al. (2026), [dislocations in creep-deformed olivine](https://doi.org/10.1029/2026JB034771), with [data](https://doi.org/10.5281/zenodo.20128369)
+- Britton et al. (2026), [context-sensitive, large-area ECCI](https://doi.org/10.1088/1757-899X/1350/1/012003), with [data](https://doi.org/10.5281/zenodo.20292028)
 - Peng et al. (2026), [imaging ferroelastic domains](https://doi.org/10.1002/adma.202515762)
 
 ## Software

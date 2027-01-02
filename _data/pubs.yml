@@ -2826,6 +2826,9 @@
     journal: Zenodo
     year: 2026
     doi: 10.5281/zenodo.20292028
+    links:
+    - label: Research page
+      url: /research/ecci/
     trainees:
     - M. Haroon Qaiser
   - authors:

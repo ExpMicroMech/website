@@ -50,7 +50,7 @@ Datasets and data bundles deposited on Zenodo, newest first.
 <ul class="pubs">
 {% for p in y.items %}<li class="pub">
 <p class="cite">{% for a in p.authors %}{% if p.trainees contains a %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}, <span class="title">“{{ p.title }}”</span></p>
-<p class="refs">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}" aria-label="View on Zenodo: {{ p.title | strip_html | escape }}">View on Zenodo</a>{% else %}<a href="{{ p.url }}" aria-label="View on Zenodo: {{ p.title | strip_html | escape }}">View on Zenodo</a>{% endif %}</p>
+<p class="refs">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}" aria-label="View on Zenodo: {{ p.title | strip_html | escape }}">View on Zenodo</a>{% else %}<a href="{{ p.url }}" aria-label="View on Zenodo: {{ p.title | strip_html | escape }}">View on Zenodo</a>{% endif %}{% for l in p.links %} <a href="{{ l.url | relative_url }}" aria-label="{{ l.label }}: {{ p.title | strip_html | escape }}">{{ l.label }}</a>{% endfor %}</p>
 </li>
 {% endfor %}</ul>
 {% endfor %}
