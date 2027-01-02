@@ -38,7 +38,7 @@ Awards, scholarships and fellowships received by current and former members of t
 
 - **Haroon Qaiser**: [PEEF International Scholarship](https://zenodo.org/records/15778499), Pakistan
 - **Dr Max Emmanuel**: [Prize in Advanced Materials Characterisation Techniques](https://www.imperial.ac.uk/news/244915/department-materials-announces-2023-postgraduate-prize/), Department of Materials, Imperial College London
-- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://www.materialstoday.com/biomaterials/news/dr-benjamin-britton-2023/), Acta Materialia
+- **Dr Ben Britton**: [Mary Fortune Global Diversity Medal](https://actamaterialia.org/awards/acta-materialia-mary-fortune-global-diversity-medal), Acta Materialia
 
 ## 2022
 

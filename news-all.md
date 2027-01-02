@@ -42,7 +42,7 @@ Jump to [2026](#y2026), [2025](#y2025), [2024](#y2024), [2023](#y2023), [2021–
 
 - **Research:** Tianbi shared work on [multi-exposure fusion TKD](https://arxiv.org/abs/2306.14167) and a [new static EBSD setup](https://arxiv.org/abs/2311.14888).
 - **Group:** We welcomed Jacqueline, Bita, Graeme and Haroon.
-- **Recognition:** Ben received the [Mary Fortune Global Diversity Medal](https://www.materialstoday.com/biomaterials/news/dr-benjamin-britton-2023/), with further awards to Haroon and Max.
+- **Recognition:** Ben received the [Mary Fortune Global Diversity Medal](https://actamaterialia.org/awards/acta-materialia-mary-fortune-global-diversity-medal), with further awards to Haroon and Max.
 
 ### 2021–2022
 {: #y2021}
