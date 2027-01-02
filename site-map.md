@@ -21,6 +21,7 @@ description: "Every page on the ExpMicroMech website, grouped by section, with a
 <h2>Site information</h2>
 <ul>
 <li><a href="{{ '/accessibility/' | relative_url }}">Accessibility</a><span>How to report a problem or ask for another format.</span></li>
+<li><a href="{{ '/privacy/' | relative_url }}">Privacy</a><span>What the site collects, and how to ask for a correction or removal.</span></li>
 </ul>
 </section>
 </div>
