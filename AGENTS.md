@@ -33,3 +33,5 @@ This covers metadata only. Addresses printed on a paper's pages, such as a corre
 - Give each workflow job only the permissions it uses. Never add `pull_request_target`.
 - Text or links from outside services (Bluesky, Medium, Crossref and so on) are escaped before they reach a page.
 - Never commit passwords, keys or tokens. Use GitHub Actions secrets.
+- Pages have a content security policy (`_layouts/default.html`). Put scripts in `assets/js/`, never inline, and add any new outside service to the policy.
+- `.well-known/security.txt` expires; move the date forward before then.

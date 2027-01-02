@@ -16,9 +16,4 @@ sitemap: false
 </div>
 <p class="caption">Search is provided by <a href="https://pagefind.app/">Pagefind</a>, an open-source tool that indexes this site each time it is published. It runs in your browser, so your search terms are not sent to a search service.</p>
 <noscript><p>Search needs JavaScript. You can also browse using the menu above.</p></noscript>
-<script>
-window.addEventListener('DOMContentLoaded', function () {
-  var q = new URLSearchParams(location.search).get('q');
-  if (q && window.PagefindComponents) window.PagefindComponents.getInstanceManager().getInstance('default').triggerSearch(q);
-});
-</script>
+<script src="{{ '/assets/js/search.js' | relative_url }}"></script>

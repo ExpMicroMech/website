@@ -240,6 +240,10 @@ def build_report():
     if days is not None and days < 21:
         problems.append(f"The security certificate expires in {days} days.")
 
+    expiry = re.search(r"^Expires: (\d{4}-\d\d-\d\d)", (ROOT / ".well-known" / "security.txt").read_text(), re.M)
+    if expiry and (datetime.fromisoformat(expiry[1]).date() - today).days < 45:
+        problems.append(f".well-known/security.txt expires on {expiry[1]}; move the date forward.")
+
     since = (datetime.now(timezone.utc) - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     commits = safe("changes", lambda: api(f"commits?since={since}&per_page=100"), problems) or []
     issues = safe("open issues", lambda: api("issues?state=open&per_page=50"), problems) or []

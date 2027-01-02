@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>document.documentElement.classList.add('js')</script>
+  <!-- Outside services a page may load. Add a new one here, or the browser blocks it. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://ometra.io; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.bsky.app; font-src 'self'; connect-src 'self' https://public.api.bsky.app https://ometra.io; frame-src https://www.youtube-nocookie.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script src="{{ '/assets/js/early.js' | relative_url }}"></script>
   <title>{% if page.url == "/" %}ExpMicroMech: microscopy and micromechanics at UBC{% else %}{{ page.title | escape_once }} | ExpMicroMech, UBC{% endif %}</title>
   {% seo title=false %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="48x48">
@@ -45,15 +48,7 @@
     </nav>
     {% endif %}
   </header>
-  <script>
-  (function(){var h=document.querySelector('.topbar'),b=h.querySelector('.menu-btn');
-  function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';}
-  b.addEventListener('click',function(){set(!h.classList.contains('open'));});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
-  h.querySelectorAll('.sub-btn').forEach(function(s){s.addEventListener('click',function(){s.setAttribute('aria-expanded',s.parentNode.classList.toggle('expanded'));});});
-  var row=h.querySelector('.subnav ul'),cur=row&&row.querySelector('[aria-current]');
-  if(cur){row.scrollLeft+=cur.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+cur.offsetWidth/2;}})();
-  </script>
+  <script src="{{ '/assets/js/menu.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <div class="page">
     <main id="content" class="{{ page.class }}"{% unless page.url == "/search/" or page.url == "/404.html" %} data-pagefind-body{% endunless %}>
       {% include breadcrumbs.html section=section %}
@@ -65,7 +60,7 @@
     {% include footer.html %}
   </div>
   <a class="up" href="#content" hidden>&uarr; Top</a>
-  <script>(function(){var u=document.querySelector('.up');addEventListener('scroll',function(){u.hidden=scrollY<900;},{passive:true});})();</script>
+  <script src="{{ '/assets/js/top.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="{{ '/assets/js/contact.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   <script src="{{ '/assets/js/video.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
