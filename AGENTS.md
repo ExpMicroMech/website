@@ -17,3 +17,12 @@ Every photo and image added to the website has its EXIF, GPS, XMP and IPTC metad
 1. If the file has an EXIF orientation other than 1, rotate the pixels to match first.
 2. Run `exiftool -overwrite_original -all= --icc_profile:all <file>` (keeps the colour profile).
 3. Check that `exiftool -G1 -s <file>` shows no EXIF, GPS, XMP or IPTC entries.
+
+## PDF metadata
+
+No PDF is committed with an email address in its metadata (author, creator and other information fields, or XMP). This repository is public, so the file must be clean at its first commit.
+
+1. After adding or replacing a PDF, run `python3 scripts/clean_pdf_metadata.py` (needs `pip install pikepdf`).
+2. Before committing, run `python3 scripts/clean_pdf_metadata.py --check`; it must report 0 files.
+
+This covers metadata only. Addresses printed on a paper's pages, such as a corresponding author's, are part of the publication and stay as they are.
